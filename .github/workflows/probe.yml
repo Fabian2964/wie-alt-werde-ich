@@ -1,0 +1,16 @@
+name: INKAR-Probe
+on:
+  push:
+    branches: [inkar-probe]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node probe.mjs || node --use-system-ca probe.mjs
