@@ -14,10 +14,9 @@ jobs:
         with:
           node-version: 22
       - run: |
-          curl -s https://certs.godaddy.com/repository | grep -oiE '[a-z0-9_.-]+(r1|cross)[a-z0-9_.-]*\.(crt|pem|cer)' | sort -u || true
-          for u in http://certificates.godaddy.com/repository/gd_tls_root-r1.crt https://certs.godaddy.com/repository/gd_tls_root-r1-cross.crt.pem; do
-            curl -sL "$u" -o a.bin -w "$u %{http_code}\n"
-            openssl x509 -in a.bin -out a.pem 2>/dev/null || openssl x509 -inform DER -in a.bin -out a.pem || openssl pkcs7 -inform DER -in a.bin -print_certs -out a.pem || true
-            openssl x509 -in a.pem -noout -subject -issuer -dates -fingerprint -sha256 || true; cat a.pem || true
-            openssl verify a.pem || true
-          done
+          set -e
+          curl -sfL https://certs.godaddy.com/repository/gd_tls_root-r1-cross-g2.crt.pem -o kette.pem
+          openssl x509 -in kette.pem -noout -subject -issuer -dates
+          openssl verify -CApath /etc/ssl/certs kette.pem
+          cat kette.pem
+          NODE_EXTRA_CA_CERTS=$PWD/kette.pem node probe.mjs
