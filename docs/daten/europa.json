@@ -1,0 +1,12172 @@
+[
+ {
+  "id": "AT111",
+  "name": "Mittelburgenland",
+  "land": "AT",
+  "m": 79.28,
+  "fm": 1.09,
+  "w": 83.2,
+  "fw": 0.95,
+  "menschen": 37744
+ },
+ {
+  "id": "AT112",
+  "name": "Nordburgenland",
+  "land": "AT",
+  "m": 79.86,
+  "fm": 0.48,
+  "w": 84.32,
+  "fw": 0.43,
+  "menschen": 165805
+ },
+ {
+  "id": "AT113",
+  "name": "Südburgenland",
+  "land": "AT",
+  "m": 78.95,
+  "fm": 0.64,
+  "w": 83.66,
+  "fw": 0.59,
+  "menschen": 98241
+ },
+ {
+  "id": "AT121",
+  "name": "Mostviertel-Eisenwurzen",
+  "land": "AT",
+  "m": 79.41,
+  "fm": 0.42,
+  "w": 84.17,
+  "fw": 0.37,
+  "menschen": 250792
+ },
+ {
+  "id": "AT122",
+  "name": "Niederösterreich-Süd",
+  "land": "AT",
+  "m": 78.21,
+  "fm": 0.41,
+  "w": 83.23,
+  "fw": 0.36,
+  "menschen": 268098
+ },
+ {
+  "id": "AT123",
+  "name": "Sankt Pölten",
+  "land": "AT",
+  "m": 79.44,
+  "fm": 0.54,
+  "w": 84.36,
+  "fw": 0.47,
+  "menschen": 163040
+ },
+ {
+  "id": "AT124",
+  "name": "Waldviertel",
+  "land": "AT",
+  "m": 78.87,
+  "fm": 0.45,
+  "w": 84.04,
+  "fw": 0.38,
+  "menschen": 215137
+ },
+ {
+  "id": "AT125",
+  "name": "Weinviertel",
+  "land": "AT",
+  "m": 78.64,
+  "fm": 0.56,
+  "w": 82.96,
+  "fw": 0.5,
+  "menschen": 127215
+ },
+ {
+  "id": "AT126",
+  "name": "Wiener Umland/Nordteil",
+  "land": "AT",
+  "m": 79.86,
+  "fm": 0.35,
+  "w": 84.07,
+  "fw": 0.31,
+  "menschen": 346557
+ },
+ {
+  "id": "AT127",
+  "name": "Wiener Umland/Südteil",
+  "land": "AT",
+  "m": 79.33,
+  "fm": 0.36,
+  "w": 83.85,
+  "fw": 0.3,
+  "menschen": 356675
+ },
+ {
+  "id": "AT130",
+  "name": "Wien",
+  "land": "AT",
+  "m": 78.56,
+  "fm": 0.16,
+  "w": 83.06,
+  "fw": 0.14,
+  "menschen": 2028289
+ },
+ {
+  "id": "AT211",
+  "name": "Klagenfurt-Villach",
+  "land": "AT",
+  "m": 79.14,
+  "fm": 0.4,
+  "w": 84.28,
+  "fw": 0.34,
+  "menschen": 298721
+ },
+ {
+  "id": "AT212",
+  "name": "Oberkärnten",
+  "land": "AT",
+  "m": 79.73,
+  "fm": 0.61,
+  "w": 84.9,
+  "fw": 0.49,
+  "menschen": 123597
+ },
+ {
+  "id": "AT213",
+  "name": "Unterkärnten",
+  "land": "AT",
+  "m": 78.5,
+  "fm": 0.59,
+  "w": 84.44,
+  "fw": 0.48,
+  "menschen": 147777
+ },
+ {
+  "id": "AT221",
+  "name": "Graz",
+  "land": "AT",
+  "m": 79.62,
+  "fm": 0.32,
+  "w": 84.5,
+  "fw": 0.29,
+  "menschen": 469968
+ },
+ {
+  "id": "AT222",
+  "name": "Liezen",
+  "land": "AT",
+  "m": 79.75,
+  "fm": 0.79,
+  "w": 84.65,
+  "fw": 0.6,
+  "menschen": 79579
+ },
+ {
+  "id": "AT223",
+  "name": "Östliche Obersteiermark",
+  "land": "AT",
+  "m": 79.17,
+  "fm": 0.54,
+  "w": 84.29,
+  "fw": 0.47,
+  "menschen": 156148
+ },
+ {
+  "id": "AT224",
+  "name": "Oststeiermark",
+  "land": "AT",
+  "m": 80.14,
+  "fm": 0.4,
+  "w": 84.78,
+  "fw": 0.35,
+  "menschen": 267391
+ },
+ {
+  "id": "AT225",
+  "name": "West- und Südsteiermark",
+  "land": "AT",
+  "m": 78.86,
+  "fm": 0.46,
+  "w": 83.95,
+  "fw": 0.42,
+  "menschen": 200216
+ },
+ {
+  "id": "AT226",
+  "name": "Westliche Obersteiermark",
+  "land": "AT",
+  "m": 78.51,
+  "fm": 0.65,
+  "w": 83.51,
+  "fw": 0.58,
+  "menschen": 98414
+ },
+ {
+  "id": "AT311",
+  "name": "Innviertel",
+  "land": "AT",
+  "m": 79.76,
+  "fm": 0.38,
+  "w": 84.04,
+  "fw": 0.35,
+  "menschen": 299331
+ },
+ {
+  "id": "AT312",
+  "name": "Linz-Wels",
+  "land": "AT",
+  "m": 79.46,
+  "fm": 0.27,
+  "w": 84.21,
+  "fw": 0.25,
+  "menschen": 617181
+ },
+ {
+  "id": "AT313",
+  "name": "Mühlviertel",
+  "land": "AT",
+  "m": 80.22,
+  "fm": 0.44,
+  "w": 84.61,
+  "fw": 0.4,
+  "menschen": 215016
+ },
+ {
+  "id": "AT314",
+  "name": "Steyr-Kirchdorf",
+  "land": "AT",
+  "m": 79.77,
+  "fm": 0.52,
+  "w": 84.54,
+  "fw": 0.46,
+  "menschen": 158848
+ },
+ {
+  "id": "AT315",
+  "name": "Traunviertel",
+  "land": "AT",
+  "m": 80.29,
+  "fm": 0.41,
+  "w": 84.42,
+  "fw": 0.38,
+  "menschen": 245143
+ },
+ {
+  "id": "AT321",
+  "name": "Lungau",
+  "land": "AT",
+  "m": 80.93,
+  "fm": 1.54,
+  "w": 83.32,
+  "fw": 1.5,
+  "menschen": 20460
+ },
+ {
+  "id": "AT322",
+  "name": "Pinzgau-Pongau",
+  "land": "AT",
+  "m": 80.26,
+  "fm": 0.53,
+  "w": 84.64,
+  "fw": 0.44,
+  "menschen": 173404
+ },
+ {
+  "id": "AT323",
+  "name": "Salzburg und Umgebung",
+  "land": "AT",
+  "m": 80.5,
+  "fm": 0.35,
+  "w": 84.7,
+  "fw": 0.3,
+  "menschen": 378982
+ },
+ {
+  "id": "AT331",
+  "name": "Außerfern",
+  "land": "AT",
+  "m": 81.32,
+  "fm": 1.17,
+  "w": 85.3,
+  "fw": 1.03,
+  "menschen": 33946
+ },
+ {
+  "id": "AT332",
+  "name": "Innsbruck",
+  "land": "AT",
+  "m": 80.48,
+  "fm": 0.39,
+  "w": 85.05,
+  "fw": 0.34,
+  "menschen": 319242
+ },
+ {
+  "id": "AT333",
+  "name": "Osttirol",
+  "land": "AT",
+  "m": 80.79,
+  "fm": 0.95,
+  "w": 85.31,
+  "fw": 0.82,
+  "menschen": 49011
+ },
+ {
+  "id": "AT334",
+  "name": "Tiroler Oberland",
+  "land": "AT",
+  "m": 80.9,
+  "fm": 0.67,
+  "w": 85.16,
+  "fw": 0.54,
+  "menschen": 107718
+ },
+ {
+  "id": "AT335",
+  "name": "Tiroler Unterland",
+  "land": "AT",
+  "m": 81.09,
+  "fm": 0.43,
+  "w": 85.22,
+  "fw": 0.36,
+  "menschen": 267743
+ },
+ {
+  "id": "AT341",
+  "name": "Bludenz-Bregenzer Wald",
+  "land": "AT",
+  "m": 80.8,
+  "fm": 0.72,
+  "w": 85.46,
+  "fw": 0.62,
+  "menschen": 95029
+ },
+ {
+  "id": "AT342",
+  "name": "Rheintal-Bodenseegebiet",
+  "land": "AT",
+  "m": 80.32,
+  "fm": 0.38,
+  "w": 84.97,
+  "fw": 0.35,
+  "menschen": 316755
+ },
+ {
+  "id": "BE100",
+  "name": "Arr. de Bruxelles-Capitale/Arr. Brussel-Hoofdstad",
+  "land": "BE",
+  "m": 79.51,
+  "fm": 0.21,
+  "w": 84.16,
+  "fw": 0.19,
+  "menschen": 1271709
+ },
+ {
+  "id": "BE211",
+  "name": "Arr. Antwerpen",
+  "land": "BE",
+  "m": 81.22,
+  "fm": 0.2,
+  "w": 84.78,
+  "fw": 0.2,
+  "menschen": 1101687
+ },
+ {
+  "id": "BE212",
+  "name": "Arr. Mechelen",
+  "land": "BE",
+  "m": 81.42,
+  "fm": 0.36,
+  "w": 85.05,
+  "fw": 0.32,
+  "menschen": 362480
+ },
+ {
+  "id": "BE213",
+  "name": "Arr. Turnhout",
+  "land": "BE",
+  "m": 81.68,
+  "fm": 0.31,
+  "w": 84.76,
+  "fw": 0.28,
+  "menschen": 483806
+ },
+ {
+  "id": "BE223",
+  "name": "Arr. Tongeren",
+  "land": "BE",
+  "m": 81.12,
+  "fm": 0.46,
+  "w": 84.78,
+  "fw": 0.42,
+  "menschen": 211654
+ },
+ {
+  "id": "BE224",
+  "name": "Arr. Hasselt",
+  "land": "BE",
+  "m": 81.18,
+  "fm": 0.32,
+  "w": 84.81,
+  "fw": 0.3,
+  "menschen": 436040
+ },
+ {
+  "id": "BE225",
+  "name": "Arr. Maaseik",
+  "land": "BE",
+  "m": 81.89,
+  "fm": 0.42,
+  "w": 85.36,
+  "fw": 0.41,
+  "menschen": 261761
+ },
+ {
+  "id": "BE231",
+  "name": "Arr. Aalst",
+  "land": "BE",
+  "m": 80.03,
+  "fm": 0.39,
+  "w": 84.55,
+  "fw": 0.37,
+  "menschen": 307873
+ },
+ {
+  "id": "BE232",
+  "name": "Arr. Dendermonde",
+  "land": "BE",
+  "m": 80,
+  "fm": 0.47,
+  "w": 84.33,
+  "fw": 0.42,
+  "menschen": 208652
+ },
+ {
+  "id": "BE233",
+  "name": "Arr. Eeklo",
+  "land": "BE",
+  "m": 80.58,
+  "fm": 0.75,
+  "w": 84.49,
+  "fw": 0.67,
+  "menschen": 89887
+ },
+ {
+  "id": "BE234",
+  "name": "Arr. Gent",
+  "land": "BE",
+  "m": 81.17,
+  "fm": 0.28,
+  "w": 84.93,
+  "fw": 0.27,
+  "menschen": 583606
+ },
+ {
+  "id": "BE235",
+  "name": "Arr. Oudenaarde",
+  "land": "BE",
+  "m": 80.85,
+  "fm": 0.58,
+  "w": 85.16,
+  "fw": 0.56,
+  "menschen": 128922
+ },
+ {
+  "id": "BE236",
+  "name": "Arr. Sint-Niklaas",
+  "land": "BE",
+  "m": 81.04,
+  "fm": 0.42,
+  "w": 84.89,
+  "fw": 0.38,
+  "menschen": 267496
+ },
+ {
+  "id": "BE241",
+  "name": "Arr. Halle-Vilvoorde",
+  "land": "BE",
+  "m": 81.68,
+  "fm": 0.26,
+  "w": 85.63,
+  "fw": 0.24,
+  "menschen": 674772
+ },
+ {
+  "id": "BE242",
+  "name": "Arr. Leuven",
+  "land": "BE",
+  "m": 81.65,
+  "fm": 0.29,
+  "w": 85.28,
+  "fw": 0.27,
+  "menschen": 530971
+ },
+ {
+  "id": "BE251",
+  "name": "Arr. Brugge",
+  "land": "BE",
+  "m": 81.16,
+  "fm": 0.41,
+  "w": 85.16,
+  "fw": 0.37,
+  "menschen": 288078
+ },
+ {
+  "id": "BE252",
+  "name": "Arr. Diksmuide",
+  "land": "BE",
+  "m": 80.41,
+  "fm": 0.96,
+  "w": 84.36,
+  "fw": 0.94,
+  "menschen": 52740
+ },
+ {
+  "id": "BE253",
+  "name": "Arr. Ieper",
+  "land": "BE",
+  "m": 80.58,
+  "fm": 0.64,
+  "w": 85.45,
+  "fw": 0.62,
+  "menschen": 109063
+ },
+ {
+  "id": "BE254",
+  "name": "Arr. Kortrijk",
+  "land": "BE",
+  "m": 80.99,
+  "fm": 0.39,
+  "w": 85.08,
+  "fw": 0.37,
+  "menschen": 304883
+ },
+ {
+  "id": "BE255",
+  "name": "Arr. Oostende",
+  "land": "BE",
+  "m": 79.7,
+  "fm": 0.58,
+  "w": 84.12,
+  "fw": 0.52,
+  "menschen": 161284
+ },
+ {
+  "id": "BE256",
+  "name": "Arr. Roeselare",
+  "land": "BE",
+  "m": 81.07,
+  "fm": 0.55,
+  "w": 85.41,
+  "fw": 0.52,
+  "menschen": 160971
+ },
+ {
+  "id": "BE257",
+  "name": "Arr. Tielt",
+  "land": "BE",
+  "m": 81.07,
+  "fm": 0.71,
+  "w": 85.3,
+  "fw": 0.65,
+  "menschen": 96253
+ },
+ {
+  "id": "BE258",
+  "name": "Arr. Veurne",
+  "land": "BE",
+  "m": 80.04,
+  "fm": 0.97,
+  "w": 84.16,
+  "fw": 0.96,
+  "menschen": 61392
+ },
+ {
+  "id": "BE310",
+  "name": "Arr. Nivelles",
+  "land": "BE",
+  "m": 80.89,
+  "fm": 0.34,
+  "w": 85.03,
+  "fw": 0.3,
+  "menschen": 416504
+ },
+ {
+  "id": "BE323",
+  "name": "Arr. Mons",
+  "land": "BE",
+  "m": 76.49,
+  "fm": 0.44,
+  "w": 81.98,
+  "fw": 0.4,
+  "menschen": 262177
+ },
+ {
+  "id": "BE328",
+  "name": "Arr. Tournai-Mouscron",
+  "land": "BE",
+  "m": 77.54,
+  "fm": 0.47,
+  "w": 82.85,
+  "fw": 0.43,
+  "menschen": 228420
+ },
+ {
+  "id": "BE329",
+  "name": "Arr. La Louvière",
+  "land": "BE",
+  "m": 76.49,
+  "fm": 0.61,
+  "w": 82.48,
+  "fw": 0.53,
+  "menschen": 142964
+ },
+ {
+  "id": "BE32A",
+  "name": "Arr. Ath",
+  "land": "BE",
+  "m": 77.97,
+  "fm": 0.6,
+  "w": 83.08,
+  "fw": 0.56,
+  "menschen": 130872
+ },
+ {
+  "id": "BE32B",
+  "name": "Arr. Charleroi",
+  "land": "BE",
+  "m": 76.35,
+  "fm": 0.37,
+  "w": 81.61,
+  "fw": 0.33,
+  "menschen": 403346
+ },
+ {
+  "id": "BE32C",
+  "name": "Arr. Soignies",
+  "land": "BE",
+  "m": 78.01,
+  "fm": 0.65,
+  "w": 82.55,
+  "fw": 0.63,
+  "menschen": 109221
+ },
+ {
+  "id": "BE32D",
+  "name": "Arr. Thuin",
+  "land": "BE",
+  "m": 76.55,
+  "fm": 0.77,
+  "w": 82.34,
+  "fw": 0.69,
+  "menschen": 92741
+ },
+ {
+  "id": "BE331",
+  "name": "Arr. Huy",
+  "land": "BE",
+  "m": 77.28,
+  "fm": 0.69,
+  "w": 82.03,
+  "fw": 0.58,
+  "menschen": 116478
+ },
+ {
+  "id": "BE332",
+  "name": "Arr. Liège",
+  "land": "BE",
+  "m": 78.05,
+  "fm": 0.28,
+  "w": 82.21,
+  "fw": 0.26,
+  "menschen": 637220
+ },
+ {
+  "id": "BE334",
+  "name": "Arr. Waremme",
+  "land": "BE",
+  "m": 78.31,
+  "fm": 0.77,
+  "w": 82.32,
+  "fw": 0.67,
+  "menschen": 84223
+ },
+ {
+  "id": "BE335",
+  "name": "Arr. Verviers — communes francophones",
+  "land": "BE",
+  "m": 79.17,
+  "fm": 0.48,
+  "w": 82.79,
+  "fw": 0.45,
+  "menschen": 213760
+ },
+ {
+  "id": "BE336",
+  "name": "Bezirk Verviers — Deutschsprachige Gemeinschaft",
+  "land": "BE",
+  "m": 79.88,
+  "fm": 0.79,
+  "w": 84,
+  "fw": 0.67,
+  "menschen": 80006
+ },
+ {
+  "id": "BE341",
+  "name": "Arr. Arlon",
+  "land": "BE",
+  "m": 78.02,
+  "fm": 0.91,
+  "w": 84.12,
+  "fw": 0.82,
+  "menschen": 66866
+ },
+ {
+  "id": "BE342",
+  "name": "Arr. Bastogne",
+  "land": "BE",
+  "m": 78.81,
+  "fm": 1.04,
+  "w": 82.57,
+  "fw": 0.96,
+  "menschen": 52244
+ },
+ {
+  "id": "BE343",
+  "name": "Arr. Marche-en-Famenne",
+  "land": "BE",
+  "m": 78.6,
+  "fm": 0.89,
+  "w": 82.95,
+  "fw": 0.82,
+  "menschen": 58824
+ },
+ {
+  "id": "BE344",
+  "name": "Arr. Neufchâteau",
+  "land": "BE",
+  "m": 78.03,
+  "fm": 0.88,
+  "w": 82.16,
+  "fw": 0.82,
+  "menschen": 66634
+ },
+ {
+  "id": "BE345",
+  "name": "Arr. Virton",
+  "land": "BE",
+  "m": 77.02,
+  "fm": 1,
+  "w": 82.74,
+  "fw": 0.87,
+  "menschen": 55244
+ },
+ {
+  "id": "BE351",
+  "name": "Arr. Dinant",
+  "land": "BE",
+  "m": 77.75,
+  "fm": 0.69,
+  "w": 82.24,
+  "fw": 0.64,
+  "menschen": 114775
+ },
+ {
+  "id": "BE352",
+  "name": "Arr. Namur",
+  "land": "BE",
+  "m": 78.98,
+  "fm": 0.39,
+  "w": 82.98,
+  "fw": 0.36,
+  "menschen": 326860
+ },
+ {
+  "id": "BE353",
+  "name": "Arr. Philippeville",
+  "land": "BE",
+  "m": 76.63,
+  "fm": 0.89,
+  "w": 82.27,
+  "fw": 0.83,
+  "menschen": 68136
+ },
+ {
+  "id": "BG311",
+  "name": "Vidin",
+  "land": "BG",
+  "m": 67.13,
+  "fm": 0.99,
+  "w": 76.28,
+  "fw": 0.91,
+  "menschen": 70542
+ },
+ {
+  "id": "BG312",
+  "name": "Montana",
+  "land": "BG",
+  "m": 68.72,
+  "fm": 0.7,
+  "w": 76.73,
+  "fw": 0.69,
+  "menschen": 112737
+ },
+ {
+  "id": "BG313",
+  "name": "Vratsa",
+  "land": "BG",
+  "m": 68.66,
+  "fm": 0.62,
+  "w": 76.68,
+  "fw": 0.57,
+  "menschen": 146002
+ },
+ {
+  "id": "BG314",
+  "name": "Pleven",
+  "land": "BG",
+  "m": 70.58,
+  "fm": 0.5,
+  "w": 78.33,
+  "fw": 0.47,
+  "menschen": 215326
+ },
+ {
+  "id": "BG315",
+  "name": "Lovech",
+  "land": "BG",
+  "m": 70.15,
+  "fm": 0.71,
+  "w": 77.39,
+  "fw": 0.67,
+  "menschen": 110823
+ },
+ {
+  "id": "BG321",
+  "name": "Veliko Tarnovo",
+  "land": "BG",
+  "m": 71.05,
+  "fm": 0.51,
+  "w": 78.04,
+  "fw": 0.47,
+  "menschen": 200413
+ },
+ {
+  "id": "BG322",
+  "name": "Gabrovo",
+  "land": "BG",
+  "m": 70.99,
+  "fm": 0.73,
+  "w": 78.29,
+  "fw": 0.64,
+  "menschen": 93817
+ },
+ {
+  "id": "BG323",
+  "name": "Ruse",
+  "land": "BG",
+  "m": 70.31,
+  "fm": 0.53,
+  "w": 78.41,
+  "fw": 0.46,
+  "menschen": 186093
+ },
+ {
+  "id": "BG324",
+  "name": "Razgrad",
+  "land": "BG",
+  "m": 69.64,
+  "fm": 0.74,
+  "w": 77.2,
+  "fw": 0.66,
+  "menschen": 99459
+ },
+ {
+  "id": "BG325",
+  "name": "Silistra",
+  "land": "BG",
+  "m": 69.49,
+  "fm": 0.78,
+  "w": 77.79,
+  "fw": 0.7,
+  "menschen": 93549
+ },
+ {
+  "id": "BG331",
+  "name": "Varna",
+  "land": "BG",
+  "m": 71.95,
+  "fm": 0.34,
+  "w": 79.42,
+  "fw": 0.31,
+  "menschen": 437521
+ },
+ {
+  "id": "BG332",
+  "name": "Dobrich",
+  "land": "BG",
+  "m": 69.65,
+  "fm": 0.61,
+  "w": 76.9,
+  "fw": 0.58,
+  "menschen": 145207
+ },
+ {
+  "id": "BG333",
+  "name": "Shumen",
+  "land": "BG",
+  "m": 70.86,
+  "fm": 0.59,
+  "w": 77.71,
+  "fw": 0.55,
+  "menschen": 149279
+ },
+ {
+  "id": "BG334",
+  "name": "Targovishte",
+  "land": "BG",
+  "m": 69.72,
+  "fm": 0.76,
+  "w": 77.78,
+  "fw": 0.67,
+  "menschen": 94735
+ },
+ {
+  "id": "BG341",
+  "name": "Burgas",
+  "land": "BG",
+  "m": 71.75,
+  "fm": 0.37,
+  "w": 79.06,
+  "fw": 0.34,
+  "menschen": 388919
+ },
+ {
+  "id": "BG342",
+  "name": "Sliven",
+  "land": "BG",
+  "m": 69.76,
+  "fm": 0.6,
+  "w": 77.73,
+  "fw": 0.53,
+  "menschen": 169299
+ },
+ {
+  "id": "BG343",
+  "name": "Yambol",
+  "land": "BG",
+  "m": 69.71,
+  "fm": 0.75,
+  "w": 78.38,
+  "fw": 0.67,
+  "menschen": 105429
+ },
+ {
+  "id": "BG344",
+  "name": "Stara Zagora",
+  "land": "BG",
+  "m": 71.17,
+  "fm": 0.42,
+  "w": 78.43,
+  "fw": 0.39,
+  "menschen": 288736
+ },
+ {
+  "id": "BG411",
+  "name": "Sofia (stolitsa)",
+  "land": "BG",
+  "m": 73.68,
+  "fm": 0.2,
+  "w": 80.49,
+  "fw": 0.17,
+  "menschen": 1295931
+ },
+ {
+  "id": "BG412",
+  "name": "Sofia",
+  "land": "BG",
+  "m": 69.44,
+  "fm": 0.49,
+  "w": 78.29,
+  "fw": 0.44,
+  "menschen": 224701
+ },
+ {
+  "id": "BG413",
+  "name": "Blagoevgrad",
+  "land": "BG",
+  "m": 72.9,
+  "fm": 0.41,
+  "w": 80,
+  "fw": 0.37,
+  "menschen": 286333
+ },
+ {
+  "id": "BG414",
+  "name": "Pernik",
+  "land": "BG",
+  "m": 69.37,
+  "fm": 0.66,
+  "w": 77.23,
+  "fw": 0.61,
+  "menschen": 109886
+ },
+ {
+  "id": "BG415",
+  "name": "Kyustendil",
+  "land": "BG",
+  "m": 69.01,
+  "fm": 0.71,
+  "w": 77.72,
+  "fw": 0.65,
+  "menschen": 106131
+ },
+ {
+  "id": "BG421",
+  "name": "Plovdiv",
+  "land": "BG",
+  "m": 72.03,
+  "fm": 0.29,
+  "w": 79.54,
+  "fw": 0.26,
+  "menschen": 635630
+ },
+ {
+  "id": "BG422",
+  "name": "Haskovo",
+  "land": "BG",
+  "m": 71.25,
+  "fm": 0.51,
+  "w": 79.03,
+  "fw": 0.45,
+  "menschen": 207356
+ },
+ {
+  "id": "BG423",
+  "name": "Pazardzhik",
+  "land": "BG",
+  "m": 69.91,
+  "fm": 0.5,
+  "w": 78.22,
+  "fw": 0.46,
+  "menschen": 223494
+ },
+ {
+  "id": "BG424",
+  "name": "Smolyan",
+  "land": "BG",
+  "m": 71.4,
+  "fm": 0.77,
+  "w": 79.78,
+  "fw": 0.68,
+  "menschen": 90534
+ },
+ {
+  "id": "BG425",
+  "name": "Kardzhali",
+  "land": "BG",
+  "m": 73.12,
+  "fm": 0.61,
+  "w": 80.14,
+  "fw": 0.5,
+  "menschen": 149478
+ },
+ {
+  "id": "CH011",
+  "name": "Vaud",
+  "land": "CH",
+  "m": 82.33,
+  "fm": 0.24,
+  "w": 86.11,
+  "fw": 0.22,
+  "menschen": 855106
+ },
+ {
+  "id": "CH012",
+  "name": "Valais / Wallis",
+  "land": "CH",
+  "m": 81.79,
+  "fm": 0.36,
+  "w": 85.78,
+  "fw": 0.32,
+  "menschen": 371288
+ },
+ {
+  "id": "CH013",
+  "name": "Genève",
+  "land": "CH",
+  "m": 83.15,
+  "fm": 0.31,
+  "w": 86.73,
+  "fw": 0.29,
+  "menschen": 531102
+ },
+ {
+  "id": "CH021",
+  "name": "Bern / Berne",
+  "land": "CH",
+  "m": 81.79,
+  "fm": 0.2,
+  "w": 85.56,
+  "fw": 0.18,
+  "menschen": 1071216
+ },
+ {
+  "id": "CH022",
+  "name": "Fribourg / Freiburg",
+  "land": "CH",
+  "m": 81.77,
+  "fm": 0.35,
+  "w": 85.55,
+  "fw": 0.34,
+  "menschen": 346674
+ },
+ {
+  "id": "CH023",
+  "name": "Solothurn",
+  "land": "CH",
+  "m": 81.49,
+  "fm": 0.39,
+  "w": 84.94,
+  "fw": 0.37,
+  "menschen": 289792
+ },
+ {
+  "id": "CH024",
+  "name": "Neuchâtel",
+  "land": "CH",
+  "m": 81.47,
+  "fm": 0.48,
+  "w": 85.3,
+  "fw": 0.46,
+  "menschen": 179518
+ },
+ {
+  "id": "CH025",
+  "name": "Jura",
+  "land": "CH",
+  "m": 80.89,
+  "fm": 0.8,
+  "w": 85.42,
+  "fw": 0.73,
+  "menschen": 74840
+ },
+ {
+  "id": "CH031",
+  "name": "Basel-Stadt",
+  "land": "CH",
+  "m": 80.62,
+  "fm": 0.48,
+  "w": 84.8,
+  "fw": 0.42,
+  "menschen": 201384
+ },
+ {
+  "id": "CH032",
+  "name": "Basel-Landschaft",
+  "land": "CH",
+  "m": 83.06,
+  "fm": 0.37,
+  "w": 86.28,
+  "fw": 0.33,
+  "menschen": 301323
+ },
+ {
+  "id": "CH033",
+  "name": "Aargau",
+  "land": "CH",
+  "m": 82.59,
+  "fm": 0.24,
+  "w": 85.64,
+  "fw": 0.22,
+  "menschen": 735808
+ },
+ {
+  "id": "CH040",
+  "name": "Zürich",
+  "land": "CH",
+  "m": 82.56,
+  "fm": 0.17,
+  "w": 85.8,
+  "fw": 0.15,
+  "menschen": 1620020
+ },
+ {
+  "id": "CH051",
+  "name": "Glarus",
+  "land": "CH",
+  "m": 81.62,
+  "fm": 1.03,
+  "w": 84.96,
+  "fw": 0.95,
+  "menschen": 42371
+ },
+ {
+  "id": "CH052",
+  "name": "Schaffhausen",
+  "land": "CH",
+  "m": 81.34,
+  "fm": 0.71,
+  "w": 85.69,
+  "fw": 0.65,
+  "menschen": 88667
+ },
+ {
+  "id": "CH053",
+  "name": "Appenzell Ausserrhoden",
+  "land": "CH",
+  "m": 81.71,
+  "fm": 0.8,
+  "w": 85.31,
+  "fw": 0.77,
+  "menschen": 56705
+ },
+ {
+  "id": "CH054",
+  "name": "Appenzell Innerrhoden",
+  "land": "CH",
+  "m": 82.86,
+  "fm": 1.53,
+  "w": 84.69,
+  "fw": 1.58,
+  "menschen": 16733
+ },
+ {
+  "id": "CH055",
+  "name": "St. Gallen",
+  "land": "CH",
+  "m": 81.55,
+  "fm": 0.29,
+  "w": 85.34,
+  "fw": 0.26,
+  "menschen": 540036
+ },
+ {
+  "id": "CH056",
+  "name": "Graubünden / Grigioni / Grischun",
+  "land": "CH",
+  "m": 82.1,
+  "fm": 0.45,
+  "w": 85.83,
+  "fw": 0.4,
+  "menschen": 206138
+ },
+ {
+  "id": "CH057",
+  "name": "Thurgau",
+  "land": "CH",
+  "m": 82.17,
+  "fm": 0.38,
+  "w": 85.38,
+  "fw": 0.37,
+  "menschen": 299509
+ },
+ {
+  "id": "CH061",
+  "name": "Luzern",
+  "land": "CH",
+  "m": 82.22,
+  "fm": 0.31,
+  "w": 86.02,
+  "fw": 0.29,
+  "menschen": 437944
+ },
+ {
+  "id": "CH062",
+  "name": "Uri",
+  "land": "CH",
+  "m": 82.71,
+  "fm": 0.98,
+  "w": 86.54,
+  "fw": 0.87,
+  "menschen": 38275
+ },
+ {
+  "id": "CH063",
+  "name": "Schwyz",
+  "land": "CH",
+  "m": 82.12,
+  "fm": 0.49,
+  "w": 85.72,
+  "fw": 0.48,
+  "menschen": 168931
+ },
+ {
+  "id": "CH064",
+  "name": "Obwalden",
+  "land": "CH",
+  "m": 82.93,
+  "fm": 1.05,
+  "w": 86.34,
+  "fw": 0.98,
+  "menschen": 39662
+ },
+ {
+  "id": "CH065",
+  "name": "Nidwalden",
+  "land": "CH",
+  "m": 83.07,
+  "fm": 0.95,
+  "w": 85.55,
+  "fw": 0.93,
+  "menschen": 45345
+ },
+ {
+  "id": "CH066",
+  "name": "Zug",
+  "land": "CH",
+  "m": 83.6,
+  "fm": 0.57,
+  "w": 86.57,
+  "fw": 0.53,
+  "menschen": 133739
+ },
+ {
+  "id": "CH070",
+  "name": "Ticino",
+  "land": "CH",
+  "m": 82.93,
+  "fm": 0.34,
+  "w": 86.6,
+  "fw": 0.31,
+  "menschen": 358903
+ },
+ {
+  "id": "CY000",
+  "name": "Kýpros",
+  "land": "CY",
+  "m": 81.1,
+  "fm": 0.22,
+  "w": 84.89,
+  "fw": 0.19,
+  "menschen": 982966
+ },
+ {
+  "id": "CZ010",
+  "name": "Hlavní město Praha",
+  "land": "CZ",
+  "m": 78.42,
+  "fm": 0.18,
+  "w": 83.92,
+  "fw": 0.16,
+  "menschen": 1397880
+ },
+ {
+  "id": "CZ020",
+  "name": "Středočeský kraj",
+  "land": "CZ",
+  "m": 76.92,
+  "fm": 0.17,
+  "w": 82.57,
+  "fw": 0.15,
+  "menschen": 1466215
+ },
+ {
+  "id": "CZ031",
+  "name": "Jihočeský kraj",
+  "land": "CZ",
+  "m": 77.03,
+  "fm": 0.26,
+  "w": 82.57,
+  "fw": 0.23,
+  "menschen": 653227
+ },
+ {
+  "id": "CZ032",
+  "name": "Plzeňský kraj",
+  "land": "CZ",
+  "m": 76.98,
+  "fm": 0.27,
+  "w": 82.53,
+  "fw": 0.24,
+  "menschen": 614640
+ },
+ {
+  "id": "CZ041",
+  "name": "Karlovarský kraj",
+  "land": "CZ",
+  "m": 75.45,
+  "fm": 0.4,
+  "w": 81.04,
+  "fw": 0.37,
+  "menschen": 293195
+ },
+ {
+  "id": "CZ042",
+  "name": "Ústecký kraj",
+  "land": "CZ",
+  "m": 74.69,
+  "fm": 0.24,
+  "w": 80.57,
+  "fw": 0.21,
+  "menschen": 808356
+ },
+ {
+  "id": "CZ051",
+  "name": "Liberecký kraj",
+  "land": "CZ",
+  "m": 76.3,
+  "fm": 0.32,
+  "w": 82.38,
+  "fw": 0.28,
+  "menschen": 449494
+ },
+ {
+  "id": "CZ052",
+  "name": "Královéhradecký kraj",
+  "land": "CZ",
+  "m": 77.76,
+  "fm": 0.28,
+  "w": 82.8,
+  "fw": 0.26,
+  "menschen": 555923
+ },
+ {
+  "id": "CZ053",
+  "name": "Pardubický kraj",
+  "land": "CZ",
+  "m": 76.97,
+  "fm": 0.29,
+  "w": 82.94,
+  "fw": 0.25,
+  "menschen": 530469
+ },
+ {
+  "id": "CZ063",
+  "name": "Kraj Vysočina",
+  "land": "CZ",
+  "m": 77.46,
+  "fm": 0.29,
+  "w": 83.03,
+  "fw": 0.25,
+  "menschen": 517647
+ },
+ {
+  "id": "CZ064",
+  "name": "Jihomoravský kraj",
+  "land": "CZ",
+  "m": 77.11,
+  "fm": 0.19,
+  "w": 83.13,
+  "fw": 0.17,
+  "menschen": 1229343
+ },
+ {
+  "id": "CZ071",
+  "name": "Olomoucký kraj",
+  "land": "CZ",
+  "m": 76.09,
+  "fm": 0.27,
+  "w": 82.44,
+  "fw": 0.24,
+  "menschen": 631500
+ },
+ {
+  "id": "CZ072",
+  "name": "Zlínský kraj",
+  "land": "CZ",
+  "m": 76.47,
+  "fm": 0.29,
+  "w": 83.05,
+  "fw": 0.25,
+  "menschen": 578998
+ },
+ {
+  "id": "CZ080",
+  "name": "Moravskoslezský kraj",
+  "land": "CZ",
+  "m": 74.85,
+  "fm": 0.2,
+  "w": 81.47,
+  "fw": 0.18,
+  "menschen": 1182613
+ },
+ {
+  "id": "DE111",
+  "name": "Stuttgart, Stadtkreis",
+  "land": "DE",
+  "m": 80.51,
+  "fm": 0.27,
+  "w": 84.37,
+  "fw": 0.25,
+  "menschen": 612663
+ },
+ {
+  "id": "DE112",
+  "name": "Böblingen",
+  "land": "DE",
+  "m": 81.07,
+  "fm": 0.31,
+  "w": 84.71,
+  "fw": 0.29,
+  "menschen": 395167
+ },
+ {
+  "id": "DE113",
+  "name": "Esslingen",
+  "land": "DE",
+  "m": 80.51,
+  "fm": 0.28,
+  "w": 84.35,
+  "fw": 0.26,
+  "menschen": 536601
+ },
+ {
+  "id": "DE114",
+  "name": "Göppingen",
+  "land": "DE",
+  "m": 79.49,
+  "fm": 0.41,
+  "w": 84.11,
+  "fw": 0.35,
+  "menschen": 258809
+ },
+ {
+  "id": "DE115",
+  "name": "Ludwigsburg",
+  "land": "DE",
+  "m": 80.26,
+  "fm": 0.28,
+  "w": 84.57,
+  "fw": 0.25,
+  "menschen": 535374
+ },
+ {
+  "id": "DE116",
+  "name": "Rems-Murr-Kreis",
+  "land": "DE",
+  "m": 80.12,
+  "fm": 0.32,
+  "w": 84.34,
+  "fw": 0.29,
+  "menschen": 440696
+ },
+ {
+  "id": "DE117",
+  "name": "Heilbronn, Stadtkreis",
+  "land": "DE",
+  "m": 78.84,
+  "fm": 0.58,
+  "w": 83,
+  "fw": 0.55,
+  "menschen": 131986
+ },
+ {
+  "id": "DE118",
+  "name": "Heilbronn, Landkreis",
+  "land": "DE",
+  "m": 79.88,
+  "fm": 0.33,
+  "w": 83.85,
+  "fw": 0.32,
+  "menschen": 353877
+ },
+ {
+  "id": "DE119",
+  "name": "Hohenlohekreis",
+  "land": "DE",
+  "m": 79.47,
+  "fm": 0.6,
+  "w": 84.08,
+  "fw": 0.54,
+  "menschen": 115644
+ },
+ {
+  "id": "DE11A",
+  "name": "Schwäbisch Hall",
+  "land": "DE",
+  "m": 78.86,
+  "fm": 0.45,
+  "w": 83.41,
+  "fw": 0.42,
+  "menschen": 200902
+ },
+ {
+  "id": "DE11B",
+  "name": "Main-Tauber-Kreis",
+  "land": "DE",
+  "m": 79.23,
+  "fm": 0.57,
+  "w": 83.59,
+  "fw": 0.52,
+  "menschen": 133169
+ },
+ {
+  "id": "DE11C",
+  "name": "Heidenheim",
+  "land": "DE",
+  "m": 79.45,
+  "fm": 0.56,
+  "w": 83.8,
+  "fw": 0.53,
+  "menschen": 135235
+ },
+ {
+  "id": "DE11D",
+  "name": "Ostalbkreis",
+  "land": "DE",
+  "m": 79.79,
+  "fm": 0.36,
+  "w": 83.74,
+  "fw": 0.34,
+  "menschen": 317427
+ },
+ {
+  "id": "DE121",
+  "name": "Baden-Baden, Stadtkreis",
+  "land": "DE",
+  "m": 79.3,
+  "fm": 0.93,
+  "w": 84.47,
+  "fw": 0.75,
+  "menschen": 56881
+ },
+ {
+  "id": "DE122",
+  "name": "Karlsruhe, Stadtkreis",
+  "land": "DE",
+  "m": 79.85,
+  "fm": 0.38,
+  "w": 84.04,
+  "fw": 0.36,
+  "menschen": 309050
+ },
+ {
+  "id": "DE123",
+  "name": "Karlsruhe, Landkreis",
+  "land": "DE",
+  "m": 80.06,
+  "fm": 0.3,
+  "w": 84.15,
+  "fw": 0.27,
+  "menschen": 456264
+ },
+ {
+  "id": "DE124",
+  "name": "Rastatt",
+  "land": "DE",
+  "m": 79.49,
+  "fm": 0.43,
+  "w": 83.75,
+  "fw": 0.38,
+  "menschen": 230737
+ },
+ {
+  "id": "DE125",
+  "name": "Heidelberg, Stadtkreis",
+  "land": "DE",
+  "m": 80.3,
+  "fm": 0.55,
+  "w": 84.08,
+  "fw": 0.47,
+  "menschen": 155756
+ },
+ {
+  "id": "DE126",
+  "name": "Mannheim, Stadtkreis",
+  "land": "DE",
+  "m": 78.62,
+  "fm": 0.38,
+  "w": 83.21,
+  "fw": 0.35,
+  "menschen": 318035
+ },
+ {
+  "id": "DE127",
+  "name": "Neckar-Odenwald-Kreis",
+  "land": "DE",
+  "m": 78.88,
+  "fm": 0.54,
+  "w": 83.42,
+  "fw": 0.49,
+  "menschen": 145263
+ },
+ {
+  "id": "DE128",
+  "name": "Rhein-Neckar-Kreis",
+  "land": "DE",
+  "m": 80.08,
+  "fm": 0.28,
+  "w": 83.99,
+  "fw": 0.24,
+  "menschen": 558561
+ },
+ {
+  "id": "DE129",
+  "name": "Pforzheim, Stadtkreis",
+  "land": "DE",
+  "m": 78.1,
+  "fm": 0.6,
+  "w": 83.74,
+  "fw": 0.53,
+  "menschen": 134912
+ },
+ {
+  "id": "DE12A",
+  "name": "Calw",
+  "land": "DE",
+  "m": 79.65,
+  "fm": 0.52,
+  "w": 83.95,
+  "fw": 0.47,
+  "menschen": 161251
+ },
+ {
+  "id": "DE12B",
+  "name": "Enzkreis",
+  "land": "DE",
+  "m": 80.08,
+  "fm": 0.45,
+  "w": 84.12,
+  "fw": 0.43,
+  "menschen": 199745
+ },
+ {
+  "id": "DE12C",
+  "name": "Freudenstadt",
+  "land": "DE",
+  "m": 79.06,
+  "fm": 0.62,
+  "w": 83.77,
+  "fw": 0.54,
+  "menschen": 121958
+ },
+ {
+  "id": "DE131",
+  "name": "Freiburg im Breisgau, Stadtkreis",
+  "land": "DE",
+  "m": 80.78,
+  "fm": 0.46,
+  "w": 84.17,
+  "fw": 0.41,
+  "menschen": 237460
+ },
+ {
+  "id": "DE132",
+  "name": "Breisgau-Hochschwarzwald",
+  "land": "DE",
+  "m": 81,
+  "fm": 0.39,
+  "w": 84.68,
+  "fw": 0.35,
+  "menschen": 272558
+ },
+ {
+  "id": "DE133",
+  "name": "Emmendingen",
+  "land": "DE",
+  "m": 80.38,
+  "fm": 0.48,
+  "w": 84.2,
+  "fw": 0.45,
+  "menschen": 169787
+ },
+ {
+  "id": "DE134",
+  "name": "Ortenaukreis",
+  "land": "DE",
+  "m": 79.45,
+  "fm": 0.31,
+  "w": 84.08,
+  "fw": 0.29,
+  "menschen": 444858
+ },
+ {
+  "id": "DE135",
+  "name": "Rottweil",
+  "land": "DE",
+  "m": 79.21,
+  "fm": 0.55,
+  "w": 84.01,
+  "fw": 0.49,
+  "menschen": 140237
+ },
+ {
+  "id": "DE136",
+  "name": "Schwarzwald-Baar-Kreis",
+  "land": "DE",
+  "m": 79.47,
+  "fm": 0.46,
+  "w": 84.08,
+  "fw": 0.4,
+  "menschen": 214065
+ },
+ {
+  "id": "DE137",
+  "name": "Tuttlingen",
+  "land": "DE",
+  "m": 79.55,
+  "fm": 0.54,
+  "w": 83.91,
+  "fw": 0.54,
+  "menschen": 145208
+ },
+ {
+  "id": "DE138",
+  "name": "Konstanz",
+  "land": "DE",
+  "m": 80.14,
+  "fm": 0.39,
+  "w": 83.83,
+  "fw": 0.35,
+  "menschen": 291841
+ },
+ {
+  "id": "DE139",
+  "name": "Lörrach",
+  "land": "DE",
+  "m": 80.34,
+  "fm": 0.42,
+  "w": 83.89,
+  "fw": 0.39,
+  "menschen": 238263
+ },
+ {
+  "id": "DE13A",
+  "name": "Waldshut",
+  "land": "DE",
+  "m": 79.33,
+  "fm": 0.51,
+  "w": 83.84,
+  "fw": 0.46,
+  "menschen": 171579
+ },
+ {
+  "id": "DE141",
+  "name": "Reutlingen",
+  "land": "DE",
+  "m": 80.36,
+  "fm": 0.38,
+  "w": 84.43,
+  "fw": 0.35,
+  "menschen": 293483
+ },
+ {
+  "id": "DE142",
+  "name": "Tübingen, Landkreis",
+  "land": "DE",
+  "m": 81.27,
+  "fm": 0.44,
+  "w": 85.41,
+  "fw": 0.4,
+  "menschen": 233546
+ },
+ {
+  "id": "DE143",
+  "name": "Zollernalbkreis",
+  "land": "DE",
+  "m": 79.12,
+  "fm": 0.47,
+  "w": 83.37,
+  "fw": 0.44,
+  "menschen": 193326
+ },
+ {
+  "id": "DE144",
+  "name": "Ulm, Stadtkreis",
+  "land": "DE",
+  "m": 79.99,
+  "fm": 0.6,
+  "w": 84.1,
+  "fw": 0.58,
+  "menschen": 129882
+ },
+ {
+  "id": "DE145",
+  "name": "Alb-Donau-Kreis",
+  "land": "DE",
+  "m": 80.24,
+  "fm": 0.45,
+  "w": 84.44,
+  "fw": 0.41,
+  "menschen": 202354
+ },
+ {
+  "id": "DE146",
+  "name": "Biberach",
+  "land": "DE",
+  "m": 79.75,
+  "fm": 0.47,
+  "w": 84.47,
+  "fw": 0.42,
+  "menschen": 207415
+ },
+ {
+  "id": "DE147",
+  "name": "Bodenseekreis",
+  "land": "DE",
+  "m": 80.89,
+  "fm": 0.43,
+  "w": 84.99,
+  "fw": 0.39,
+  "menschen": 220804
+ },
+ {
+  "id": "DE148",
+  "name": "Ravensburg",
+  "land": "DE",
+  "m": 80.2,
+  "fm": 0.38,
+  "w": 84.28,
+  "fw": 0.35,
+  "menschen": 291102
+ },
+ {
+  "id": "DE149",
+  "name": "Sigmaringen",
+  "land": "DE",
+  "m": 79.67,
+  "fm": 0.59,
+  "w": 83.82,
+  "fw": 0.55,
+  "menschen": 132167
+ },
+ {
+  "id": "DE211",
+  "name": "Ingolstadt, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.87,
+  "fm": 0.56,
+  "w": 83.22,
+  "fw": 0.53,
+  "menschen": 141185
+ },
+ {
+  "id": "DE212",
+  "name": "München, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 80.46,
+  "fm": 0.18,
+  "w": 84.57,
+  "fw": 0.16,
+  "menschen": 1505005
+ },
+ {
+  "id": "DE213",
+  "name": "Rosenheim, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.53,
+  "fm": 0.88,
+  "w": 84.57,
+  "fw": 0.78,
+  "menschen": 65274
+ },
+ {
+  "id": "DE214",
+  "name": "Altötting",
+  "land": "DE",
+  "m": 78.71,
+  "fm": 0.61,
+  "w": 82.88,
+  "fw": 0.57,
+  "menschen": 113938
+ },
+ {
+  "id": "DE215",
+  "name": "Berchtesgadener Land",
+  "land": "DE",
+  "m": 79.83,
+  "fm": 0.64,
+  "w": 84.09,
+  "fw": 0.56,
+  "menschen": 105292
+ },
+ {
+  "id": "DE216",
+  "name": "Bad Tölz-Wolfratshausen",
+  "land": "DE",
+  "m": 80.87,
+  "fm": 0.58,
+  "w": 84.46,
+  "fw": 0.48,
+  "menschen": 130248
+ },
+ {
+  "id": "DE217",
+  "name": "Dachau",
+  "land": "DE",
+  "m": 79.98,
+  "fm": 0.5,
+  "w": 83.76,
+  "fw": 0.47,
+  "menschen": 153595
+ },
+ {
+  "id": "DE218",
+  "name": "Ebersberg",
+  "land": "DE",
+  "m": 81.44,
+  "fm": 0.51,
+  "w": 84.57,
+  "fw": 0.48,
+  "menschen": 144225
+ },
+ {
+  "id": "DE219",
+  "name": "Eichstätt",
+  "land": "DE",
+  "m": 80.98,
+  "fm": 0.52,
+  "w": 84.65,
+  "fw": 0.52,
+  "menschen": 135668
+ },
+ {
+  "id": "DE21A",
+  "name": "Erding",
+  "land": "DE",
+  "m": 80.15,
+  "fm": 0.53,
+  "w": 83.75,
+  "fw": 0.52,
+  "menschen": 140127
+ },
+ {
+  "id": "DE21B",
+  "name": "Freising",
+  "land": "DE",
+  "m": 80.18,
+  "fm": 0.47,
+  "w": 84.37,
+  "fw": 0.43,
+  "menschen": 184564
+ },
+ {
+  "id": "DE21C",
+  "name": "Fürstenfeldbruck",
+  "land": "DE",
+  "m": 80.69,
+  "fm": 0.44,
+  "w": 84.6,
+  "fw": 0.38,
+  "menschen": 218227
+ },
+ {
+  "id": "DE21D",
+  "name": "Garmisch-Partenkirchen",
+  "land": "DE",
+  "m": 80.38,
+  "fm": 0.71,
+  "w": 84.54,
+  "fw": 0.62,
+  "menschen": 89296
+ },
+ {
+  "id": "DE21E",
+  "name": "Landsberg am Lech",
+  "land": "DE",
+  "m": 80.95,
+  "fm": 0.6,
+  "w": 85.09,
+  "fw": 0.52,
+  "menschen": 122107
+ },
+ {
+  "id": "DE21F",
+  "name": "Miesbach",
+  "land": "DE",
+  "m": 80.96,
+  "fm": 0.66,
+  "w": 84.97,
+  "fw": 0.61,
+  "menschen": 97152
+ },
+ {
+  "id": "DE21G",
+  "name": "Mühldorf a. Inn",
+  "land": "DE",
+  "m": 77.7,
+  "fm": 0.63,
+  "w": 83.33,
+  "fw": 0.54,
+  "menschen": 122037
+ },
+ {
+  "id": "DE21H",
+  "name": "München, Landkreis",
+  "land": "DE",
+  "m": 82.01,
+  "fm": 0.33,
+  "w": 85.06,
+  "fw": 0.29,
+  "menschen": 354396
+ },
+ {
+  "id": "DE21I",
+  "name": "Neuburg-Schrobenhausen",
+  "land": "DE",
+  "m": 78.74,
+  "fm": 0.65,
+  "w": 82.93,
+  "fw": 0.61,
+  "menschen": 99364
+ },
+ {
+  "id": "DE21J",
+  "name": "Pfaffenhofen a. d. Ilm",
+  "land": "DE",
+  "m": 79.8,
+  "fm": 0.55,
+  "w": 83.53,
+  "fw": 0.53,
+  "menschen": 130781
+ },
+ {
+  "id": "DE21K",
+  "name": "Rosenheim, Landkreis",
+  "land": "DE",
+  "m": 79.78,
+  "fm": 0.41,
+  "w": 84.28,
+  "fw": 0.36,
+  "menschen": 258637
+ },
+ {
+  "id": "DE21L",
+  "name": "Starnberg",
+  "land": "DE",
+  "m": 81.87,
+  "fm": 0.53,
+  "w": 85.33,
+  "fw": 0.49,
+  "menschen": 139329
+ },
+ {
+  "id": "DE21M",
+  "name": "Traunstein",
+  "land": "DE",
+  "m": 79.85,
+  "fm": 0.51,
+  "w": 84.6,
+  "fw": 0.43,
+  "menschen": 175144
+ },
+ {
+  "id": "DE21N",
+  "name": "Weilheim-Schongau",
+  "land": "DE",
+  "m": 79.96,
+  "fm": 0.56,
+  "w": 84.19,
+  "fw": 0.5,
+  "menschen": 138957
+ },
+ {
+  "id": "DE221",
+  "name": "Landshut, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.2,
+  "fm": 0.82,
+  "w": 82.53,
+  "fw": 0.72,
+  "menschen": 71863
+ },
+ {
+  "id": "DE222",
+  "name": "Passau, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.67,
+  "fm": 0.93,
+  "w": 83.53,
+  "fw": 0.83,
+  "menschen": 53039
+ },
+ {
+  "id": "DE223",
+  "name": "Straubing, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.35,
+  "fm": 1.03,
+  "w": 82.3,
+  "fw": 0.95,
+  "menschen": 49002
+ },
+ {
+  "id": "DE224",
+  "name": "Deggendorf",
+  "land": "DE",
+  "m": 78.07,
+  "fm": 0.57,
+  "w": 83.02,
+  "fw": 0.56,
+  "menschen": 121844
+ },
+ {
+  "id": "DE225",
+  "name": "Freyung-Grafenau",
+  "land": "DE",
+  "m": 77.97,
+  "fm": 0.76,
+  "w": 82.67,
+  "fw": 0.68,
+  "menschen": 78710
+ },
+ {
+  "id": "DE226",
+  "name": "Kelheim",
+  "land": "DE",
+  "m": 79.36,
+  "fm": 0.57,
+  "w": 83.76,
+  "fw": 0.49,
+  "menschen": 126037
+ },
+ {
+  "id": "DE227",
+  "name": "Landshut, Landkreis",
+  "land": "DE",
+  "m": 79.56,
+  "fm": 0.5,
+  "w": 83.74,
+  "fw": 0.48,
+  "menschen": 162170
+ },
+ {
+  "id": "DE228",
+  "name": "Passau, Landkreis",
+  "land": "DE",
+  "m": 78.81,
+  "fm": 0.48,
+  "w": 83.72,
+  "fw": 0.43,
+  "menschen": 194699
+ },
+ {
+  "id": "DE229",
+  "name": "Regen",
+  "land": "DE",
+  "m": 77.17,
+  "fm": 0.78,
+  "w": 82.89,
+  "fw": 0.64,
+  "menschen": 77267
+ },
+ {
+  "id": "DE22A",
+  "name": "Rottal-Inn",
+  "land": "DE",
+  "m": 78.69,
+  "fm": 0.58,
+  "w": 82.66,
+  "fw": 0.55,
+  "menschen": 120497
+ },
+ {
+  "id": "DE22B",
+  "name": "Straubing-Bogen",
+  "land": "DE",
+  "m": 79.78,
+  "fm": 0.6,
+  "w": 83.49,
+  "fw": 0.61,
+  "menschen": 103041
+ },
+ {
+  "id": "DE22C",
+  "name": "Dingolfing-Landau",
+  "land": "DE",
+  "m": 79.06,
+  "fm": 0.63,
+  "w": 83.33,
+  "fw": 0.59,
+  "menschen": 101035
+ },
+ {
+  "id": "DE231",
+  "name": "Amberg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.66,
+  "fm": 1.01,
+  "w": 82.13,
+  "fw": 0.98,
+  "menschen": 42553
+ },
+ {
+  "id": "DE232",
+  "name": "Regensburg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.69,
+  "fm": 0.57,
+  "w": 82.37,
+  "fw": 0.52,
+  "menschen": 151389
+ },
+ {
+  "id": "DE233",
+  "name": "Weiden i. d. Opf, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.27,
+  "fm": 1.01,
+  "w": 81.76,
+  "fw": 1.02,
+  "menschen": 42444
+ },
+ {
+  "id": "DE234",
+  "name": "Amberg-Sulzbach",
+  "land": "DE",
+  "m": 78.43,
+  "fm": 0.63,
+  "w": 83.09,
+  "fw": 0.57,
+  "menschen": 103982
+ },
+ {
+  "id": "DE235",
+  "name": "Cham",
+  "land": "DE",
+  "m": 78.21,
+  "fm": 0.56,
+  "w": 83.12,
+  "fw": 0.52,
+  "menschen": 128534
+ },
+ {
+  "id": "DE236",
+  "name": "Neumarkt i. d. OPf.",
+  "land": "DE",
+  "m": 79.19,
+  "fm": 0.56,
+  "w": 83.21,
+  "fw": 0.53,
+  "menschen": 138693
+ },
+ {
+  "id": "DE237",
+  "name": "Neustadt a. d. Waldnaab",
+  "land": "DE",
+  "m": 78.31,
+  "fm": 0.69,
+  "w": 82.99,
+  "fw": 0.6,
+  "menschen": 96049
+ },
+ {
+  "id": "DE238",
+  "name": "Regensburg, Landkreis",
+  "land": "DE",
+  "m": 79.85,
+  "fm": 0.46,
+  "w": 83.8,
+  "fw": 0.41,
+  "menschen": 196213
+ },
+ {
+  "id": "DE239",
+  "name": "Schwandorf",
+  "land": "DE",
+  "m": 78.12,
+  "fm": 0.52,
+  "w": 82.87,
+  "fw": 0.5,
+  "menschen": 149312
+ },
+ {
+  "id": "DE23A",
+  "name": "Tirschenreuth",
+  "land": "DE",
+  "m": 77.42,
+  "fm": 0.77,
+  "w": 81.65,
+  "fw": 0.71,
+  "menschen": 72210
+ },
+ {
+  "id": "DE241",
+  "name": "Bamberg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.3,
+  "fm": 0.77,
+  "w": 82.9,
+  "fw": 0.76,
+  "menschen": 77150
+ },
+ {
+  "id": "DE242",
+  "name": "Bayreuth, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.5,
+  "fm": 0.79,
+  "w": 82.96,
+  "fw": 0.74,
+  "menschen": 72940
+ },
+ {
+  "id": "DE243",
+  "name": "Coburg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.92,
+  "fm": 1.12,
+  "w": 82.61,
+  "fw": 0.95,
+  "menschen": 41064
+ },
+ {
+  "id": "DE244",
+  "name": "Hof, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.71,
+  "fm": 0.94,
+  "w": 81.74,
+  "fw": 0.87,
+  "menschen": 46778
+ },
+ {
+  "id": "DE245",
+  "name": "Bamberg, Landkreis",
+  "land": "DE",
+  "m": 79.17,
+  "fm": 0.52,
+  "w": 83.17,
+  "fw": 0.48,
+  "menschen": 147777
+ },
+ {
+  "id": "DE246",
+  "name": "Bayreuth, Landkreis",
+  "land": "DE",
+  "m": 78.89,
+  "fm": 0.62,
+  "w": 83.19,
+  "fw": 0.57,
+  "menschen": 103215
+ },
+ {
+  "id": "DE247",
+  "name": "Coburg, Landkreis",
+  "land": "DE",
+  "m": 78.16,
+  "fm": 0.69,
+  "w": 82.75,
+  "fw": 0.62,
+  "menschen": 84468
+ },
+ {
+  "id": "DE248",
+  "name": "Forchheim",
+  "land": "DE",
+  "m": 79.06,
+  "fm": 0.59,
+  "w": 83.79,
+  "fw": 0.51,
+  "menschen": 116184
+ },
+ {
+  "id": "DE249",
+  "name": "Hof, Landkreis",
+  "land": "DE",
+  "m": 76.5,
+  "fm": 0.73,
+  "w": 82.04,
+  "fw": 0.6,
+  "menschen": 92191
+ },
+ {
+  "id": "DE24A",
+  "name": "Kronach",
+  "land": "DE",
+  "m": 78.56,
+  "fm": 0.76,
+  "w": 83.06,
+  "fw": 0.75,
+  "menschen": 64545
+ },
+ {
+  "id": "DE24B",
+  "name": "Kulmbach",
+  "land": "DE",
+  "m": 77.93,
+  "fm": 0.77,
+  "w": 82.69,
+  "fw": 0.75,
+  "menschen": 71518
+ },
+ {
+  "id": "DE24C",
+  "name": "Lichtenfels",
+  "land": "DE",
+  "m": 77.12,
+  "fm": 0.82,
+  "w": 82.11,
+  "fw": 0.72,
+  "menschen": 67379
+ },
+ {
+  "id": "DE24D",
+  "name": "Wunsiedel i. Fichtelgebirge",
+  "land": "DE",
+  "m": 76.31,
+  "fm": 0.83,
+  "w": 81.89,
+  "fw": 0.71,
+  "menschen": 70549
+ },
+ {
+  "id": "DE251",
+  "name": "Ansbach, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.26,
+  "fm": 1.1,
+  "w": 81.19,
+  "fw": 1.05,
+  "menschen": 40742
+ },
+ {
+  "id": "DE252",
+  "name": "Erlangen, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.77,
+  "fm": 0.66,
+  "w": 84.04,
+  "fw": 0.57,
+  "menschen": 115928
+ },
+ {
+  "id": "DE253",
+  "name": "Fürth, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.73,
+  "fm": 0.56,
+  "w": 82.88,
+  "fw": 0.5,
+  "menschen": 132036
+ },
+ {
+  "id": "DE254",
+  "name": "Nürnberg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.14,
+  "fm": 0.3,
+  "w": 82.94,
+  "fw": 0.26,
+  "menschen": 529508
+ },
+ {
+  "id": "DE255",
+  "name": "Schwabach, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.96,
+  "fm": 1,
+  "w": 83.37,
+  "fw": 0.85,
+  "menschen": 40835
+ },
+ {
+  "id": "DE256",
+  "name": "Ansbach, Landkreis",
+  "land": "DE",
+  "m": 78.67,
+  "fm": 0.49,
+  "w": 83.16,
+  "fw": 0.46,
+  "menschen": 187633
+ },
+ {
+  "id": "DE257",
+  "name": "Erlangen-Höchstadt",
+  "land": "DE",
+  "m": 79.79,
+  "fm": 0.56,
+  "w": 84.09,
+  "fw": 0.5,
+  "menschen": 138325
+ },
+ {
+  "id": "DE258",
+  "name": "Fürth, Landkreis",
+  "land": "DE",
+  "m": 79.84,
+  "fm": 0.57,
+  "w": 83.77,
+  "fw": 0.52,
+  "menschen": 117719
+ },
+ {
+  "id": "DE259",
+  "name": "Nürnberger Land",
+  "land": "DE",
+  "m": 79.07,
+  "fm": 0.48,
+  "w": 83.75,
+  "fw": 0.41,
+  "menschen": 168813
+ },
+ {
+  "id": "DE25A",
+  "name": "Neustadt a. d. Aisch-Bad Windsheim",
+  "land": "DE",
+  "m": 78.58,
+  "fm": 0.64,
+  "w": 82.94,
+  "fw": 0.55,
+  "menschen": 101043
+ },
+ {
+  "id": "DE25B",
+  "name": "Roth",
+  "land": "DE",
+  "m": 79.54,
+  "fm": 0.55,
+  "w": 83.61,
+  "fw": 0.52,
+  "menschen": 128632
+ },
+ {
+  "id": "DE25C",
+  "name": "Weißenburg-Gunzenhausen",
+  "land": "DE",
+  "m": 78.23,
+  "fm": 0.69,
+  "w": 83.31,
+  "fw": 0.6,
+  "menschen": 94695
+ },
+ {
+  "id": "DE261",
+  "name": "Aschaffenburg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.61,
+  "fm": 0.8,
+  "w": 83.6,
+  "fw": 0.68,
+  "menschen": 73091
+ },
+ {
+  "id": "DE262",
+  "name": "Schweinfurt, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.41,
+  "fm": 0.91,
+  "w": 82.38,
+  "fw": 0.88,
+  "menschen": 54481
+ },
+ {
+  "id": "DE263",
+  "name": "Würzburg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.1,
+  "fm": 0.61,
+  "w": 83.33,
+  "fw": 0.56,
+  "menschen": 133258
+ },
+ {
+  "id": "DE264",
+  "name": "Aschaffenburg, Landkreis",
+  "land": "DE",
+  "m": 79.53,
+  "fm": 0.5,
+  "w": 84.32,
+  "fw": 0.41,
+  "menschen": 170945
+ },
+ {
+  "id": "DE265",
+  "name": "Bad Kissingen",
+  "land": "DE",
+  "m": 79.6,
+  "fm": 0.63,
+  "w": 83.38,
+  "fw": 0.62,
+  "menschen": 103489
+ },
+ {
+  "id": "DE266",
+  "name": "Rhön-Grabfeld",
+  "land": "DE",
+  "m": 78.91,
+  "fm": 0.73,
+  "w": 83.45,
+  "fw": 0.73,
+  "menschen": 79375
+ },
+ {
+  "id": "DE267",
+  "name": "Haßberge",
+  "land": "DE",
+  "m": 78.63,
+  "fm": 0.7,
+  "w": 83.6,
+  "fw": 0.65,
+  "menschen": 83869
+ },
+ {
+  "id": "DE268",
+  "name": "Kitzingen",
+  "land": "DE",
+  "m": 79.07,
+  "fm": 0.65,
+  "w": 83.01,
+  "fw": 0.64,
+  "menschen": 91287
+ },
+ {
+  "id": "DE269",
+  "name": "Miltenberg",
+  "land": "DE",
+  "m": 79.24,
+  "fm": 0.57,
+  "w": 83.45,
+  "fw": 0.51,
+  "menschen": 127547
+ },
+ {
+  "id": "DE26A",
+  "name": "Main-Spessart",
+  "land": "DE",
+  "m": 79.29,
+  "fm": 0.58,
+  "w": 83.9,
+  "fw": 0.49,
+  "menschen": 125282
+ },
+ {
+  "id": "DE26B",
+  "name": "Schweinfurt, Landkreis",
+  "land": "DE",
+  "m": 79.25,
+  "fm": 0.61,
+  "w": 83.42,
+  "fw": 0.55,
+  "menschen": 113977
+ },
+ {
+  "id": "DE26C",
+  "name": "Würzburg, Landkreis",
+  "land": "DE",
+  "m": 80.93,
+  "fm": 0.48,
+  "w": 85.25,
+  "fw": 0.44,
+  "menschen": 162216
+ },
+ {
+  "id": "DE271",
+  "name": "Augsburg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.56,
+  "fm": 0.4,
+  "w": 83.21,
+  "fw": 0.37,
+  "menschen": 301105
+ },
+ {
+  "id": "DE272",
+  "name": "Kaufbeuren, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.41,
+  "fm": 0.95,
+  "w": 83.1,
+  "fw": 0.95,
+  "menschen": 46193
+ },
+ {
+  "id": "DE273",
+  "name": "Kempten (Allgäu), Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.23,
+  "fm": 0.85,
+  "w": 84.12,
+  "fw": 0.67,
+  "menschen": 67645
+ },
+ {
+  "id": "DE274",
+  "name": "Memmingen, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.01,
+  "fm": 1.09,
+  "w": 83.84,
+  "fw": 0.89,
+  "menschen": 44192
+ },
+ {
+  "id": "DE275",
+  "name": "Aichach-Friedberg",
+  "land": "DE",
+  "m": 80.36,
+  "fm": 0.57,
+  "w": 84.43,
+  "fw": 0.49,
+  "menschen": 136803
+ },
+ {
+  "id": "DE276",
+  "name": "Augsburg, Landkreis",
+  "land": "DE",
+  "m": 80.29,
+  "fm": 0.39,
+  "w": 84.48,
+  "fw": 0.34,
+  "menschen": 262811
+ },
+ {
+  "id": "DE277",
+  "name": "Dillingen a.d. Donau",
+  "land": "DE",
+  "m": 79.57,
+  "fm": 0.67,
+  "w": 83.69,
+  "fw": 0.59,
+  "menschen": 98899
+ },
+ {
+  "id": "DE278",
+  "name": "Günzburg",
+  "land": "DE",
+  "m": 79.15,
+  "fm": 0.57,
+  "w": 83.44,
+  "fw": 0.55,
+  "menschen": 129846
+ },
+ {
+  "id": "DE279",
+  "name": "Neu-Ulm",
+  "land": "DE",
+  "m": 80,
+  "fm": 0.48,
+  "w": 83.48,
+  "fw": 0.45,
+  "menschen": 183595
+ },
+ {
+  "id": "DE27A",
+  "name": "Lindau (Bodensee)",
+  "land": "DE",
+  "m": 79.75,
+  "fm": 0.7,
+  "w": 83.96,
+  "fw": 0.63,
+  "menschen": 82411
+ },
+ {
+  "id": "DE27B",
+  "name": "Ostallgäu",
+  "land": "DE",
+  "m": 80.65,
+  "fm": 0.53,
+  "w": 84.06,
+  "fw": 0.5,
+  "menschen": 142047
+ },
+ {
+  "id": "DE27C",
+  "name": "Unterallgäu",
+  "land": "DE",
+  "m": 79.58,
+  "fm": 0.51,
+  "w": 83.53,
+  "fw": 0.49,
+  "menschen": 147255
+ },
+ {
+  "id": "DE27D",
+  "name": "Donau-Ries",
+  "land": "DE",
+  "m": 78.74,
+  "fm": 0.58,
+  "w": 83.65,
+  "fw": 0.52,
+  "menschen": 135098
+ },
+ {
+  "id": "DE27E",
+  "name": "Oberallgäu",
+  "land": "DE",
+  "m": 80.62,
+  "fm": 0.52,
+  "w": 84.5,
+  "fw": 0.46,
+  "menschen": 155413
+ },
+ {
+  "id": "DE300",
+  "name": "Berlin",
+  "land": "DE",
+  "m": 78.41,
+  "fm": 0.11,
+  "w": 83.29,
+  "fw": 0.1,
+  "menschen": 3685265
+ },
+ {
+  "id": "DE401",
+  "name": "Brandenburg an der Havel, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 75.97,
+  "fm": 0.83,
+  "w": 82.37,
+  "fw": 0.79,
+  "menschen": 74113
+ },
+ {
+  "id": "DE402",
+  "name": "Cottbus, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 75.98,
+  "fm": 0.77,
+  "w": 82.86,
+  "fw": 0.66,
+  "menschen": 95123
+ },
+ {
+  "id": "DE403",
+  "name": "Frankfurt (Oder), Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.43,
+  "fm": 0.98,
+  "w": 82.34,
+  "fw": 0.89,
+  "menschen": 57107
+ },
+ {
+  "id": "DE404",
+  "name": "Potsdam, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.27,
+  "fm": 0.51,
+  "w": 84.32,
+  "fw": 0.45,
+  "menschen": 184754
+ },
+ {
+  "id": "DE405",
+  "name": "Barnim",
+  "land": "DE",
+  "m": 78.15,
+  "fm": 0.47,
+  "w": 83.47,
+  "fw": 0.42,
+  "menschen": 194169
+ },
+ {
+  "id": "DE406",
+  "name": "Dahme-Spreewald",
+  "land": "DE",
+  "m": 78.57,
+  "fm": 0.49,
+  "w": 83.77,
+  "fw": 0.44,
+  "menschen": 178793
+ },
+ {
+  "id": "DE407",
+  "name": "Elbe-Elster",
+  "land": "DE",
+  "m": 76.5,
+  "fm": 0.68,
+  "w": 82.6,
+  "fw": 0.65,
+  "menschen": 97967
+ },
+ {
+  "id": "DE408",
+  "name": "Havelland",
+  "land": "DE",
+  "m": 78.11,
+  "fm": 0.5,
+  "w": 83.31,
+  "fw": 0.43,
+  "menschen": 170834
+ },
+ {
+  "id": "DE409",
+  "name": "Märkisch-Oderland",
+  "land": "DE",
+  "m": 77.92,
+  "fm": 0.46,
+  "w": 83.25,
+  "fw": 0.43,
+  "menschen": 197817
+ },
+ {
+  "id": "DE40A",
+  "name": "Oberhavel",
+  "land": "DE",
+  "m": 78.62,
+  "fm": 0.43,
+  "w": 83.8,
+  "fw": 0.38,
+  "menschen": 217690
+ },
+ {
+  "id": "DE40B",
+  "name": "Oberspreewald-Lausitz",
+  "land": "DE",
+  "m": 75.89,
+  "fm": 0.66,
+  "w": 83.59,
+  "fw": 0.59,
+  "menschen": 107793
+ },
+ {
+  "id": "DE40C",
+  "name": "Oder-Spree",
+  "land": "DE",
+  "m": 77.44,
+  "fm": 0.52,
+  "w": 83.26,
+  "fw": 0.45,
+  "menschen": 179817
+ },
+ {
+  "id": "DE40D",
+  "name": "Ostprignitz-Ruppin",
+  "land": "DE",
+  "m": 76.73,
+  "fm": 0.7,
+  "w": 82.55,
+  "fw": 0.64,
+  "menschen": 99152
+ },
+ {
+  "id": "DE40E",
+  "name": "Potsdam-Mittelmark",
+  "land": "DE",
+  "m": 79.52,
+  "fm": 0.41,
+  "w": 84.6,
+  "fw": 0.37,
+  "menschen": 221268
+ },
+ {
+  "id": "DE40F",
+  "name": "Prignitz",
+  "land": "DE",
+  "m": 75.97,
+  "fm": 0.82,
+  "w": 82.53,
+  "fw": 0.69,
+  "menschen": 75595
+ },
+ {
+  "id": "DE40G",
+  "name": "Spree-Neiße",
+  "land": "DE",
+  "m": 76.43,
+  "fm": 0.69,
+  "w": 83.16,
+  "fw": 0.6,
+  "menschen": 109635
+ },
+ {
+  "id": "DE40H",
+  "name": "Teltow-Fläming",
+  "land": "DE",
+  "m": 78.01,
+  "fm": 0.48,
+  "w": 83.17,
+  "fw": 0.46,
+  "menschen": 177688
+ },
+ {
+  "id": "DE40I",
+  "name": "Uckermark",
+  "land": "DE",
+  "m": 75.62,
+  "fm": 0.69,
+  "w": 82.8,
+  "fw": 0.57,
+  "menschen": 117432
+ },
+ {
+  "id": "DE501",
+  "name": "Bremen, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.24,
+  "fm": 0.29,
+  "w": 82.32,
+  "fw": 0.27,
+  "menschen": 586271
+ },
+ {
+  "id": "DE502",
+  "name": "Bremerhaven, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 74.63,
+  "fm": 0.68,
+  "w": 80.84,
+  "fw": 0.65,
+  "menschen": 118610
+ },
+ {
+  "id": "DE600",
+  "name": "Hamburg",
+  "land": "DE",
+  "m": 78.55,
+  "fm": 0.16,
+  "w": 83.1,
+  "fw": 0.14,
+  "menschen": 1862565
+ },
+ {
+  "id": "DE711",
+  "name": "Darmstadt, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.86,
+  "fm": 0.54,
+  "w": 83.53,
+  "fw": 0.5,
+  "menschen": 167029
+ },
+ {
+  "id": "DE712",
+  "name": "Frankfurt am Main, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.13,
+  "fm": 0.25,
+  "w": 83.55,
+  "fw": 0.23,
+  "menschen": 756021
+ },
+ {
+  "id": "DE713",
+  "name": "Offenbach am Main, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.39,
+  "fm": 0.59,
+  "w": 82.47,
+  "fw": 0.58,
+  "menschen": 132746
+ },
+ {
+  "id": "DE714",
+  "name": "Wiesbaden, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.12,
+  "fm": 0.41,
+  "w": 83.08,
+  "fw": 0.36,
+  "menschen": 288850
+ },
+ {
+  "id": "DE715",
+  "name": "Bergstraße",
+  "land": "DE",
+  "m": 79.46,
+  "fm": 0.39,
+  "w": 83.17,
+  "fw": 0.35,
+  "menschen": 274169
+ },
+ {
+  "id": "DE716",
+  "name": "Darmstadt-Dieburg",
+  "land": "DE",
+  "m": 79.81,
+  "fm": 0.37,
+  "w": 83.53,
+  "fw": 0.35,
+  "menschen": 302021
+ },
+ {
+  "id": "DE717",
+  "name": "Groß-Gerau",
+  "land": "DE",
+  "m": 78.85,
+  "fm": 0.39,
+  "w": 82.94,
+  "fw": 0.37,
+  "menschen": 268310
+ },
+ {
+  "id": "DE718",
+  "name": "Hochtaunuskreis",
+  "land": "DE",
+  "m": 80.74,
+  "fm": 0.41,
+  "w": 84.89,
+  "fw": 0.37,
+  "menschen": 241664
+ },
+ {
+  "id": "DE719",
+  "name": "Main-Kinzig-Kreis",
+  "land": "DE",
+  "m": 79.07,
+  "fm": 0.31,
+  "w": 83.15,
+  "fw": 0.28,
+  "menschen": 420914
+ },
+ {
+  "id": "DE71A",
+  "name": "Main-Taunus-Kreis",
+  "land": "DE",
+  "m": 80.66,
+  "fm": 0.42,
+  "w": 84.33,
+  "fw": 0.38,
+  "menschen": 238775
+ },
+ {
+  "id": "DE71B",
+  "name": "Odenwaldkreis",
+  "land": "DE",
+  "m": 78.69,
+  "fm": 0.68,
+  "w": 82.82,
+  "fw": 0.62,
+  "menschen": 93846
+ },
+ {
+  "id": "DE71C",
+  "name": "Offenbach, Landkreis",
+  "land": "DE",
+  "m": 79.96,
+  "fm": 0.35,
+  "w": 84.11,
+  "fw": 0.3,
+  "menschen": 358022
+ },
+ {
+  "id": "DE71D",
+  "name": "Rheingau-Taunus-Kreis",
+  "land": "DE",
+  "m": 79.74,
+  "fm": 0.48,
+  "w": 83.73,
+  "fw": 0.41,
+  "menschen": 185651
+ },
+ {
+  "id": "DE71E",
+  "name": "Wetteraukreis",
+  "land": "DE",
+  "m": 79.01,
+  "fm": 0.37,
+  "w": 83.24,
+  "fw": 0.32,
+  "menschen": 311593
+ },
+ {
+  "id": "DE721",
+  "name": "Gießen, Landkreis",
+  "land": "DE",
+  "m": 78.61,
+  "fm": 0.42,
+  "w": 83.06,
+  "fw": 0.38,
+  "menschen": 268418
+ },
+ {
+  "id": "DE722",
+  "name": "Lahn-Dill-Kreis",
+  "land": "DE",
+  "m": 77.55,
+  "fm": 0.43,
+  "w": 82.45,
+  "fw": 0.39,
+  "menschen": 254074
+ },
+ {
+  "id": "DE723",
+  "name": "Limburg-Weilburg",
+  "land": "DE",
+  "m": 77.77,
+  "fm": 0.52,
+  "w": 82.42,
+  "fw": 0.45,
+  "menschen": 173830
+ },
+ {
+  "id": "DE724",
+  "name": "Marburg-Biedenkopf",
+  "land": "DE",
+  "m": 78.35,
+  "fm": 0.43,
+  "w": 83.05,
+  "fw": 0.39,
+  "menschen": 242805
+ },
+ {
+  "id": "DE725",
+  "name": "Vogelsbergkreis",
+  "land": "DE",
+  "m": 78.17,
+  "fm": 0.65,
+  "w": 83.16,
+  "fw": 0.58,
+  "menschen": 101163
+ },
+ {
+  "id": "DE731",
+  "name": "Kassel, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.34,
+  "fm": 0.51,
+  "w": 82.58,
+  "fw": 0.46,
+  "menschen": 197230
+ },
+ {
+  "id": "DE732",
+  "name": "Fulda",
+  "land": "DE",
+  "m": 79.55,
+  "fm": 0.44,
+  "w": 84.19,
+  "fw": 0.39,
+  "menschen": 222283
+ },
+ {
+  "id": "DE733",
+  "name": "Hersfeld-Rotenburg",
+  "land": "DE",
+  "m": 77.95,
+  "fm": 0.61,
+  "w": 82.4,
+  "fw": 0.59,
+  "menschen": 117414
+ },
+ {
+  "id": "DE734",
+  "name": "Kassel, Landkreis",
+  "land": "DE",
+  "m": 78.41,
+  "fm": 0.43,
+  "w": 82.99,
+  "fw": 0.38,
+  "menschen": 231073
+ },
+ {
+  "id": "DE735",
+  "name": "Schwalm-Eder-Kreis",
+  "land": "DE",
+  "m": 78.04,
+  "fm": 0.49,
+  "w": 82.34,
+  "fw": 0.46,
+  "menschen": 180071
+ },
+ {
+  "id": "DE736",
+  "name": "Waldeck-Frankenberg",
+  "land": "DE",
+  "m": 77.39,
+  "fm": 0.55,
+  "w": 82.44,
+  "fw": 0.47,
+  "menschen": 155126
+ },
+ {
+  "id": "DE737",
+  "name": "Werra-Meißner-Kreis",
+  "land": "DE",
+  "m": 76.47,
+  "fm": 0.68,
+  "w": 81.59,
+  "fw": 0.62,
+  "menschen": 97695
+ },
+ {
+  "id": "DE803",
+  "name": "Rostock, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.83,
+  "fm": 0.5,
+  "w": 83.42,
+  "fw": 0.46,
+  "menschen": 205307
+ },
+ {
+  "id": "DE804",
+  "name": "Schwerin, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.33,
+  "fm": 0.72,
+  "w": 82.43,
+  "fw": 0.68,
+  "menschen": 98308
+ },
+ {
+  "id": "DE80J",
+  "name": "Mecklenburgische Seenplatte",
+  "land": "DE",
+  "m": 75.69,
+  "fm": 0.45,
+  "w": 82.52,
+  "fw": 0.41,
+  "menschen": 246318
+ },
+ {
+  "id": "DE80K",
+  "name": "Landkreis Rostock",
+  "land": "DE",
+  "m": 77.62,
+  "fm": 0.46,
+  "w": 83.34,
+  "fw": 0.41,
+  "menschen": 218721
+ },
+ {
+  "id": "DE80L",
+  "name": "Vorpommern-Rügen",
+  "land": "DE",
+  "m": 75.74,
+  "fm": 0.49,
+  "w": 82.32,
+  "fw": 0.43,
+  "menschen": 215203
+ },
+ {
+  "id": "DE80M",
+  "name": "Nordwestmecklenburg",
+  "land": "DE",
+  "m": 76.83,
+  "fm": 0.54,
+  "w": 83.17,
+  "fw": 0.49,
+  "menschen": 156692
+ },
+ {
+  "id": "DE80N",
+  "name": "Vorpommern-Greifswald",
+  "land": "DE",
+  "m": 75.7,
+  "fm": 0.47,
+  "w": 82.01,
+  "fw": 0.41,
+  "menschen": 224956
+ },
+ {
+  "id": "DE80O",
+  "name": "Ludwigslust-Parchim",
+  "land": "DE",
+  "m": 77.24,
+  "fm": 0.48,
+  "w": 82.69,
+  "fw": 0.41,
+  "menschen": 208092
+ },
+ {
+  "id": "DE911",
+  "name": "Braunschweig, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.04,
+  "fm": 0.42,
+  "w": 82.74,
+  "fw": 0.4,
+  "menschen": 252962
+ },
+ {
+  "id": "DE912",
+  "name": "Salzgitter, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.41,
+  "fm": 0.7,
+  "w": 81.3,
+  "fw": 0.65,
+  "menschen": 104970
+ },
+ {
+  "id": "DE913",
+  "name": "Wolfsburg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.4,
+  "fm": 0.59,
+  "w": 83.22,
+  "fw": 0.54,
+  "menschen": 129560
+ },
+ {
+  "id": "DE914",
+  "name": "Gifhorn",
+  "land": "DE",
+  "m": 78.42,
+  "fm": 0.5,
+  "w": 82.98,
+  "fw": 0.45,
+  "menschen": 175943
+ },
+ {
+  "id": "DE916",
+  "name": "Goslar",
+  "land": "DE",
+  "m": 75.81,
+  "fm": 0.63,
+  "w": 81.28,
+  "fw": 0.57,
+  "menschen": 126775
+ },
+ {
+  "id": "DE917",
+  "name": "Helmstedt",
+  "land": "DE",
+  "m": 76.79,
+  "fm": 0.72,
+  "w": 81.55,
+  "fw": 0.64,
+  "menschen": 90227
+ },
+ {
+  "id": "DE918",
+  "name": "Northeim",
+  "land": "DE",
+  "m": 77.28,
+  "fm": 0.63,
+  "w": 81.56,
+  "fw": 0.59,
+  "menschen": 125623
+ },
+ {
+  "id": "DE91A",
+  "name": "Peine",
+  "land": "DE",
+  "m": 78.38,
+  "fm": 0.55,
+  "w": 81.9,
+  "fw": 0.53,
+  "menschen": 137045
+ },
+ {
+  "id": "DE91B",
+  "name": "Wolfenbüttel",
+  "land": "DE",
+  "m": 78.27,
+  "fm": 0.6,
+  "w": 82.6,
+  "fw": 0.55,
+  "menschen": 118290
+ },
+ {
+  "id": "DE91C",
+  "name": "Göttingen",
+  "land": "DE",
+  "m": 78.5,
+  "fm": 0.38,
+  "w": 83.13,
+  "fw": 0.35,
+  "menschen": 328028
+ },
+ {
+  "id": "DE922",
+  "name": "Diepholz",
+  "land": "DE",
+  "m": 78.46,
+  "fm": 0.45,
+  "w": 83.2,
+  "fw": 0.4,
+  "menschen": 221202
+ },
+ {
+  "id": "DE923",
+  "name": "Hameln-Pyrmont",
+  "land": "DE",
+  "m": 76.92,
+  "fm": 0.59,
+  "w": 81.79,
+  "fw": 0.53,
+  "menschen": 150203
+ },
+ {
+  "id": "DE925",
+  "name": "Hildesheim",
+  "land": "DE",
+  "m": 77.32,
+  "fm": 0.42,
+  "w": 81.79,
+  "fw": 0.39,
+  "menschen": 267506
+ },
+ {
+  "id": "DE926",
+  "name": "Holzminden",
+  "land": "DE",
+  "m": 76.75,
+  "fm": 0.85,
+  "w": 81.12,
+  "fw": 0.79,
+  "menschen": 65581
+ },
+ {
+  "id": "DE927",
+  "name": "Nienburg (Weser)",
+  "land": "DE",
+  "m": 76.59,
+  "fm": 0.64,
+  "w": 82.15,
+  "fw": 0.58,
+  "menschen": 121468
+ },
+ {
+  "id": "DE928",
+  "name": "Schaumburg",
+  "land": "DE",
+  "m": 77.52,
+  "fm": 0.55,
+  "w": 82.31,
+  "fw": 0.49,
+  "menschen": 156841
+ },
+ {
+  "id": "DE929",
+  "name": "Region Hannover",
+  "land": "DE",
+  "m": 78.16,
+  "fm": 0.2,
+  "w": 83.01,
+  "fw": 0.18,
+  "menschen": 1140888
+ },
+ {
+  "id": "DE931",
+  "name": "Celle",
+  "land": "DE",
+  "m": 76.96,
+  "fm": 0.53,
+  "w": 81.54,
+  "fw": 0.49,
+  "menschen": 172449
+ },
+ {
+  "id": "DE932",
+  "name": "Cuxhaven",
+  "land": "DE",
+  "m": 77.73,
+  "fm": 0.46,
+  "w": 82.04,
+  "fw": 0.44,
+  "menschen": 198842
+ },
+ {
+  "id": "DE933",
+  "name": "Harburg",
+  "land": "DE",
+  "m": 79.94,
+  "fm": 0.4,
+  "w": 84.12,
+  "fw": 0.36,
+  "menschen": 265864
+ },
+ {
+  "id": "DE934",
+  "name": "Lüchow-Dannenberg",
+  "land": "DE",
+  "m": 77.45,
+  "fm": 0.98,
+  "w": 82.04,
+  "fw": 0.84,
+  "menschen": 46502
+ },
+ {
+  "id": "DE935",
+  "name": "Lüneburg, Landkreis",
+  "land": "DE",
+  "m": 77.8,
+  "fm": 0.49,
+  "w": 82.99,
+  "fw": 0.43,
+  "menschen": 179448
+ },
+ {
+  "id": "DE936",
+  "name": "Osterholz",
+  "land": "DE",
+  "m": 78.76,
+  "fm": 0.6,
+  "w": 82.93,
+  "fw": 0.55,
+  "menschen": 113598
+ },
+ {
+  "id": "DE937",
+  "name": "Rotenburg (Wümme)",
+  "land": "DE",
+  "m": 78.21,
+  "fm": 0.53,
+  "w": 82.6,
+  "fw": 0.48,
+  "menschen": 165904
+ },
+ {
+  "id": "DE938",
+  "name": "Heidekreis",
+  "land": "DE",
+  "m": 77.82,
+  "fm": 0.57,
+  "w": 82.05,
+  "fw": 0.52,
+  "menschen": 141321
+ },
+ {
+  "id": "DE939",
+  "name": "Stade",
+  "land": "DE",
+  "m": 78.52,
+  "fm": 0.46,
+  "w": 82.81,
+  "fw": 0.42,
+  "menschen": 207700
+ },
+ {
+  "id": "DE93A",
+  "name": "Uelzen",
+  "land": "DE",
+  "m": 76.93,
+  "fm": 0.7,
+  "w": 81.67,
+  "fw": 0.64,
+  "menschen": 91638
+ },
+ {
+  "id": "DE93B",
+  "name": "Verden",
+  "land": "DE",
+  "m": 78.33,
+  "fm": 0.57,
+  "w": 82.81,
+  "fw": 0.51,
+  "menschen": 138626
+ },
+ {
+  "id": "DE941",
+  "name": "Delmenhorst, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.56,
+  "fm": 0.78,
+  "w": 82.82,
+  "fw": 0.72,
+  "menschen": 81406
+ },
+ {
+  "id": "DE942",
+  "name": "Emden, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 75.89,
+  "fm": 1,
+  "w": 81.46,
+  "fw": 0.91,
+  "menschen": 49202
+ },
+ {
+  "id": "DE943",
+  "name": "Oldenburg (Oldenburg), Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.23,
+  "fm": 0.54,
+  "w": 83.23,
+  "fw": 0.48,
+  "menschen": 176614
+ },
+ {
+  "id": "DE944",
+  "name": "Osnabrück, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.37,
+  "fm": 0.55,
+  "w": 82.94,
+  "fw": 0.51,
+  "menschen": 166057
+ },
+ {
+  "id": "DE945",
+  "name": "Wilhelmshaven, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 75.69,
+  "fm": 0.81,
+  "w": 81.24,
+  "fw": 0.73,
+  "menschen": 75745
+ },
+ {
+  "id": "DE946",
+  "name": "Ammerland",
+  "land": "DE",
+  "m": 79.38,
+  "fm": 0.6,
+  "w": 83.58,
+  "fw": 0.53,
+  "menschen": 127751
+ },
+ {
+  "id": "DE947",
+  "name": "Aurich",
+  "land": "DE",
+  "m": 76.59,
+  "fm": 0.52,
+  "w": 81.14,
+  "fw": 0.47,
+  "menschen": 188816
+ },
+ {
+  "id": "DE948",
+  "name": "Cloppenburg",
+  "land": "DE",
+  "m": 77.74,
+  "fm": 0.51,
+  "w": 82.54,
+  "fw": 0.48,
+  "menschen": 177025
+ },
+ {
+  "id": "DE949",
+  "name": "Emsland",
+  "land": "DE",
+  "m": 78.1,
+  "fm": 0.37,
+  "w": 82.59,
+  "fw": 0.34,
+  "menschen": 334539
+ },
+ {
+  "id": "DE94A",
+  "name": "Friesland (DE)",
+  "land": "DE",
+  "m": 78.5,
+  "fm": 0.69,
+  "w": 82.43,
+  "fw": 0.62,
+  "menschen": 100411
+ },
+ {
+  "id": "DE94B",
+  "name": "Grafschaft Bentheim",
+  "land": "DE",
+  "m": 79.35,
+  "fm": 0.53,
+  "w": 83.36,
+  "fw": 0.54,
+  "menschen": 144543
+ },
+ {
+  "id": "DE94C",
+  "name": "Leer",
+  "land": "DE",
+  "m": 76.84,
+  "fm": 0.52,
+  "w": 81.71,
+  "fw": 0.47,
+  "menschen": 169103
+ },
+ {
+  "id": "DE94D",
+  "name": "Oldenburg, Landkreis",
+  "land": "DE",
+  "m": 78.63,
+  "fm": 0.59,
+  "w": 82.99,
+  "fw": 0.51,
+  "menschen": 132008
+ },
+ {
+  "id": "DE94E",
+  "name": "Osnabrück, Landkreis",
+  "land": "DE",
+  "m": 78.67,
+  "fm": 0.35,
+  "w": 83.26,
+  "fw": 0.32,
+  "menschen": 354821
+ },
+ {
+  "id": "DE94F",
+  "name": "Vechta",
+  "land": "DE",
+  "m": 79.41,
+  "fm": 0.55,
+  "w": 83.37,
+  "fw": 0.5,
+  "menschen": 146539
+ },
+ {
+  "id": "DE94G",
+  "name": "Wesermarsch",
+  "land": "DE",
+  "m": 77.62,
+  "fm": 0.69,
+  "w": 81.98,
+  "fw": 0.65,
+  "menschen": 88936
+ },
+ {
+  "id": "DE94H",
+  "name": "Wittmund",
+  "land": "DE",
+  "m": 77.31,
+  "fm": 0.95,
+  "w": 81.85,
+  "fw": 0.88,
+  "menschen": 55969
+ },
+ {
+  "id": "DEA11",
+  "name": "Düsseldorf, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.5,
+  "fm": 0.27,
+  "w": 83.15,
+  "fw": 0.24,
+  "menschen": 618685
+ },
+ {
+  "id": "DEA12",
+  "name": "Duisburg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.26,
+  "fm": 0.31,
+  "w": 80.9,
+  "fw": 0.29,
+  "menschen": 502270
+ },
+ {
+  "id": "DEA13",
+  "name": "Essen, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.78,
+  "fm": 0.29,
+  "w": 81.44,
+  "fw": 0.27,
+  "menschen": 574682
+ },
+ {
+  "id": "DEA14",
+  "name": "Krefeld, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.96,
+  "fm": 0.46,
+  "w": 81.81,
+  "fw": 0.42,
+  "menschen": 231406
+ },
+ {
+  "id": "DEA15",
+  "name": "Mönchengladbach, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.76,
+  "fm": 0.42,
+  "w": 81.23,
+  "fw": 0.39,
+  "menschen": 267213
+ },
+ {
+  "id": "DEA16",
+  "name": "Mülheim an der Ruhr, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.97,
+  "fm": 0.52,
+  "w": 83.11,
+  "fw": 0.46,
+  "menschen": 173050
+ },
+ {
+  "id": "DEA17",
+  "name": "Oberhausen, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.69,
+  "fm": 0.46,
+  "w": 81.44,
+  "fw": 0.42,
+  "menschen": 213646
+ },
+ {
+  "id": "DEA18",
+  "name": "Remscheid, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.09,
+  "fm": 0.63,
+  "w": 82.65,
+  "fw": 0.57,
+  "menschen": 113828
+ },
+ {
+  "id": "DEA19",
+  "name": "Solingen, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.01,
+  "fm": 0.5,
+  "w": 82.62,
+  "fw": 0.47,
+  "menschen": 165626
+ },
+ {
+  "id": "DEA1A",
+  "name": "Wuppertal, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.51,
+  "fm": 0.36,
+  "w": 81.87,
+  "fw": 0.33,
+  "menschen": 358193
+ },
+ {
+  "id": "DEA1B",
+  "name": "Kleve",
+  "land": "DE",
+  "m": 77.54,
+  "fm": 0.39,
+  "w": 81.94,
+  "fw": 0.34,
+  "menschen": 322018
+ },
+ {
+  "id": "DEA1C",
+  "name": "Mettmann",
+  "land": "DE",
+  "m": 78.81,
+  "fm": 0.29,
+  "w": 83.04,
+  "fw": 0.27,
+  "menschen": 490910
+ },
+ {
+  "id": "DEA1D",
+  "name": "Rhein-Kreis Neuss",
+  "land": "DE",
+  "m": 79.05,
+  "fm": 0.3,
+  "w": 83.31,
+  "fw": 0.28,
+  "menschen": 457077
+ },
+ {
+  "id": "DEA1E",
+  "name": "Viersen",
+  "land": "DE",
+  "m": 78.37,
+  "fm": 0.4,
+  "w": 82.45,
+  "fw": 0.34,
+  "menschen": 297857
+ },
+ {
+  "id": "DEA1F",
+  "name": "Wesel",
+  "land": "DE",
+  "m": 78.36,
+  "fm": 0.31,
+  "w": 82.5,
+  "fw": 0.28,
+  "menschen": 457918
+ },
+ {
+  "id": "DEA22",
+  "name": "Bonn, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.51,
+  "fm": 0.38,
+  "w": 83.61,
+  "fw": 0.34,
+  "menschen": 323336
+ },
+ {
+  "id": "DEA23",
+  "name": "Köln, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.45,
+  "fm": 0.21,
+  "w": 82.76,
+  "fw": 0.19,
+  "menschen": 1024621
+ },
+ {
+  "id": "DEA24",
+  "name": "Leverkusen, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.91,
+  "fm": 0.53,
+  "w": 83.56,
+  "fw": 0.46,
+  "menschen": 168581
+ },
+ {
+  "id": "DEA26",
+  "name": "Düren",
+  "land": "DE",
+  "m": 78.18,
+  "fm": 0.4,
+  "w": 81.98,
+  "fw": 0.36,
+  "menschen": 279285
+ },
+ {
+  "id": "DEA27",
+  "name": "Rhein-Erft-Kreis",
+  "land": "DE",
+  "m": 78.69,
+  "fm": 0.3,
+  "w": 82.94,
+  "fw": 0.27,
+  "menschen": 477988
+ },
+ {
+  "id": "DEA28",
+  "name": "Euskirchen",
+  "land": "DE",
+  "m": 78.32,
+  "fm": 0.48,
+  "w": 82.82,
+  "fw": 0.44,
+  "menschen": 202609
+ },
+ {
+  "id": "DEA29",
+  "name": "Heinsberg",
+  "land": "DE",
+  "m": 78.45,
+  "fm": 0.41,
+  "w": 82.19,
+  "fw": 0.39,
+  "menschen": 263681
+ },
+ {
+  "id": "DEA2A",
+  "name": "Oberbergischer Kreis",
+  "land": "DE",
+  "m": 78.09,
+  "fm": 0.41,
+  "w": 82.49,
+  "fw": 0.36,
+  "menschen": 274057
+ },
+ {
+  "id": "DEA2B",
+  "name": "Rheinisch-Bergischer Kreis",
+  "land": "DE",
+  "m": 79.7,
+  "fm": 0.38,
+  "w": 83.89,
+  "fw": 0.33,
+  "menschen": 284273
+ },
+ {
+  "id": "DEA2C",
+  "name": "Rhein-Sieg-Kreis",
+  "land": "DE",
+  "m": 79.62,
+  "fm": 0.27,
+  "w": 83.79,
+  "fw": 0.24,
+  "menschen": 605441
+ },
+ {
+  "id": "DEA2D",
+  "name": "Städteregion Aachen",
+  "land": "DE",
+  "m": 79.07,
+  "fm": 0.27,
+  "w": 82.83,
+  "fw": 0.26,
+  "menschen": 582410
+ },
+ {
+  "id": "DEA31",
+  "name": "Bottrop, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.51,
+  "fm": 0.64,
+  "w": 82.91,
+  "fw": 0.53,
+  "menschen": 118535
+ },
+ {
+  "id": "DEA32",
+  "name": "Gelsenkirchen, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 75.6,
+  "fm": 0.43,
+  "w": 80.51,
+  "fw": 0.41,
+  "menschen": 267930
+ },
+ {
+  "id": "DEA33",
+  "name": "Münster, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.67,
+  "fm": 0.4,
+  "w": 84.33,
+  "fw": 0.36,
+  "menschen": 308258
+ },
+ {
+  "id": "DEA34",
+  "name": "Borken",
+  "land": "DE",
+  "m": 78.63,
+  "fm": 0.33,
+  "w": 82.9,
+  "fw": 0.31,
+  "menschen": 380796
+ },
+ {
+  "id": "DEA35",
+  "name": "Coesfeld",
+  "land": "DE",
+  "m": 79.84,
+  "fm": 0.42,
+  "w": 83.64,
+  "fw": 0.39,
+  "menschen": 227859
+ },
+ {
+  "id": "DEA36",
+  "name": "Recklinghausen",
+  "land": "DE",
+  "m": 77.15,
+  "fm": 0.27,
+  "w": 81.8,
+  "fw": 0.25,
+  "menschen": 621305
+ },
+ {
+  "id": "DEA37",
+  "name": "Steinfurt",
+  "land": "DE",
+  "m": 78.81,
+  "fm": 0.31,
+  "w": 83.21,
+  "fw": 0.29,
+  "menschen": 451712
+ },
+ {
+  "id": "DEA38",
+  "name": "Warendorf",
+  "land": "DE",
+  "m": 79.23,
+  "fm": 0.41,
+  "w": 83.63,
+  "fw": 0.35,
+  "menschen": 282639
+ },
+ {
+  "id": "DEA41",
+  "name": "Bielefeld, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.08,
+  "fm": 0.38,
+  "w": 83.15,
+  "fw": 0.35,
+  "menschen": 331605
+ },
+ {
+  "id": "DEA42",
+  "name": "Gütersloh",
+  "land": "DE",
+  "m": 78.95,
+  "fm": 0.35,
+  "w": 83.7,
+  "fw": 0.31,
+  "menschen": 363982
+ },
+ {
+  "id": "DEA43",
+  "name": "Herford",
+  "land": "DE",
+  "m": 78.57,
+  "fm": 0.43,
+  "w": 83.12,
+  "fw": 0.37,
+  "menschen": 254404
+ },
+ {
+  "id": "DEA44",
+  "name": "Höxter",
+  "land": "DE",
+  "m": 78.31,
+  "fm": 0.58,
+  "w": 82.77,
+  "fw": 0.52,
+  "menschen": 139252
+ },
+ {
+  "id": "DEA45",
+  "name": "Lippe",
+  "land": "DE",
+  "m": 78.29,
+  "fm": 0.36,
+  "w": 82.94,
+  "fw": 0.34,
+  "menschen": 347149
+ },
+ {
+  "id": "DEA46",
+  "name": "Minden-Lübbecke",
+  "land": "DE",
+  "m": 78.16,
+  "fm": 0.39,
+  "w": 82.89,
+  "fw": 0.35,
+  "menschen": 320557
+ },
+ {
+  "id": "DEA47",
+  "name": "Paderborn",
+  "land": "DE",
+  "m": 79.04,
+  "fm": 0.38,
+  "w": 83.82,
+  "fw": 0.34,
+  "menschen": 315912
+ },
+ {
+  "id": "DEA51",
+  "name": "Bochum, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.44,
+  "fm": 0.37,
+  "w": 82.22,
+  "fw": 0.33,
+  "menschen": 358676
+ },
+ {
+  "id": "DEA52",
+  "name": "Dortmund, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.88,
+  "fm": 0.28,
+  "w": 81.51,
+  "fw": 0.26,
+  "menschen": 603462
+ },
+ {
+  "id": "DEA53",
+  "name": "Hagen, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.29,
+  "fm": 0.51,
+  "w": 81.18,
+  "fw": 0.48,
+  "menschen": 190384
+ },
+ {
+  "id": "DEA54",
+  "name": "Hamm, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.88,
+  "fm": 0.51,
+  "w": 81.59,
+  "fw": 0.48,
+  "menschen": 179968
+ },
+ {
+  "id": "DEA55",
+  "name": "Herne, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 75.81,
+  "fm": 0.55,
+  "w": 80.55,
+  "fw": 0.5,
+  "menschen": 155851
+ },
+ {
+  "id": "DEA56",
+  "name": "Ennepe-Ruhr-Kreis",
+  "land": "DE",
+  "m": 77.79,
+  "fm": 0.38,
+  "w": 82.04,
+  "fw": 0.34,
+  "menschen": 314167
+ },
+ {
+  "id": "DEA57",
+  "name": "Hochsauerlandkreis",
+  "land": "DE",
+  "m": 78.71,
+  "fm": 0.4,
+  "w": 83.04,
+  "fw": 0.37,
+  "menschen": 260843
+ },
+ {
+  "id": "DEA58",
+  "name": "Märkischer Kreis",
+  "land": "DE",
+  "m": 77.32,
+  "fm": 0.34,
+  "w": 81.76,
+  "fw": 0.31,
+  "menschen": 408046
+ },
+ {
+  "id": "DEA59",
+  "name": "Olpe",
+  "land": "DE",
+  "m": 78.35,
+  "fm": 0.54,
+  "w": 82.49,
+  "fw": 0.51,
+  "menschen": 132346
+ },
+ {
+  "id": "DEA5A",
+  "name": "Siegen-Wittgenstein",
+  "land": "DE",
+  "m": 77.94,
+  "fm": 0.4,
+  "w": 82.63,
+  "fw": 0.36,
+  "menschen": 274074
+ },
+ {
+  "id": "DEA5B",
+  "name": "Soest",
+  "land": "DE",
+  "m": 78.17,
+  "fm": 0.38,
+  "w": 82.7,
+  "fw": 0.34,
+  "menschen": 300297
+ },
+ {
+  "id": "DEA5C",
+  "name": "Unna",
+  "land": "DE",
+  "m": 77.55,
+  "fm": 0.33,
+  "w": 82.15,
+  "fw": 0.3,
+  "menschen": 393784
+ },
+ {
+  "id": "DEB11",
+  "name": "Koblenz, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.38,
+  "fm": 0.65,
+  "w": 82.78,
+  "fw": 0.57,
+  "menschen": 113378
+ },
+ {
+  "id": "DEB12",
+  "name": "Ahrweiler",
+  "land": "DE",
+  "m": 79.75,
+  "fm": 0.57,
+  "w": 84.39,
+  "fw": 0.52,
+  "menschen": 129353
+ },
+ {
+  "id": "DEB13",
+  "name": "Altenkirchen (Westerwald)",
+  "land": "DE",
+  "m": 77.65,
+  "fm": 0.58,
+  "w": 82.29,
+  "fw": 0.53,
+  "menschen": 132125
+ },
+ {
+  "id": "DEB14",
+  "name": "Bad Kreuznach",
+  "land": "DE",
+  "m": 78.58,
+  "fm": 0.52,
+  "w": 82.53,
+  "fw": 0.48,
+  "menschen": 164748
+ },
+ {
+  "id": "DEB15",
+  "name": "Birkenfeld",
+  "land": "DE",
+  "m": 77.27,
+  "fm": 0.76,
+  "w": 81.95,
+  "fw": 0.67,
+  "menschen": 82611
+ },
+ {
+  "id": "DEB17",
+  "name": "Mayen-Koblenz",
+  "land": "DE",
+  "m": 78.21,
+  "fm": 0.45,
+  "w": 82.72,
+  "fw": 0.41,
+  "menschen": 217228
+ },
+ {
+  "id": "DEB18",
+  "name": "Neuwied",
+  "land": "DE",
+  "m": 78.46,
+  "fm": 0.5,
+  "w": 83.13,
+  "fw": 0.45,
+  "menschen": 189061
+ },
+ {
+  "id": "DEB1A",
+  "name": "Rhein-Lahn-Kreis",
+  "land": "DE",
+  "m": 77.79,
+  "fm": 0.61,
+  "w": 82.79,
+  "fw": 0.53,
+  "menschen": 125588
+ },
+ {
+  "id": "DEB1B",
+  "name": "Westerwaldkreis",
+  "land": "DE",
+  "m": 78.5,
+  "fm": 0.45,
+  "w": 82.7,
+  "fw": 0.42,
+  "menschen": 207803
+ },
+ {
+  "id": "DEB1C",
+  "name": "Cochem-Zell",
+  "land": "DE",
+  "m": 78.47,
+  "fm": 0.81,
+  "w": 82.71,
+  "fw": 0.76,
+  "menschen": 61608
+ },
+ {
+  "id": "DEB1D",
+  "name": "Rhein-Hunsrück-Kreis",
+  "land": "DE",
+  "m": 78.59,
+  "fm": 0.62,
+  "w": 82.66,
+  "fw": 0.59,
+  "menschen": 106705
+ },
+ {
+  "id": "DEB21",
+  "name": "Trier, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.94,
+  "fm": 0.67,
+  "w": 82.94,
+  "fw": 0.62,
+  "menschen": 104342
+ },
+ {
+  "id": "DEB22",
+  "name": "Bernkastel-Wittlich",
+  "land": "DE",
+  "m": 78.45,
+  "fm": 0.62,
+  "w": 83.44,
+  "fw": 0.54,
+  "menschen": 113187
+ },
+ {
+  "id": "DEB23",
+  "name": "Eifelkreis Bitburg-Prüm",
+  "land": "DE",
+  "m": 78.46,
+  "fm": 0.64,
+  "w": 82.28,
+  "fw": 0.64,
+  "menschen": 99788
+ },
+ {
+  "id": "DEB24",
+  "name": "Vulkaneifel",
+  "land": "DE",
+  "m": 78.18,
+  "fm": 0.86,
+  "w": 82.09,
+  "fw": 0.82,
+  "menschen": 59313
+ },
+ {
+  "id": "DEB25",
+  "name": "Trier-Saarburg",
+  "land": "DE",
+  "m": 79.33,
+  "fm": 0.54,
+  "w": 83.31,
+  "fw": 0.46,
+  "menschen": 148953
+ },
+ {
+  "id": "DEB31",
+  "name": "Frankenthal (Pfalz), Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.63,
+  "fm": 0.96,
+  "w": 82.88,
+  "fw": 0.89,
+  "menschen": 48140
+ },
+ {
+  "id": "DEB32",
+  "name": "Kaiserslautern, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.62,
+  "fm": 0.7,
+  "w": 82.09,
+  "fw": 0.62,
+  "menschen": 100426
+ },
+ {
+  "id": "DEB33",
+  "name": "Landau in der Pfalz, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.47,
+  "fm": 0.99,
+  "w": 83.36,
+  "fw": 0.77,
+  "menschen": 48209
+ },
+ {
+  "id": "DEB34",
+  "name": "Ludwigshafen am Rhein, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.97,
+  "fm": 0.54,
+  "w": 82.68,
+  "fw": 0.49,
+  "menschen": 177222
+ },
+ {
+  "id": "DEB35",
+  "name": "Mainz, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 80.37,
+  "fm": 0.44,
+  "w": 83.79,
+  "fw": 0.43,
+  "menschen": 224684
+ },
+ {
+  "id": "DEB36",
+  "name": "Neustadt an der Weinstraße, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.42,
+  "fm": 0.9,
+  "w": 82.85,
+  "fw": 0.84,
+  "menschen": 52945
+ },
+ {
+  "id": "DEB37",
+  "name": "Pirmasens, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 74.72,
+  "fm": 1.17,
+  "w": 79.86,
+  "fw": 1.13,
+  "menschen": 39761
+ },
+ {
+  "id": "DEB38",
+  "name": "Speyer, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.52,
+  "fm": 0.92,
+  "w": 82.29,
+  "fw": 0.88,
+  "menschen": 49564
+ },
+ {
+  "id": "DEB39",
+  "name": "Worms, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.55,
+  "fm": 0.75,
+  "w": 82.56,
+  "fw": 0.66,
+  "menschen": 86753
+ },
+ {
+  "id": "DEB3A",
+  "name": "Zweibrücken, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.65,
+  "fm": 1.2,
+  "w": 81.53,
+  "fw": 1.15,
+  "menschen": 33323
+ },
+ {
+  "id": "DEB3B",
+  "name": "Alzey-Worms",
+  "land": "DE",
+  "m": 79.58,
+  "fm": 0.53,
+  "w": 83.49,
+  "fw": 0.5,
+  "menschen": 131238
+ },
+ {
+  "id": "DEB3C",
+  "name": "Bad Dürkheim",
+  "land": "DE",
+  "m": 79.3,
+  "fm": 0.53,
+  "w": 83.04,
+  "fw": 0.53,
+  "menschen": 134329
+ },
+ {
+  "id": "DEB3D",
+  "name": "Donnersbergkreis",
+  "land": "DE",
+  "m": 77.97,
+  "fm": 0.77,
+  "w": 82.23,
+  "fw": 0.69,
+  "menschen": 74783
+ },
+ {
+  "id": "DEB3E",
+  "name": "Germersheim",
+  "land": "DE",
+  "m": 79.5,
+  "fm": 0.56,
+  "w": 83.43,
+  "fw": 0.51,
+  "menschen": 131383
+ },
+ {
+  "id": "DEB3F",
+  "name": "Kaiserslautern, Landkreis",
+  "land": "DE",
+  "m": 78.37,
+  "fm": 0.62,
+  "w": 83.3,
+  "fw": 0.57,
+  "menschen": 106343
+ },
+ {
+  "id": "DEB3G",
+  "name": "Kusel",
+  "land": "DE",
+  "m": 77.41,
+  "fm": 0.85,
+  "w": 81.57,
+  "fw": 0.78,
+  "menschen": 69334
+ },
+ {
+  "id": "DEB3H",
+  "name": "Südliche Weinstraße",
+  "land": "DE",
+  "m": 79.35,
+  "fm": 0.63,
+  "w": 84.42,
+  "fw": 0.51,
+  "menschen": 113031
+ },
+ {
+  "id": "DEB3I",
+  "name": "Rhein-Pfalz-Kreis",
+  "land": "DE",
+  "m": 79.37,
+  "fm": 0.51,
+  "w": 83.72,
+  "fw": 0.47,
+  "menschen": 155882
+ },
+ {
+  "id": "DEB3J",
+  "name": "Mainz-Bingen",
+  "land": "DE",
+  "m": 79.91,
+  "fm": 0.43,
+  "w": 83.91,
+  "fw": 0.38,
+  "menschen": 206454
+ },
+ {
+  "id": "DEB3K",
+  "name": "Südwestpfalz",
+  "land": "DE",
+  "m": 78.54,
+  "fm": 0.67,
+  "w": 83.19,
+  "fw": 0.63,
+  "menschen": 89974
+ },
+ {
+  "id": "DEC01",
+  "name": "Regionalverband Saarbrücken",
+  "land": "DE",
+  "m": 76.7,
+  "fm": 0.37,
+  "w": 81.25,
+  "fw": 0.36,
+  "menschen": 333149
+ },
+ {
+  "id": "DEC02",
+  "name": "Merzig-Wadern",
+  "land": "DE",
+  "m": 77.42,
+  "fm": 0.63,
+  "w": 81.78,
+  "fw": 0.6,
+  "menschen": 108779
+ },
+ {
+  "id": "DEC03",
+  "name": "Neunkirchen",
+  "land": "DE",
+  "m": 76.38,
+  "fm": 0.61,
+  "w": 81.28,
+  "fw": 0.54,
+  "menschen": 133179
+ },
+ {
+  "id": "DEC04",
+  "name": "Saarlouis",
+  "land": "DE",
+  "m": 78.07,
+  "fm": 0.47,
+  "w": 82.72,
+  "fw": 0.43,
+  "menschen": 205129
+ },
+ {
+  "id": "DEC05",
+  "name": "Saarpfalz-Kreis",
+  "land": "DE",
+  "m": 78.23,
+  "fm": 0.57,
+  "w": 82.41,
+  "fw": 0.51,
+  "menschen": 144092
+ },
+ {
+  "id": "DEC06",
+  "name": "St. Wendel",
+  "land": "DE",
+  "m": 77.73,
+  "fm": 0.76,
+  "w": 82.36,
+  "fw": 0.67,
+  "menschen": 87813
+ },
+ {
+  "id": "DED21",
+  "name": "Dresden, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 80.05,
+  "fm": 0.29,
+  "w": 85.25,
+  "fw": 0.26,
+  "menschen": 564904
+ },
+ {
+  "id": "DED2C",
+  "name": "Bautzen",
+  "land": "DE",
+  "m": 77.92,
+  "fm": 0.4,
+  "w": 84.06,
+  "fw": 0.34,
+  "menschen": 292608
+ },
+ {
+  "id": "DED2D",
+  "name": "Görlitz",
+  "land": "DE",
+  "m": 77.2,
+  "fm": 0.44,
+  "w": 83.33,
+  "fw": 0.4,
+  "menschen": 243958
+ },
+ {
+  "id": "DED2E",
+  "name": "Meißen",
+  "land": "DE",
+  "m": 78.44,
+  "fm": 0.44,
+  "w": 84.66,
+  "fw": 0.36,
+  "menschen": 239221
+ },
+ {
+  "id": "DED2F",
+  "name": "Sächsische Schweiz-Osterzgebirge",
+  "land": "DE",
+  "m": 78.82,
+  "fm": 0.42,
+  "w": 84.6,
+  "fw": 0.36,
+  "menschen": 243996
+ },
+ {
+  "id": "DED41",
+  "name": "Chemnitz, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.03,
+  "fm": 0.45,
+  "w": 83.46,
+  "fw": 0.41,
+  "menschen": 245618
+ },
+ {
+  "id": "DED42",
+  "name": "Erzgebirgskreis",
+  "land": "DE",
+  "m": 77.39,
+  "fm": 0.38,
+  "w": 83.66,
+  "fw": 0.32,
+  "menschen": 318394
+ },
+ {
+  "id": "DED43",
+  "name": "Mittelsachsen",
+  "land": "DE",
+  "m": 77.78,
+  "fm": 0.39,
+  "w": 83.93,
+  "fw": 0.34,
+  "menschen": 296431
+ },
+ {
+  "id": "DED44",
+  "name": "Vogtlandkreis",
+  "land": "DE",
+  "m": 76.89,
+  "fm": 0.46,
+  "w": 83.09,
+  "fw": 0.41,
+  "menschen": 219100
+ },
+ {
+  "id": "DED45",
+  "name": "Zwickau",
+  "land": "DE",
+  "m": 76.93,
+  "fm": 0.38,
+  "w": 82.94,
+  "fw": 0.34,
+  "menschen": 306793
+ },
+ {
+  "id": "DED51",
+  "name": "Leipzig, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.76,
+  "fm": 0.28,
+  "w": 83.57,
+  "fw": 0.25,
+  "menschen": 611850
+ },
+ {
+  "id": "DED52",
+  "name": "Leipzig",
+  "land": "DE",
+  "m": 77.9,
+  "fm": 0.42,
+  "w": 83.94,
+  "fw": 0.38,
+  "menschen": 260127
+ },
+ {
+  "id": "DED53",
+  "name": "Nordsachsen",
+  "land": "DE",
+  "m": 77.81,
+  "fm": 0.46,
+  "w": 83.9,
+  "fw": 0.43,
+  "menschen": 199422
+ },
+ {
+  "id": "DEE01",
+  "name": "Dessau-Roßlau, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 75.17,
+  "fm": 0.87,
+  "w": 82.46,
+  "fw": 0.7,
+  "menschen": 75402
+ },
+ {
+  "id": "DEE02",
+  "name": "Halle (Saale), Kreisfreie Stadt",
+  "land": "DE",
+  "m": 75.88,
+  "fm": 0.48,
+  "w": 82.48,
+  "fw": 0.43,
+  "menschen": 226767
+ },
+ {
+  "id": "DEE03",
+  "name": "Magdeburg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.2,
+  "fm": 0.46,
+  "w": 82.36,
+  "fw": 0.43,
+  "menschen": 244329
+ },
+ {
+  "id": "DEE04",
+  "name": "Altmarkkreis Salzwedel",
+  "land": "DE",
+  "m": 76.26,
+  "fm": 0.77,
+  "w": 82.12,
+  "fw": 0.72,
+  "menschen": 79980
+ },
+ {
+  "id": "DEE05",
+  "name": "Anhalt-Bitterfeld",
+  "land": "DE",
+  "m": 75.24,
+  "fm": 0.57,
+  "w": 82.26,
+  "fw": 0.48,
+  "menschen": 153035
+ },
+ {
+  "id": "DEE06",
+  "name": "Jerichower Land",
+  "land": "DE",
+  "m": 76.64,
+  "fm": 0.73,
+  "w": 82.84,
+  "fw": 0.63,
+  "menschen": 88509
+ },
+ {
+  "id": "DEE07",
+  "name": "Börde",
+  "land": "DE",
+  "m": 76.69,
+  "fm": 0.51,
+  "w": 82.53,
+  "fw": 0.47,
+  "menschen": 167924
+ },
+ {
+  "id": "DEE08",
+  "name": "Burgenlandkreis",
+  "land": "DE",
+  "m": 75.96,
+  "fm": 0.56,
+  "w": 82.49,
+  "fw": 0.46,
+  "menschen": 173684
+ },
+ {
+  "id": "DEE09",
+  "name": "Harz",
+  "land": "DE",
+  "m": 75.24,
+  "fm": 0.51,
+  "w": 81.58,
+  "fw": 0.46,
+  "menschen": 205484
+ },
+ {
+  "id": "DEE0A",
+  "name": "Mansfeld-Südharz",
+  "land": "DE",
+  "m": 76.07,
+  "fm": 0.62,
+  "w": 82.05,
+  "fw": 0.59,
+  "menschen": 129029
+ },
+ {
+  "id": "DEE0B",
+  "name": "Saalekreis",
+  "land": "DE",
+  "m": 76.96,
+  "fm": 0.49,
+  "w": 82.52,
+  "fw": 0.47,
+  "menschen": 182451
+ },
+ {
+  "id": "DEE0C",
+  "name": "Salzlandkreis",
+  "land": "DE",
+  "m": 74.58,
+  "fm": 0.55,
+  "w": 81.26,
+  "fw": 0.52,
+  "menschen": 180771
+ },
+ {
+  "id": "DEE0D",
+  "name": "Stendal",
+  "land": "DE",
+  "m": 74.46,
+  "fm": 0.72,
+  "w": 81.32,
+  "fw": 0.64,
+  "menschen": 106538
+ },
+ {
+  "id": "DEE0E",
+  "name": "Wittenberg",
+  "land": "DE",
+  "m": 75.61,
+  "fm": 0.66,
+  "w": 82.68,
+  "fw": 0.61,
+  "menschen": 121694
+ },
+ {
+  "id": "DEF01",
+  "name": "Flensburg, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.88,
+  "fm": 0.7,
+  "w": 81.62,
+  "fw": 0.66,
+  "menschen": 96326
+ },
+ {
+  "id": "DEF02",
+  "name": "Kiel, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.68,
+  "fm": 0.42,
+  "w": 82.32,
+  "fw": 0.4,
+  "menschen": 252668
+ },
+ {
+  "id": "DEF03",
+  "name": "Lübeck, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.95,
+  "fm": 0.47,
+  "w": 82.17,
+  "fw": 0.41,
+  "menschen": 216889
+ },
+ {
+  "id": "DEF04",
+  "name": "Neumünster, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.4,
+  "fm": 0.75,
+  "w": 81.28,
+  "fw": 0.68,
+  "menschen": 79809
+ },
+ {
+  "id": "DEF05",
+  "name": "Dithmarschen",
+  "land": "DE",
+  "m": 77.62,
+  "fm": 0.59,
+  "w": 81.43,
+  "fw": 0.58,
+  "menschen": 133460
+ },
+ {
+  "id": "DEF06",
+  "name": "Herzogtum Lauenburg",
+  "land": "DE",
+  "m": 79.02,
+  "fm": 0.46,
+  "w": 83.24,
+  "fw": 0.42,
+  "menschen": 206235
+ },
+ {
+  "id": "DEF07",
+  "name": "Nordfriesland",
+  "land": "DE",
+  "m": 77.94,
+  "fm": 0.56,
+  "w": 82.66,
+  "fw": 0.47,
+  "menschen": 170029
+ },
+ {
+  "id": "DEF08",
+  "name": "Ostholstein",
+  "land": "DE",
+  "m": 77.82,
+  "fm": 0.5,
+  "w": 82.38,
+  "fw": 0.44,
+  "menschen": 201472
+ },
+ {
+  "id": "DEF09",
+  "name": "Pinneberg",
+  "land": "DE",
+  "m": 79.08,
+  "fm": 0.36,
+  "w": 83.43,
+  "fw": 0.33,
+  "menschen": 325223
+ },
+ {
+  "id": "DEF0A",
+  "name": "Plön",
+  "land": "DE",
+  "m": 79.49,
+  "fm": 0.58,
+  "w": 83.25,
+  "fw": 0.53,
+  "menschen": 130609
+ },
+ {
+  "id": "DEF0B",
+  "name": "Rendsburg-Eckernförde",
+  "land": "DE",
+  "m": 78.82,
+  "fm": 0.39,
+  "w": 83.06,
+  "fw": 0.35,
+  "menschen": 278058
+ },
+ {
+  "id": "DEF0C",
+  "name": "Schleswig-Flensburg",
+  "land": "DE",
+  "m": 78.07,
+  "fm": 0.48,
+  "w": 81.8,
+  "fw": 0.44,
+  "menschen": 205472
+ },
+ {
+  "id": "DEF0D",
+  "name": "Segeberg",
+  "land": "DE",
+  "m": 78.72,
+  "fm": 0.38,
+  "w": 82.9,
+  "fw": 0.35,
+  "menschen": 283562
+ },
+ {
+  "id": "DEF0E",
+  "name": "Steinburg",
+  "land": "DE",
+  "m": 77.47,
+  "fm": 0.61,
+  "w": 81.91,
+  "fw": 0.56,
+  "menschen": 132731
+ },
+ {
+  "id": "DEF0F",
+  "name": "Stormarn",
+  "land": "DE",
+  "m": 79.72,
+  "fm": 0.4,
+  "w": 83.72,
+  "fw": 0.36,
+  "menschen": 246974
+ },
+ {
+  "id": "DEG01",
+  "name": "Erfurt, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.14,
+  "fm": 0.44,
+  "w": 83.68,
+  "fw": 0.42,
+  "menschen": 218793
+ },
+ {
+  "id": "DEG02",
+  "name": "Gera, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 76.99,
+  "fm": 0.72,
+  "w": 82.5,
+  "fw": 0.7,
+  "menschen": 95608
+ },
+ {
+  "id": "DEG03",
+  "name": "Jena, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 79.6,
+  "fm": 0.66,
+  "w": 84.38,
+  "fw": 0.61,
+  "menschen": 109725
+ },
+ {
+  "id": "DEG05",
+  "name": "Weimar, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 78.33,
+  "fm": 0.84,
+  "w": 83.6,
+  "fw": 0.69,
+  "menschen": 65954
+ },
+ {
+  "id": "DEG06",
+  "name": "Eichsfeld",
+  "land": "DE",
+  "m": 78.6,
+  "fm": 0.64,
+  "w": 83.86,
+  "fw": 0.59,
+  "menschen": 103694
+ },
+ {
+  "id": "DEG07",
+  "name": "Nordhausen",
+  "land": "DE",
+  "m": 75.56,
+  "fm": 0.81,
+  "w": 82.58,
+  "fw": 0.68,
+  "menschen": 80762
+ },
+ {
+  "id": "DEG09",
+  "name": "Unstrut-Hainich-Kreis",
+  "land": "DE",
+  "m": 76.45,
+  "fm": 0.71,
+  "w": 81.95,
+  "fw": 0.66,
+  "menschen": 94613
+ },
+ {
+  "id": "DEG0A",
+  "name": "Kyffhäuserkreis",
+  "land": "DE",
+  "m": 75.96,
+  "fm": 0.75,
+  "w": 81.33,
+  "fw": 0.77,
+  "menschen": 71738
+ },
+ {
+  "id": "DEG0C",
+  "name": "Gotha",
+  "land": "DE",
+  "m": 77.54,
+  "fm": 0.57,
+  "w": 83.23,
+  "fw": 0.5,
+  "menschen": 135838
+ },
+ {
+  "id": "DEG0D",
+  "name": "Sömmerda",
+  "land": "DE",
+  "m": 76.62,
+  "fm": 0.83,
+  "w": 82.52,
+  "fw": 0.77,
+  "menschen": 67693
+ },
+ {
+  "id": "DEG0E",
+  "name": "Hildburghausen",
+  "land": "DE",
+  "m": 76.11,
+  "fm": 0.85,
+  "w": 81.91,
+  "fw": 0.79,
+  "menschen": 59987
+ },
+ {
+  "id": "DEG0G",
+  "name": "Weimarer Land",
+  "land": "DE",
+  "m": 77.68,
+  "fm": 0.74,
+  "w": 84.14,
+  "fw": 0.56,
+  "menschen": 82392
+ },
+ {
+  "id": "DEG0J",
+  "name": "Saale-Holzland-Kreis",
+  "land": "DE",
+  "m": 78.73,
+  "fm": 0.72,
+  "w": 84.47,
+  "fw": 0.68,
+  "menschen": 83342
+ },
+ {
+  "id": "DEG0K",
+  "name": "Saale-Orla-Kreis",
+  "land": "DE",
+  "m": 76.94,
+  "fm": 0.8,
+  "w": 82.78,
+  "fw": 0.71,
+  "menschen": 77341
+ },
+ {
+  "id": "DEG0L",
+  "name": "Greiz",
+  "land": "DE",
+  "m": 77.23,
+  "fm": 0.7,
+  "w": 83.14,
+  "fw": 0.66,
+  "menschen": 93707
+ },
+ {
+  "id": "DEG0M",
+  "name": "Altenburger Land",
+  "land": "DE",
+  "m": 77.26,
+  "fm": 0.77,
+  "w": 84.1,
+  "fw": 0.67,
+  "menschen": 87508
+ },
+ {
+  "id": "DEG0Q",
+  "name": "Schmalkalden-Meiningen",
+  "land": "DE",
+  "m": 77.1,
+  "fm": 0.59,
+  "w": 82.53,
+  "fw": 0.55,
+  "menschen": 120214
+ },
+ {
+  "id": "DEG0R",
+  "name": "Wartburgkreis",
+  "land": "DE",
+  "m": 77.26,
+  "fm": 0.54,
+  "w": 83.31,
+  "fw": 0.5,
+  "menschen": 154957
+ },
+ {
+  "id": "DEG0S",
+  "name": "Suhl, Kreisfreie Stadt",
+  "land": "DE",
+  "m": 77.04,
+  "fm": 1.13,
+  "w": 82.57,
+  "fw": 1.17,
+  "menschen": 34685
+ },
+ {
+  "id": "DEG0T",
+  "name": "Ilm-Kreis",
+  "land": "DE",
+  "m": 77.58,
+  "fm": 0.65,
+  "w": 82.67,
+  "fw": 0.62,
+  "menschen": 106657
+ },
+ {
+  "id": "DEG0U",
+  "name": "Saalfeld-Rudolstadt",
+  "land": "DE",
+  "m": 76.63,
+  "fm": 0.69,
+  "w": 83.23,
+  "fw": 0.64,
+  "menschen": 100105
+ },
+ {
+  "id": "DEG0V",
+  "name": "Sonneberg",
+  "land": "DE",
+  "m": 76.46,
+  "fm": 0.92,
+  "w": 82.11,
+  "fw": 0.89,
+  "menschen": 54964
+ },
+ {
+  "id": "DK011",
+  "name": "Byen København",
+  "land": "DK",
+  "m": 79.44,
+  "fm": 0.24,
+  "w": 83.33,
+  "fw": 0.23,
+  "menschen": 831423
+ },
+ {
+  "id": "DK012",
+  "name": "Københavns omegn",
+  "land": "DK",
+  "m": 80.28,
+  "fm": 0.27,
+  "w": 83.72,
+  "fw": 0.25,
+  "menschen": 582097
+ },
+ {
+  "id": "DK013",
+  "name": "Nordsjælland",
+  "land": "DK",
+  "m": 80.76,
+  "fm": 0.29,
+  "w": 84.18,
+  "fw": 0.26,
+  "menschen": 478217
+ },
+ {
+  "id": "DK014",
+  "name": "Bornholm",
+  "land": "DK",
+  "m": 78.75,
+  "fm": 1.08,
+  "w": 83.86,
+  "fw": 0.86,
+  "menschen": 39056
+ },
+ {
+  "id": "DK021",
+  "name": "Østsjælland",
+  "land": "DK",
+  "m": 80.69,
+  "fm": 0.4,
+  "w": 84.02,
+  "fw": 0.37,
+  "menschen": 262820
+ },
+ {
+  "id": "DK022",
+  "name": "Vest- og Sydsjælland",
+  "land": "DK",
+  "m": 78.47,
+  "fm": 0.28,
+  "w": 82.73,
+  "fw": 0.25,
+  "menschen": 592082
+ },
+ {
+  "id": "DK031",
+  "name": "Fyn",
+  "land": "DK",
+  "m": 79.34,
+  "fm": 0.29,
+  "w": 83.57,
+  "fw": 0.27,
+  "menschen": 507349
+ },
+ {
+  "id": "DK032",
+  "name": "Sydjylland",
+  "land": "DK",
+  "m": 79.66,
+  "fm": 0.25,
+  "w": 83.49,
+  "fw": 0.23,
+  "menschen": 733123
+ },
+ {
+  "id": "DK041",
+  "name": "Vestjylland",
+  "land": "DK",
+  "m": 80.02,
+  "fm": 0.32,
+  "w": 83.68,
+  "fw": 0.3,
+  "menschen": 428776
+ },
+ {
+  "id": "DK042",
+  "name": "Østjylland",
+  "land": "DK",
+  "m": 80.36,
+  "fm": 0.21,
+  "w": 84.01,
+  "fw": 0.2,
+  "menschen": 945023
+ },
+ {
+  "id": "DK050",
+  "name": "Nordjylland",
+  "land": "DK",
+  "m": 79.38,
+  "fm": 0.28,
+  "w": 82.93,
+  "fw": 0.26,
+  "menschen": 592768
+ },
+ {
+  "id": "EE001",
+  "name": "Põhja-Eesti",
+  "land": "EE",
+  "m": 75.72,
+  "fm": 0.3,
+  "w": 83.19,
+  "fw": 0.25,
+  "menschen": 647024
+ },
+ {
+  "id": "EE004",
+  "name": "Lääne-Eesti",
+  "land": "EE",
+  "m": 73.61,
+  "fm": 0.61,
+  "w": 82.73,
+  "fw": 0.51,
+  "menschen": 148255
+ },
+ {
+  "id": "EE008",
+  "name": "Lõuna-Eesti",
+  "land": "EE",
+  "m": 73.84,
+  "fm": 0.41,
+  "w": 83.3,
+  "fw": 0.34,
+  "menschen": 321690
+ },
+ {
+  "id": "EE009",
+  "name": "Kesk-Eesti",
+  "land": "EE",
+  "m": 72.63,
+  "fm": 0.66,
+  "w": 81.98,
+  "fw": 0.57,
+  "menschen": 122870
+ },
+ {
+  "id": "EE00A",
+  "name": "Kirde-Eesti",
+  "land": "EE",
+  "m": 69.92,
+  "fm": 0.77,
+  "w": 80.92,
+  "fw": 0.64,
+  "menschen": 130156
+ },
+ {
+  "id": "EL301",
+  "name": "Voreios Tomeas Athinon",
+  "land": "EL",
+  "m": 81.15,
+  "fm": 0.27,
+  "w": 85.58,
+  "fw": 0.22,
+  "menschen": 592494
+ },
+ {
+  "id": "EL302",
+  "name": "Dytikos Tomeas Athinon",
+  "land": "EL",
+  "m": 78.29,
+  "fm": 0.3,
+  "w": 83.15,
+  "fw": 0.26,
+  "menschen": 462105
+ },
+ {
+  "id": "EL303",
+  "name": "Kentrikos Tomeas Athinon",
+  "land": "EL",
+  "m": 78.38,
+  "fm": 0.22,
+  "w": 83.88,
+  "fw": 0.18,
+  "menschen": 977993
+ },
+ {
+  "id": "EL304",
+  "name": "Notios Tomeas Athinon",
+  "land": "EL",
+  "m": 79.51,
+  "fm": 0.29,
+  "w": 84.32,
+  "fw": 0.23,
+  "menschen": 516991
+ },
+ {
+  "id": "EL305",
+  "name": "Anatoliki Attiki",
+  "land": "EL",
+  "m": 79.48,
+  "fm": 0.29,
+  "w": 83.8,
+  "fw": 0.25,
+  "menschen": 536875
+ },
+ {
+  "id": "EL306",
+  "name": "Dytiki Attiki",
+  "land": "EL",
+  "m": 76.29,
+  "fm": 0.57,
+  "w": 82.23,
+  "fw": 0.47,
+  "menschen": 164369
+ },
+ {
+  "id": "EL307",
+  "name": "Peiraias, Nisoi",
+  "land": "EL",
+  "m": 77.3,
+  "fm": 0.29,
+  "w": 82.52,
+  "fw": 0.25,
+  "menschen": 513445
+ },
+ {
+  "id": "EL411",
+  "name": "Lesvos, Limnos",
+  "land": "EL",
+  "m": 80.59,
+  "fm": 0.66,
+  "w": 85.74,
+  "fw": 0.56,
+  "menschen": 112520
+ },
+ {
+  "id": "EL412",
+  "name": "Ikaria, Samos",
+  "land": "EL",
+  "m": 81.15,
+  "fm": 0.94,
+  "w": 86.05,
+  "fw": 0.83,
+  "menschen": 43010
+ },
+ {
+  "id": "EL413",
+  "name": "Chios",
+  "land": "EL",
+  "m": 79.76,
+  "fm": 0.91,
+  "w": 84.95,
+  "fw": 0.77,
+  "menschen": 52397
+ },
+ {
+  "id": "EL421",
+  "name": "Kalymnos, Karpathos – Iroiki Nisos Kasos, Kos, Rodos",
+  "land": "EL",
+  "m": 80.32,
+  "fm": 0.46,
+  "w": 84.48,
+  "fw": 0.44,
+  "menschen": 211087
+ },
+ {
+  "id": "EL422",
+  "name": "Andros, Thira, Kea, Milos, Mykonos, Naxos, Paros, Syros, Tinos",
+  "land": "EL",
+  "m": 79.93,
+  "fm": 0.62,
+  "w": 84.21,
+  "fw": 0.52,
+  "menschen": 115949
+ },
+ {
+  "id": "EL431",
+  "name": "Irakleio",
+  "land": "EL",
+  "m": 79.53,
+  "fm": 0.39,
+  "w": 84.7,
+  "fw": 0.32,
+  "menschen": 301598
+ },
+ {
+  "id": "EL432",
+  "name": "Lasithi",
+  "land": "EL",
+  "m": 81.27,
+  "fm": 0.8,
+  "w": 86.12,
+  "fw": 0.72,
+  "menschen": 77131
+ },
+ {
+  "id": "EL433",
+  "name": "Rethymni",
+  "land": "EL",
+  "m": 79.67,
+  "fm": 0.78,
+  "w": 84.66,
+  "fw": 0.66,
+  "menschen": 85716
+ },
+ {
+  "id": "EL434",
+  "name": "Chania",
+  "land": "EL",
+  "m": 78.71,
+  "fm": 0.54,
+  "w": 84.02,
+  "fw": 0.48,
+  "menschen": 156676
+ },
+ {
+  "id": "EL511",
+  "name": "Evros",
+  "land": "EL",
+  "m": 77.7,
+  "fm": 0.58,
+  "w": 83.23,
+  "fw": 0.54,
+  "menschen": 136419
+ },
+ {
+  "id": "EL512",
+  "name": "Xanthi",
+  "land": "EL",
+  "m": 77.21,
+  "fm": 0.67,
+  "w": 81.77,
+  "fw": 0.57,
+  "menschen": 107954
+ },
+ {
+  "id": "EL513",
+  "name": "Rodopi",
+  "land": "EL",
+  "m": 77.53,
+  "fm": 0.69,
+  "w": 82.55,
+  "fw": 0.58,
+  "menschen": 106838
+ },
+ {
+  "id": "EL514",
+  "name": "Drama",
+  "land": "EL",
+  "m": 78.58,
+  "fm": 0.73,
+  "w": 84.28,
+  "fw": 0.61,
+  "menschen": 89067
+ },
+ {
+  "id": "EL515",
+  "name": "Thasos, Kavala",
+  "land": "EL",
+  "m": 78.23,
+  "fm": 0.6,
+  "w": 82.88,
+  "fw": 0.52,
+  "menschen": 124917
+ },
+ {
+  "id": "EL521",
+  "name": "Imathia",
+  "land": "EL",
+  "m": 77.85,
+  "fm": 0.58,
+  "w": 83.34,
+  "fw": 0.51,
+  "menschen": 129663
+ },
+ {
+  "id": "EL522",
+  "name": "Thessaloniki",
+  "land": "EL",
+  "m": 78.98,
+  "fm": 0.21,
+  "w": 83.97,
+  "fw": 0.18,
+  "menschen": 1081843
+ },
+ {
+  "id": "EL523",
+  "name": "Kilkis",
+  "land": "EL",
+  "m": 78.39,
+  "fm": 0.76,
+  "w": 83.38,
+  "fw": 0.69,
+  "menschen": 69858
+ },
+ {
+  "id": "EL524",
+  "name": "Pella",
+  "land": "EL",
+  "m": 77.85,
+  "fm": 0.59,
+  "w": 82.21,
+  "fw": 0.55,
+  "menschen": 120515
+ },
+ {
+  "id": "EL525",
+  "name": "Pieria",
+  "land": "EL",
+  "m": 78.01,
+  "fm": 0.62,
+  "w": 83.7,
+  "fw": 0.53,
+  "menschen": 115101
+ },
+ {
+  "id": "EL526",
+  "name": "Serres",
+  "land": "EL",
+  "m": 77.36,
+  "fm": 0.54,
+  "w": 82.73,
+  "fw": 0.47,
+  "menschen": 154728
+ },
+ {
+  "id": "EL527",
+  "name": "Chalkidiki",
+  "land": "EL",
+  "m": 78.72,
+  "fm": 0.67,
+  "w": 83.86,
+  "fw": 0.56,
+  "menschen": 100692
+ },
+ {
+  "id": "EL531",
+  "name": "Grevena, Kozani",
+  "land": "EL",
+  "m": 79.27,
+  "fm": 0.53,
+  "w": 85.22,
+  "fw": 0.42,
+  "menschen": 156828
+ },
+ {
+  "id": "EL532",
+  "name": "Kastoria",
+  "land": "EL",
+  "m": 79.76,
+  "fm": 0.96,
+  "w": 84.39,
+  "fw": 0.87,
+  "menschen": 43827
+ },
+ {
+  "id": "EL533",
+  "name": "Florina",
+  "land": "EL",
+  "m": 78.6,
+  "fm": 0.99,
+  "w": 83.59,
+  "fw": 0.85,
+  "menschen": 42920
+ },
+ {
+  "id": "EL541",
+  "name": "Arta, Preveza",
+  "land": "EL",
+  "m": 79.17,
+  "fm": 0.6,
+  "w": 85.79,
+  "fw": 0.46,
+  "menschen": 115007
+ },
+ {
+  "id": "EL542",
+  "name": "Thesprotia",
+  "land": "EL",
+  "m": 80.92,
+  "fm": 1.05,
+  "w": 85.88,
+  "fw": 0.82,
+  "menschen": 40170
+ },
+ {
+  "id": "EL543",
+  "name": "Ioannina",
+  "land": "EL",
+  "m": 81.65,
+  "fm": 0.54,
+  "w": 86.55,
+  "fw": 0.44,
+  "menschen": 168884
+ },
+ {
+  "id": "EL611",
+  "name": "Karditsa, Trikala",
+  "land": "EL",
+  "m": 78.71,
+  "fm": 0.44,
+  "w": 84.03,
+  "fw": 0.39,
+  "menschen": 222314
+ },
+ {
+  "id": "EL612",
+  "name": "Larisa",
+  "land": "EL",
+  "m": 79.43,
+  "fm": 0.39,
+  "w": 84.55,
+  "fw": 0.33,
+  "menschen": 266074
+ },
+ {
+  "id": "EL613",
+  "name": "Magnisia, Sporades",
+  "land": "EL",
+  "m": 78.5,
+  "fm": 0.5,
+  "w": 83.62,
+  "fw": 0.42,
+  "menschen": 187652
+ },
+ {
+  "id": "EL621",
+  "name": "Zakynthos",
+  "land": "EL",
+  "m": 78.33,
+  "fm": 1.06,
+  "w": 83.11,
+  "fw": 0.9,
+  "menschen": 40121
+ },
+ {
+  "id": "EL622",
+  "name": "Kerkyra",
+  "land": "EL",
+  "m": 78.01,
+  "fm": 0.69,
+  "w": 82.86,
+  "fw": 0.55,
+  "menschen": 97697
+ },
+ {
+  "id": "EL623",
+  "name": "Ithaki, Kefallinia",
+  "land": "EL",
+  "m": 81.09,
+  "fm": 1.09,
+  "w": 86.36,
+  "fw": 0.91,
+  "menschen": 38451
+ },
+ {
+  "id": "EL624",
+  "name": "Lefkada",
+  "land": "EL",
+  "m": 79.59,
+  "fm": 1.44,
+  "w": 84.22,
+  "fw": 1.2,
+  "menschen": 22152
+ },
+ {
+  "id": "EL631",
+  "name": "Aitoloakarnania",
+  "land": "EL",
+  "m": 78.93,
+  "fm": 0.48,
+  "w": 84.38,
+  "fw": 0.41,
+  "menschen": 183720
+ },
+ {
+  "id": "EL632",
+  "name": "Achaia",
+  "land": "EL",
+  "m": 78.42,
+  "fm": 0.41,
+  "w": 83.63,
+  "fw": 0.35,
+  "menschen": 299689
+ },
+ {
+  "id": "EL633",
+  "name": "Ileia",
+  "land": "EL",
+  "m": 79.41,
+  "fm": 0.53,
+  "w": 83.33,
+  "fw": 0.53,
+  "menschen": 152545
+ },
+ {
+  "id": "EL641",
+  "name": "Voiotia",
+  "land": "EL",
+  "m": 77.49,
+  "fm": 0.66,
+  "w": 83.66,
+  "fw": 0.55,
+  "menschen": 108187
+ },
+ {
+  "id": "EL642",
+  "name": "Evvoia",
+  "land": "EL",
+  "m": 78.12,
+  "fm": 0.47,
+  "w": 83.57,
+  "fw": 0.4,
+  "menschen": 211850
+ },
+ {
+  "id": "EL643",
+  "name": "Evrytania",
+  "land": "EL",
+  "m": 84.78,
+  "fm": 1.59,
+  "w": 90.1,
+  "fw": 1.62,
+  "menschen": 17532
+ },
+ {
+  "id": "EL644",
+  "name": "Fthiotida",
+  "land": "EL",
+  "m": 78.64,
+  "fm": 0.57,
+  "w": 84.08,
+  "fw": 0.5,
+  "menschen": 132394
+ },
+ {
+  "id": "EL645",
+  "name": "Fokida",
+  "land": "EL",
+  "m": 83.09,
+  "fm": 1.2,
+  "w": 87.99,
+  "fw": 0.92,
+  "menschen": 37205
+ },
+ {
+  "id": "EL651",
+  "name": "Argolida, Arkadia",
+  "land": "EL",
+  "m": 79.05,
+  "fm": 0.52,
+  "w": 84.58,
+  "fw": 0.42,
+  "menschen": 166075
+ },
+ {
+  "id": "EL652",
+  "name": "Korinthia",
+  "land": "EL",
+  "m": 78.18,
+  "fm": 0.56,
+  "w": 82.55,
+  "fw": 0.51,
+  "menschen": 136714
+ },
+ {
+  "id": "EL653",
+  "name": "Lakonia, Messinia",
+  "land": "EL",
+  "m": 79.12,
+  "fm": 0.46,
+  "w": 84.63,
+  "fw": 0.38,
+  "menschen": 226376
+ },
+ {
+  "id": "ES111",
+  "name": "A Coruña",
+  "land": "ES",
+  "m": 80.74,
+  "fm": 0.19,
+  "w": 86.61,
+  "fw": 0.17,
+  "menschen": 1135623
+ },
+ {
+  "id": "ES112",
+  "name": "Lugo",
+  "land": "ES",
+  "m": 80.78,
+  "fm": 0.35,
+  "w": 86.27,
+  "fw": 0.32,
+  "menschen": 326022
+ },
+ {
+  "id": "ES113",
+  "name": "Ourense",
+  "land": "ES",
+  "m": 80.74,
+  "fm": 0.38,
+  "w": 86.76,
+  "fw": 0.34,
+  "menschen": 305278
+ },
+ {
+  "id": "ES114",
+  "name": "Pontevedra",
+  "land": "ES",
+  "m": 80.85,
+  "fm": 0.22,
+  "w": 86.54,
+  "fw": 0.19,
+  "menschen": 947818
+ },
+ {
+  "id": "ES120",
+  "name": "Asturias",
+  "land": "ES",
+  "m": 80.16,
+  "fm": 0.2,
+  "w": 85.75,
+  "fw": 0.18,
+  "menschen": 1015128
+ },
+ {
+  "id": "ES130",
+  "name": "Cantabria",
+  "land": "ES",
+  "m": 81.06,
+  "fm": 0.25,
+  "w": 86.47,
+  "fw": 0.24,
+  "menschen": 593623
+ },
+ {
+  "id": "ES211",
+  "name": "Araba/Álava",
+  "land": "ES",
+  "m": 82.48,
+  "fm": 0.34,
+  "w": 87.33,
+  "fw": 0.34,
+  "menschen": 341961
+ },
+ {
+  "id": "ES212",
+  "name": "Gipuzkoa",
+  "land": "ES",
+  "m": 81.12,
+  "fm": 0.23,
+  "w": 86.91,
+  "fw": 0.21,
+  "menschen": 733149
+ },
+ {
+  "id": "ES213",
+  "name": "Bizkaia",
+  "land": "ES",
+  "m": 81.5,
+  "fm": 0.18,
+  "w": 86.82,
+  "fw": 0.17,
+  "menschen": 1167233
+ },
+ {
+  "id": "ES220",
+  "name": "Navarra",
+  "land": "ES",
+  "m": 81.85,
+  "fm": 0.25,
+  "w": 87.15,
+  "fw": 0.23,
+  "menschen": 683854
+ },
+ {
+  "id": "ES230",
+  "name": "La Rioja",
+  "land": "ES",
+  "m": 81.19,
+  "fm": 0.35,
+  "w": 86.54,
+  "fw": 0.33,
+  "menschen": 326803
+ },
+ {
+  "id": "ES241",
+  "name": "Huesca",
+  "land": "ES",
+  "m": 81.32,
+  "fm": 0.43,
+  "w": 86.62,
+  "fw": 0.41,
+  "menschen": 230087
+ },
+ {
+  "id": "ES242",
+  "name": "Teruel",
+  "land": "ES",
+  "m": 81.05,
+  "fm": 0.57,
+  "w": 86.7,
+  "fw": 0.47,
+  "menschen": 136091
+ },
+ {
+  "id": "ES243",
+  "name": "Zaragoza",
+  "land": "ES",
+  "m": 81.11,
+  "fm": 0.2,
+  "w": 86.5,
+  "fw": 0.18,
+  "menschen": 998443
+ },
+ {
+  "id": "ES300",
+  "name": "Madrid",
+  "land": "ES",
+  "m": 82.91,
+  "fm": 0.08,
+  "w": 87.8,
+  "fw": 0.08,
+  "menschen": 7113886
+ },
+ {
+  "id": "ES411",
+  "name": "Ávila",
+  "land": "ES",
+  "m": 82,
+  "fm": 0.48,
+  "w": 86.64,
+  "fw": 0.48,
+  "menschen": 160738
+ },
+ {
+  "id": "ES412",
+  "name": "Burgos",
+  "land": "ES",
+  "m": 81.63,
+  "fm": 0.33,
+  "w": 87.34,
+  "fw": 0.33,
+  "menschen": 362663
+ },
+ {
+  "id": "ES413",
+  "name": "León",
+  "land": "ES",
+  "m": 81.12,
+  "fm": 0.3,
+  "w": 86.86,
+  "fw": 0.29,
+  "menschen": 448030
+ },
+ {
+  "id": "ES414",
+  "name": "Palencia",
+  "land": "ES",
+  "m": 80.18,
+  "fm": 0.52,
+  "w": 86.63,
+  "fw": 0.48,
+  "menschen": 158702
+ },
+ {
+  "id": "ES415",
+  "name": "Salamanca",
+  "land": "ES",
+  "m": 82.65,
+  "fm": 0.35,
+  "w": 87.91,
+  "fw": 0.33,
+  "menschen": 328446
+ },
+ {
+  "id": "ES416",
+  "name": "Segovia",
+  "land": "ES",
+  "m": 82.34,
+  "fm": 0.52,
+  "w": 87.58,
+  "fw": 0.48,
+  "menschen": 158251
+ },
+ {
+  "id": "ES417",
+  "name": "Soria",
+  "land": "ES",
+  "m": 81.65,
+  "fm": 0.69,
+  "w": 86.92,
+  "fw": 0.71,
+  "menschen": 90183
+ },
+ {
+  "id": "ES418",
+  "name": "Valladolid",
+  "land": "ES",
+  "m": 82.31,
+  "fm": 0.27,
+  "w": 87.24,
+  "fw": 0.27,
+  "menschen": 528644
+ },
+ {
+  "id": "ES419",
+  "name": "Zamora",
+  "land": "ES",
+  "m": 81.68,
+  "fm": 0.49,
+  "w": 87.19,
+  "fw": 0.45,
+  "menschen": 165564
+ },
+ {
+  "id": "ES421",
+  "name": "Albacete",
+  "land": "ES",
+  "m": 80.94,
+  "fm": 0.33,
+  "w": 86.19,
+  "fw": 0.3,
+  "menschen": 390751
+ },
+ {
+  "id": "ES422",
+  "name": "Ciudad Real",
+  "land": "ES",
+  "m": 80.42,
+  "fm": 0.29,
+  "w": 85.62,
+  "fw": 0.26,
+  "menschen": 494848
+ },
+ {
+  "id": "ES423",
+  "name": "Cuenca",
+  "land": "ES",
+  "m": 80.97,
+  "fm": 0.47,
+  "w": 86.06,
+  "fw": 0.43,
+  "menschen": 199859
+ },
+ {
+  "id": "ES424",
+  "name": "Guadalajara",
+  "land": "ES",
+  "m": 82.36,
+  "fm": 0.38,
+  "w": 86.58,
+  "fw": 0.38,
+  "menschen": 285839
+ },
+ {
+  "id": "ES425",
+  "name": "Toledo",
+  "land": "ES",
+  "m": 81.86,
+  "fm": 0.24,
+  "w": 86.84,
+  "fw": 0.23,
+  "menschen": 755081
+ },
+ {
+  "id": "ES431",
+  "name": "Badajoz",
+  "land": "ES",
+  "m": 80.08,
+  "fm": 0.25,
+  "w": 85.43,
+  "fw": 0.23,
+  "menschen": 665155
+ },
+ {
+  "id": "ES432",
+  "name": "Cáceres",
+  "land": "ES",
+  "m": 80.67,
+  "fm": 0.32,
+  "w": 85.98,
+  "fw": 0.31,
+  "menschen": 388190
+ },
+ {
+  "id": "ES511",
+  "name": "Barcelona",
+  "land": "ES",
+  "m": 81.5,
+  "fm": 0.09,
+  "w": 86.73,
+  "fw": 0.08,
+  "menschen": 5959941
+ },
+ {
+  "id": "ES512",
+  "name": "Girona",
+  "land": "ES",
+  "m": 81.02,
+  "fm": 0.23,
+  "w": 86.29,
+  "fw": 0.22,
+  "menschen": 830429
+ },
+ {
+  "id": "ES513",
+  "name": "Lleida",
+  "land": "ES",
+  "m": 80.91,
+  "fm": 0.3,
+  "w": 86.42,
+  "fw": 0.29,
+  "menschen": 458226
+ },
+ {
+  "id": "ES514",
+  "name": "Tarragona",
+  "land": "ES",
+  "m": 80.69,
+  "fm": 0.22,
+  "w": 85.78,
+  "fw": 0.21,
+  "menschen": 875530
+ },
+ {
+  "id": "ES521",
+  "name": "Alicante/Alacant",
+  "land": "ES",
+  "m": 80.74,
+  "fm": 0.15,
+  "w": 85.89,
+  "fw": 0.14,
+  "menschen": 2033566
+ },
+ {
+  "id": "ES522",
+  "name": "Castellón/Castelló",
+  "land": "ES",
+  "m": 80.42,
+  "fm": 0.26,
+  "w": 85.88,
+  "fw": 0.25,
+  "menschen": 627620
+ },
+ {
+  "id": "ES523",
+  "name": "Valencia/València",
+  "land": "ES",
+  "m": 80.32,
+  "fm": 0.13,
+  "w": 85.5,
+  "fw": 0.12,
+  "menschen": 2763996
+ },
+ {
+  "id": "ES531",
+  "name": "Eivissa y Formentera",
+  "land": "ES",
+  "m": 80.98,
+  "fm": 0.52,
+  "w": 85.76,
+  "fw": 0.49,
+  "menschen": 175955
+ },
+ {
+  "id": "ES532",
+  "name": "Mallorca",
+  "land": "ES",
+  "m": 80.83,
+  "fm": 0.21,
+  "w": 85.87,
+  "fw": 0.2,
+  "menschen": 971068
+ },
+ {
+  "id": "ES533",
+  "name": "Menorca",
+  "land": "ES",
+  "m": 81.91,
+  "fm": 0.61,
+  "w": 86.52,
+  "fw": 0.63,
+  "menschen": 102821
+ },
+ {
+  "id": "ES611",
+  "name": "Almería",
+  "land": "ES",
+  "m": 79.27,
+  "fm": 0.25,
+  "w": 84.66,
+  "fw": 0.24,
+  "menschen": 770554
+ },
+ {
+  "id": "ES612",
+  "name": "Cádiz",
+  "land": "ES",
+  "m": 79.32,
+  "fm": 0.19,
+  "w": 84.74,
+  "fw": 0.17,
+  "menschen": 1261420
+ },
+ {
+  "id": "ES613",
+  "name": "Córdoba",
+  "land": "ES",
+  "m": 79.86,
+  "fm": 0.24,
+  "w": 85.39,
+  "fw": 0.22,
+  "menschen": 773163
+ },
+ {
+  "id": "ES614",
+  "name": "Granada",
+  "land": "ES",
+  "m": 80.58,
+  "fm": 0.22,
+  "w": 85.66,
+  "fw": 0.2,
+  "menschen": 945797
+ },
+ {
+  "id": "ES615",
+  "name": "Huelva",
+  "land": "ES",
+  "m": 79.36,
+  "fm": 0.29,
+  "w": 84.92,
+  "fw": 0.26,
+  "menschen": 538789
+ },
+ {
+  "id": "ES616",
+  "name": "Jaén",
+  "land": "ES",
+  "m": 79.64,
+  "fm": 0.26,
+  "w": 85.05,
+  "fw": 0.24,
+  "menschen": 618143
+ },
+ {
+  "id": "ES617",
+  "name": "Málaga",
+  "land": "ES",
+  "m": 80.51,
+  "fm": 0.16,
+  "w": 85.2,
+  "fw": 0.15,
+  "menschen": 1791183
+ },
+ {
+  "id": "ES618",
+  "name": "Sevilla",
+  "land": "ES",
+  "m": 79.65,
+  "fm": 0.15,
+  "w": 85.03,
+  "fw": 0.13,
+  "menschen": 1977664
+ },
+ {
+  "id": "ES620",
+  "name": "Murcia",
+  "land": "ES",
+  "m": 80.26,
+  "fm": 0.17,
+  "w": 85.44,
+  "fw": 0.16,
+  "menschen": 1586989
+ },
+ {
+  "id": "ES630",
+  "name": "Ceuta",
+  "land": "ES",
+  "m": 79.41,
+  "fm": 0.79,
+  "w": 83.04,
+  "fw": 0.73,
+  "menschen": 83567
+ },
+ {
+  "id": "ES640",
+  "name": "Melilla",
+  "land": "ES",
+  "m": 80.26,
+  "fm": 0.84,
+  "w": 84.25,
+  "fw": 0.78,
+  "menschen": 87067
+ },
+ {
+  "id": "FI196",
+  "name": "Satakunta",
+  "land": "FI",
+  "m": 77.75,
+  "fm": 0.51,
+  "w": 83.58,
+  "fw": 0.43,
+  "menschen": 211261
+ },
+ {
+  "id": "FI198",
+  "name": "Keski-Suomi",
+  "land": "FI",
+  "m": 78.43,
+  "fm": 0.44,
+  "w": 84.4,
+  "fw": 0.38,
+  "menschen": 274112
+ },
+ {
+  "id": "FI199",
+  "name": "Etelä-Pohjanmaa",
+  "land": "FI",
+  "m": 78.86,
+  "fm": 0.51,
+  "w": 83.54,
+  "fw": 0.46,
+  "menschen": 189929
+ },
+ {
+  "id": "FI19A",
+  "name": "Pohjanmaa",
+  "land": "FI",
+  "m": 80.88,
+  "fm": 0.48,
+  "w": 85.35,
+  "fw": 0.45,
+  "menschen": 178749
+ },
+ {
+  "id": "FI19B",
+  "name": "Pirkanmaa",
+  "land": "FI",
+  "m": 79.2,
+  "fm": 0.3,
+  "w": 84.31,
+  "fw": 0.27,
+  "menschen": 545406
+ },
+ {
+  "id": "FI1B1",
+  "name": "Helsinki-Uusimaa",
+  "land": "FI",
+  "m": 79.7,
+  "fm": 0.17,
+  "w": 84.44,
+  "fw": 0.15,
+  "menschen": 1782300
+ },
+ {
+  "id": "FI1C1",
+  "name": "Varsinais-Suomi",
+  "land": "FI",
+  "m": 79.33,
+  "fm": 0.32,
+  "w": 84.48,
+  "fw": 0.28,
+  "menschen": 494819
+ },
+ {
+  "id": "FI1C2",
+  "name": "Kanta-Häme",
+  "land": "FI",
+  "m": 79.28,
+  "fm": 0.52,
+  "w": 84.33,
+  "fw": 0.46,
+  "menschen": 169455
+ },
+ {
+  "id": "FI1C5",
+  "name": "Etelä-Karjala",
+  "land": "FI",
+  "m": 78.36,
+  "fm": 0.61,
+  "w": 84.4,
+  "fw": 0.54,
+  "menschen": 125083
+ },
+ {
+  "id": "FI1C6",
+  "name": "Päijät-Häme",
+  "land": "FI",
+  "m": 78.08,
+  "fm": 0.52,
+  "w": 83.49,
+  "fw": 0.44,
+  "menschen": 204635
+ },
+ {
+  "id": "FI1C7",
+  "name": "Kymenlaakso",
+  "land": "FI",
+  "m": 77.61,
+  "fm": 0.55,
+  "w": 83.94,
+  "fw": 0.47,
+  "menschen": 157442
+ },
+ {
+  "id": "FI1D5",
+  "name": "Keski-Pohjanmaa",
+  "land": "FI",
+  "m": 80.27,
+  "fm": 0.82,
+  "w": 84.1,
+  "fw": 0.76,
+  "menschen": 67723
+ },
+ {
+  "id": "FI1D7",
+  "name": "Lappi",
+  "land": "FI",
+  "m": 78.45,
+  "fm": 0.54,
+  "w": 83.19,
+  "fw": 0.45,
+  "menschen": 176151
+ },
+ {
+  "id": "FI1D8",
+  "name": "Kainuu",
+  "land": "FI",
+  "m": 76.99,
+  "fm": 0.86,
+  "w": 83.31,
+  "fw": 0.73,
+  "menschen": 69639
+ },
+ {
+  "id": "FI1D9",
+  "name": "Pohjois-Pohjanmaa",
+  "land": "FI",
+  "m": 79.32,
+  "fm": 0.35,
+  "w": 84.33,
+  "fw": 0.32,
+  "menschen": 418331
+ },
+ {
+  "id": "FI1DA",
+  "name": "Etelä-Savo",
+  "land": "FI",
+  "m": 77.93,
+  "fm": 0.67,
+  "w": 83.52,
+  "fw": 0.58,
+  "menschen": 129376
+ },
+ {
+  "id": "FI1DB",
+  "name": "Pohjois-Savo",
+  "land": "FI",
+  "m": 78.19,
+  "fm": 0.46,
+  "w": 83.97,
+  "fw": 0.4,
+  "menschen": 248815
+ },
+ {
+  "id": "FI1DC",
+  "name": "Pohjois-Karjala",
+  "land": "FI",
+  "m": 77.86,
+  "fm": 0.57,
+  "w": 84.03,
+  "fw": 0.47,
+  "menschen": 162091
+ },
+ {
+  "id": "FI200",
+  "name": "Åland",
+  "land": "FI",
+  "m": 81.34,
+  "fm": 1.25,
+  "w": 86.01,
+  "fw": 1.02,
+  "menschen": 30654
+ },
+ {
+  "id": "FR101",
+  "name": "Paris",
+  "land": "FR",
+  "m": 82.48,
+  "fm": 0.18,
+  "w": 87.72,
+  "fw": 0.17,
+  "menschen": 2065560
+ },
+ {
+  "id": "FR102",
+  "name": "Seine-et-Marne",
+  "land": "FR",
+  "m": 80.69,
+  "fm": 0.2,
+  "w": 85.53,
+  "fw": 0.18,
+  "menschen": 1490900
+ },
+ {
+  "id": "FR103",
+  "name": "Yvelines",
+  "land": "FR",
+  "m": 82.53,
+  "fm": 0.2,
+  "w": 87.36,
+  "fw": 0.19,
+  "menschen": 1504565
+ },
+ {
+  "id": "FR104",
+  "name": "Essonne",
+  "land": "FR",
+  "m": 81.87,
+  "fm": 0.21,
+  "w": 86.45,
+  "fw": 0.2,
+  "menschen": 1356114
+ },
+ {
+  "id": "FR105",
+  "name": "Hauts-de-Seine",
+  "land": "FR",
+  "m": 83.02,
+  "fm": 0.19,
+  "w": 87.83,
+  "fw": 0.18,
+  "menschen": 1668275
+ },
+ {
+  "id": "FR106",
+  "name": "Seine-Saint-Denis",
+  "land": "FR",
+  "m": 80.72,
+  "fm": 0.21,
+  "w": 86.03,
+  "fw": 0.21,
+  "menschen": 1731789
+ },
+ {
+  "id": "FR107",
+  "name": "Val-de-Marne",
+  "land": "FR",
+  "m": 82.63,
+  "fm": 0.22,
+  "w": 87.61,
+  "fw": 0.21,
+  "menschen": 1434875
+ },
+ {
+  "id": "FR108",
+  "name": "Val-d'Oise",
+  "land": "FR",
+  "m": 81.14,
+  "fm": 0.22,
+  "w": 86,
+  "fw": 0.21,
+  "menschen": 1297210
+ },
+ {
+  "id": "FRB01",
+  "name": "Cher",
+  "land": "FR",
+  "m": 77.85,
+  "fm": 0.44,
+  "w": 84.14,
+  "fw": 0.39,
+  "menschen": 296293
+ },
+ {
+  "id": "FRB02",
+  "name": "Eure-et-Loir",
+  "land": "FR",
+  "m": 79.32,
+  "fm": 0.36,
+  "w": 84.9,
+  "fw": 0.32,
+  "menschen": 433124
+ },
+ {
+  "id": "FRB03",
+  "name": "Indre",
+  "land": "FR",
+  "m": 77.74,
+  "fm": 0.53,
+  "w": 84.31,
+  "fw": 0.45,
+  "menschen": 213862
+ },
+ {
+  "id": "FRB04",
+  "name": "Indre-et-Loire",
+  "land": "FR",
+  "m": 80.91,
+  "fm": 0.31,
+  "w": 86.53,
+  "fw": 0.27,
+  "menschen": 622694
+ },
+ {
+  "id": "FRB05",
+  "name": "Loir-et-Cher",
+  "land": "FR",
+  "m": 79.49,
+  "fm": 0.41,
+  "w": 85.32,
+  "fw": 0.36,
+  "menschen": 327403
+ },
+ {
+  "id": "FRB06",
+  "name": "Loiret",
+  "land": "FR",
+  "m": 79.98,
+  "fm": 0.29,
+  "w": 85.35,
+  "fw": 0.26,
+  "menschen": 694930
+ },
+ {
+  "id": "FRC11",
+  "name": "Côte-d’Or",
+  "land": "FR",
+  "m": 80.42,
+  "fm": 0.32,
+  "w": 85.94,
+  "fw": 0.28,
+  "menschen": 541658
+ },
+ {
+  "id": "FRC12",
+  "name": "Nièvre",
+  "land": "FR",
+  "m": 76.86,
+  "fm": 0.58,
+  "w": 84.4,
+  "fw": 0.47,
+  "menschen": 200188
+ },
+ {
+  "id": "FRC13",
+  "name": "Saône-et-Loire",
+  "land": "FR",
+  "m": 79.24,
+  "fm": 0.33,
+  "w": 85.61,
+  "fw": 0.28,
+  "menschen": 548844
+ },
+ {
+  "id": "FRC14",
+  "name": "Yonne",
+  "land": "FR",
+  "m": 77.82,
+  "fm": 0.41,
+  "w": 84.11,
+  "fw": 0.37,
+  "menschen": 330630
+ },
+ {
+  "id": "FRC21",
+  "name": "Doubs",
+  "land": "FR",
+  "m": 79.7,
+  "fm": 0.33,
+  "w": 85.35,
+  "fw": 0.29,
+  "menschen": 546727
+ },
+ {
+  "id": "FRC22",
+  "name": "Jura",
+  "land": "FR",
+  "m": 79.32,
+  "fm": 0.49,
+  "w": 85.57,
+  "fw": 0.41,
+  "menschen": 256902
+ },
+ {
+  "id": "FRC23",
+  "name": "Haute-Saône",
+  "land": "FR",
+  "m": 78.4,
+  "fm": 0.51,
+  "w": 84.97,
+  "fw": 0.43,
+  "menschen": 231818
+ },
+ {
+  "id": "FRC24",
+  "name": "Territoire de Belfort",
+  "land": "FR",
+  "m": 79.45,
+  "fm": 0.63,
+  "w": 84.46,
+  "fw": 0.57,
+  "menschen": 140111
+ },
+ {
+  "id": "FRD11",
+  "name": "Calvados",
+  "land": "FR",
+  "m": 78.81,
+  "fm": 0.29,
+  "w": 85.25,
+  "fw": 0.25,
+  "menschen": 715481
+ },
+ {
+  "id": "FRD12",
+  "name": "Manche",
+  "land": "FR",
+  "m": 78.59,
+  "fm": 0.34,
+  "w": 85.21,
+  "fw": 0.29,
+  "menschen": 497928
+ },
+ {
+  "id": "FRD13",
+  "name": "Orne",
+  "land": "FR",
+  "m": 78.73,
+  "fm": 0.46,
+  "w": 84.81,
+  "fw": 0.41,
+  "menschen": 272627
+ },
+ {
+  "id": "FRD21",
+  "name": "Eure",
+  "land": "FR",
+  "m": 78.54,
+  "fm": 0.3,
+  "w": 84.69,
+  "fw": 0.28,
+  "menschen": 603417
+ },
+ {
+  "id": "FRD22",
+  "name": "Seine-Maritime",
+  "land": "FR",
+  "m": 78.42,
+  "fm": 0.22,
+  "w": 84.66,
+  "fw": 0.19,
+  "menschen": 1261529
+ },
+ {
+  "id": "FRE11",
+  "name": "Nord",
+  "land": "FR",
+  "m": 78.11,
+  "fm": 0.15,
+  "w": 84.39,
+  "fw": 0.13,
+  "menschen": 2613781
+ },
+ {
+  "id": "FRE12",
+  "name": "Pas-de-Calais",
+  "land": "FR",
+  "m": 76.93,
+  "fm": 0.2,
+  "w": 83.48,
+  "fw": 0.18,
+  "menschen": 1451976
+ },
+ {
+  "id": "FRE21",
+  "name": "Aisne",
+  "land": "FR",
+  "m": 77.45,
+  "fm": 0.33,
+  "w": 83.64,
+  "fw": 0.3,
+  "menschen": 518583
+ },
+ {
+  "id": "FRE22",
+  "name": "Oise",
+  "land": "FR",
+  "m": 79.36,
+  "fm": 0.25,
+  "w": 84.64,
+  "fw": 0.23,
+  "menschen": 827928
+ },
+ {
+  "id": "FRE23",
+  "name": "Somme",
+  "land": "FR",
+  "m": 77.74,
+  "fm": 0.33,
+  "w": 83.97,
+  "fw": 0.29,
+  "menschen": 562179
+ },
+ {
+  "id": "FRF11",
+  "name": "Bas-Rhin",
+  "land": "FR",
+  "m": 80.25,
+  "fm": 0.21,
+  "w": 85.34,
+  "fw": 0.19,
+  "menschen": 1170953
+ },
+ {
+  "id": "FRF12",
+  "name": "Haut-Rhin",
+  "land": "FR",
+  "m": 80.07,
+  "fm": 0.26,
+  "w": 85.23,
+  "fw": 0.24,
+  "menschen": 770773
+ },
+ {
+  "id": "FRF21",
+  "name": "Ardennes",
+  "land": "FR",
+  "m": 78.24,
+  "fm": 0.47,
+  "w": 84.3,
+  "fw": 0.41,
+  "menschen": 262992
+ },
+ {
+  "id": "FRF22",
+  "name": "Aube",
+  "land": "FR",
+  "m": 78.45,
+  "fm": 0.44,
+  "w": 84.71,
+  "fw": 0.39,
+  "menschen": 308734
+ },
+ {
+  "id": "FRF23",
+  "name": "Marne",
+  "land": "FR",
+  "m": 78.8,
+  "fm": 0.33,
+  "w": 84.87,
+  "fw": 0.29,
+  "menschen": 558750
+ },
+ {
+  "id": "FRF24",
+  "name": "Haute-Marne",
+  "land": "FR",
+  "m": 77.37,
+  "fm": 0.63,
+  "w": 84.44,
+  "fw": 0.51,
+  "menschen": 165884
+ },
+ {
+  "id": "FRF31",
+  "name": "Meurthe-et-Moselle",
+  "land": "FR",
+  "m": 79.06,
+  "fm": 0.28,
+  "w": 84.77,
+  "fw": 0.25,
+  "menschen": 730103
+ },
+ {
+  "id": "FRF32",
+  "name": "Meuse",
+  "land": "FR",
+  "m": 77.77,
+  "fm": 0.59,
+  "w": 84.36,
+  "fw": 0.47,
+  "menschen": 178205
+ },
+ {
+  "id": "FRF33",
+  "name": "Moselle",
+  "land": "FR",
+  "m": 79.04,
+  "fm": 0.22,
+  "w": 84.02,
+  "fw": 0.2,
+  "menschen": 1050255
+ },
+ {
+  "id": "FRF34",
+  "name": "Vosges",
+  "land": "FR",
+  "m": 78.14,
+  "fm": 0.4,
+  "w": 84.24,
+  "fw": 0.36,
+  "menschen": 353506
+ },
+ {
+  "id": "FRG01",
+  "name": "Loire-Atlantique",
+  "land": "FR",
+  "m": 80.21,
+  "fm": 0.2,
+  "w": 86.24,
+  "fw": 0.17,
+  "menschen": 1510599
+ },
+ {
+  "id": "FRG02",
+  "name": "Maine-et-Loire",
+  "land": "FR",
+  "m": 81.02,
+  "fm": 0.26,
+  "w": 86.9,
+  "fw": 0.23,
+  "menschen": 840296
+ },
+ {
+  "id": "FRG03",
+  "name": "Mayenne",
+  "land": "FR",
+  "m": 80.16,
+  "fm": 0.42,
+  "w": 86.25,
+  "fw": 0.36,
+  "menschen": 304181
+ },
+ {
+  "id": "FRG04",
+  "name": "Sarthe",
+  "land": "FR",
+  "m": 79.51,
+  "fm": 0.32,
+  "w": 85.74,
+  "fw": 0.28,
+  "menschen": 565403
+ },
+ {
+  "id": "FRG05",
+  "name": "Vendée",
+  "land": "FR",
+  "m": 79.64,
+  "fm": 0.28,
+  "w": 85.57,
+  "fw": 0.24,
+  "menschen": 724880
+ },
+ {
+  "id": "FRH01",
+  "name": "Côtes-d’Armor",
+  "land": "FR",
+  "m": 78.07,
+  "fm": 0.32,
+  "w": 84.47,
+  "fw": 0.27,
+  "menschen": 615540
+ },
+ {
+  "id": "FRH02",
+  "name": "Finistère",
+  "land": "FR",
+  "m": 78.49,
+  "fm": 0.24,
+  "w": 84.84,
+  "fw": 0.21,
+  "menschen": 941086
+ },
+ {
+  "id": "FRH03",
+  "name": "Ille-et-Vilaine",
+  "land": "FR",
+  "m": 80.73,
+  "fm": 0.23,
+  "w": 86.43,
+  "fw": 0.2,
+  "menschen": 1138869
+ },
+ {
+  "id": "FRH04",
+  "name": "Morbihan",
+  "land": "FR",
+  "m": 79.09,
+  "fm": 0.27,
+  "w": 85.39,
+  "fw": 0.23,
+  "menschen": 793757
+ },
+ {
+  "id": "FRI11",
+  "name": "Dordogne",
+  "land": "FR",
+  "m": 78.9,
+  "fm": 0.38,
+  "w": 84.91,
+  "fw": 0.32,
+  "menschen": 420008
+ },
+ {
+  "id": "FRI12",
+  "name": "Gironde",
+  "land": "FR",
+  "m": 80.86,
+  "fm": 0.18,
+  "w": 86.17,
+  "fw": 0.16,
+  "menschen": 1720562
+ },
+ {
+  "id": "FRI13",
+  "name": "Landes",
+  "land": "FR",
+  "m": 80.36,
+  "fm": 0.34,
+  "w": 85.45,
+  "fw": 0.29,
+  "menschen": 442133
+ },
+ {
+  "id": "FRI14",
+  "name": "Lot-et-Garonne",
+  "land": "FR",
+  "m": 79.63,
+  "fm": 0.42,
+  "w": 85.11,
+  "fw": 0.38,
+  "menschen": 334995
+ },
+ {
+  "id": "FRI15",
+  "name": "Pyrénées-Atlantiques",
+  "land": "FR",
+  "m": 80.99,
+  "fm": 0.28,
+  "w": 86.37,
+  "fw": 0.24,
+  "menschen": 717461
+ },
+ {
+  "id": "FRI21",
+  "name": "Corrèze",
+  "land": "FR",
+  "m": 79.83,
+  "fm": 0.47,
+  "w": 85.24,
+  "fw": 0.42,
+  "menschen": 241274
+ },
+ {
+  "id": "FRI22",
+  "name": "Creuse",
+  "land": "FR",
+  "m": 77.13,
+  "fm": 0.71,
+  "w": 84.32,
+  "fw": 0.58,
+  "menschen": 115156
+ },
+ {
+  "id": "FRI23",
+  "name": "Haute-Vienne",
+  "land": "FR",
+  "m": 79.74,
+  "fm": 0.39,
+  "w": 85.58,
+  "fw": 0.35,
+  "menschen": 372794
+ },
+ {
+  "id": "FRI31",
+  "name": "Charente",
+  "land": "FR",
+  "m": 78.9,
+  "fm": 0.41,
+  "w": 85.27,
+  "fw": 0.36,
+  "menschen": 352677
+ },
+ {
+  "id": "FRI32",
+  "name": "Charente-Maritime",
+  "land": "FR",
+  "m": 79.07,
+  "fm": 0.3,
+  "w": 85.43,
+  "fw": 0.25,
+  "menschen": 681647
+ },
+ {
+  "id": "FRI33",
+  "name": "Deux-Sèvres",
+  "land": "FR",
+  "m": 79.37,
+  "fm": 0.4,
+  "w": 85.36,
+  "fw": 0.34,
+  "menschen": 374840
+ },
+ {
+  "id": "FRI34",
+  "name": "Vienne",
+  "land": "FR",
+  "m": 79.6,
+  "fm": 0.37,
+  "w": 85.73,
+  "fw": 0.31,
+  "menschen": 437292
+ },
+ {
+  "id": "FRJ11",
+  "name": "Aude",
+  "land": "FR",
+  "m": 78.56,
+  "fm": 0.41,
+  "w": 84.99,
+  "fw": 0.33,
+  "menschen": 381336
+ },
+ {
+  "id": "FRJ12",
+  "name": "Gard",
+  "land": "FR",
+  "m": 80.05,
+  "fm": 0.27,
+  "w": 85.46,
+  "fw": 0.23,
+  "menschen": 781438
+ },
+ {
+  "id": "FRJ13",
+  "name": "Hérault",
+  "land": "FR",
+  "m": 80.32,
+  "fm": 0.22,
+  "w": 86.05,
+  "fw": 0.19,
+  "menschen": 1253088
+ },
+ {
+  "id": "FRJ14",
+  "name": "Lozère",
+  "land": "FR",
+  "m": 79.28,
+  "fm": 0.86,
+  "w": 85.21,
+  "fw": 0.74,
+  "menschen": 76409
+ },
+ {
+  "id": "FRJ15",
+  "name": "Pyrénées-Orientales",
+  "land": "FR",
+  "m": 78.43,
+  "fm": 0.36,
+  "w": 85.06,
+  "fw": 0.29,
+  "menschen": 505299
+ },
+ {
+  "id": "FRJ21",
+  "name": "Ariège",
+  "land": "FR",
+  "m": 79.09,
+  "fm": 0.62,
+  "w": 84.75,
+  "fw": 0.52,
+  "menschen": 156586
+ },
+ {
+  "id": "FRJ22",
+  "name": "Aveyron",
+  "land": "FR",
+  "m": 80.17,
+  "fm": 0.43,
+  "w": 85.61,
+  "fw": 0.37,
+  "menschen": 278691
+ },
+ {
+  "id": "FRJ23",
+  "name": "Haute-Garonne",
+  "land": "FR",
+  "m": 81.87,
+  "fm": 0.19,
+  "w": 86.72,
+  "fw": 0.18,
+  "menschen": 1503240
+ },
+ {
+  "id": "FRJ24",
+  "name": "Gers",
+  "land": "FR",
+  "m": 80.24,
+  "fm": 0.51,
+  "w": 85.47,
+  "fw": 0.47,
+  "menschen": 192442
+ },
+ {
+  "id": "FRJ25",
+  "name": "Lot",
+  "land": "FR",
+  "m": 79.78,
+  "fm": 0.6,
+  "w": 85.57,
+  "fw": 0.49,
+  "menschen": 177068
+ },
+ {
+  "id": "FRJ26",
+  "name": "Hautes-Pyrénées",
+  "land": "FR",
+  "m": 79.52,
+  "fm": 0.49,
+  "w": 85.08,
+  "fw": 0.42,
+  "menschen": 232066
+ },
+ {
+  "id": "FRJ27",
+  "name": "Tarn",
+  "land": "FR",
+  "m": 81.13,
+  "fm": 0.37,
+  "w": 86.33,
+  "fw": 0.31,
+  "menschen": 400746
+ },
+ {
+  "id": "FRJ28",
+  "name": "Tarn-et-Garonne",
+  "land": "FR",
+  "m": 79.84,
+  "fm": 0.44,
+  "w": 85.5,
+  "fw": 0.37,
+  "menschen": 267166
+ },
+ {
+  "id": "FRK11",
+  "name": "Allier",
+  "land": "FR",
+  "m": 78.74,
+  "fm": 0.43,
+  "w": 85.05,
+  "fw": 0.36,
+  "menschen": 331209
+ },
+ {
+  "id": "FRK12",
+  "name": "Cantal",
+  "land": "FR",
+  "m": 79.58,
+  "fm": 0.6,
+  "w": 84.77,
+  "fw": 0.51,
+  "menschen": 143843
+ },
+ {
+  "id": "FRK13",
+  "name": "Haute-Loire",
+  "land": "FR",
+  "m": 79.31,
+  "fm": 0.48,
+  "w": 85.45,
+  "fw": 0.4,
+  "menschen": 229071
+ },
+ {
+  "id": "FRK14",
+  "name": "Puy-de-Dôme",
+  "land": "FR",
+  "m": 79.88,
+  "fm": 0.29,
+  "w": 85.67,
+  "fw": 0.26,
+  "menschen": 664318
+ },
+ {
+  "id": "FRK21",
+  "name": "Ain",
+  "land": "FR",
+  "m": 81.47,
+  "fm": 0.28,
+  "w": 86.06,
+  "fw": 0.25,
+  "menschen": 692166
+ },
+ {
+  "id": "FRK22",
+  "name": "Ardèche",
+  "land": "FR",
+  "m": 79.82,
+  "fm": 0.41,
+  "w": 85.39,
+  "fw": 0.34,
+  "menschen": 336759
+ },
+ {
+  "id": "FRK23",
+  "name": "Drôme",
+  "land": "FR",
+  "m": 80.38,
+  "fm": 0.33,
+  "w": 85.95,
+  "fw": 0.29,
+  "menschen": 527156
+ },
+ {
+  "id": "FRK24",
+  "name": "Isère",
+  "land": "FR",
+  "m": 81.6,
+  "fm": 0.2,
+  "w": 86.57,
+  "fw": 0.18,
+  "menschen": 1310648
+ },
+ {
+  "id": "FRK25",
+  "name": "Loire",
+  "land": "FR",
+  "m": 80.58,
+  "fm": 0.26,
+  "w": 86.08,
+  "fw": 0.24,
+  "menschen": 776329
+ },
+ {
+  "id": "FRK26",
+  "name": "Rhône",
+  "land": "FR",
+  "m": 82.2,
+  "fm": 0.18,
+  "w": 87.73,
+  "fw": 0.16,
+  "menschen": 1929521
+ },
+ {
+  "id": "FRK27",
+  "name": "Savoie",
+  "land": "FR",
+  "m": 80.94,
+  "fm": 0.34,
+  "w": 86.8,
+  "fw": 0.29,
+  "menschen": 452844
+ },
+ {
+  "id": "FRK28",
+  "name": "Haute-Savoie",
+  "land": "FR",
+  "m": 81.66,
+  "fm": 0.25,
+  "w": 86.71,
+  "fw": 0.22,
+  "menschen": 876224
+ },
+ {
+  "id": "FRL01",
+  "name": "Alpes-de-Haute-Provence",
+  "land": "FR",
+  "m": 79.81,
+  "fm": 0.6,
+  "w": 85.54,
+  "fw": 0.48,
+  "menschen": 169563
+ },
+ {
+  "id": "FRL02",
+  "name": "Hautes-Alpes",
+  "land": "FR",
+  "m": 81.17,
+  "fm": 0.65,
+  "w": 86.82,
+  "fw": 0.56,
+  "menschen": 145091
+ },
+ {
+  "id": "FRL03",
+  "name": "Alpes-Maritimes",
+  "land": "FR",
+  "m": 80.66,
+  "fm": 0.23,
+  "w": 86.38,
+  "fw": 0.19,
+  "menschen": 1145510
+ },
+ {
+  "id": "FRL04",
+  "name": "Bouches-du-Rhône",
+  "land": "FR",
+  "m": 80.86,
+  "fm": 0.17,
+  "w": 86.2,
+  "fw": 0.15,
+  "menschen": 2108963
+ },
+ {
+  "id": "FRL05",
+  "name": "Var",
+  "land": "FR",
+  "m": 80.37,
+  "fm": 0.22,
+  "w": 86.05,
+  "fw": 0.19,
+  "menschen": 1139050
+ },
+ {
+  "id": "FRL06",
+  "name": "Vaucluse",
+  "land": "FR",
+  "m": 80.21,
+  "fm": 0.32,
+  "w": 85.99,
+  "fw": 0.28,
+  "menschen": 576948
+ },
+ {
+  "id": "FRM01",
+  "name": "Corse-du-Sud",
+  "land": "FR",
+  "m": 81.36,
+  "fm": 0.57,
+  "w": 86.22,
+  "fw": 0.49,
+  "menschen": 172854
+ },
+ {
+  "id": "FRM02",
+  "name": "Haute-Corse",
+  "land": "FR",
+  "m": 81.05,
+  "fm": 0.55,
+  "w": 85.78,
+  "fw": 0.46,
+  "menschen": 189399
+ },
+ {
+  "id": "HR021",
+  "name": "Bjelovarsko-bilogorska županija",
+  "land": "HR",
+  "m": 73.55,
+  "fm": 0.71,
+  "w": 80.43,
+  "fw": 0.55,
+  "menschen": 98266
+ },
+ {
+  "id": "HR022",
+  "name": "Virovitičko-podravska županija",
+  "land": "HR",
+  "m": 72.65,
+  "fm": 0.86,
+  "w": 79.79,
+  "fw": 0.66,
+  "menschen": 67221
+ },
+ {
+  "id": "HR023",
+  "name": "Požeško-slavonska županija",
+  "land": "HR",
+  "m": 73.44,
+  "fm": 0.88,
+  "w": 79.92,
+  "fw": 0.74,
+  "menschen": 60594
+ },
+ {
+  "id": "HR024",
+  "name": "Brodsko-posavska županija",
+  "land": "HR",
+  "m": 74.22,
+  "fm": 0.62,
+  "w": 80.58,
+  "fw": 0.52,
+  "menschen": 125978
+ },
+ {
+  "id": "HR025",
+  "name": "Osječko-baranjska županija",
+  "land": "HR",
+  "m": 74.15,
+  "fm": 0.42,
+  "w": 79.63,
+  "fw": 0.36,
+  "menschen": 249734
+ },
+ {
+  "id": "HR026",
+  "name": "Vukovarsko-srijemska županija",
+  "land": "HR",
+  "m": 73.07,
+  "fm": 0.61,
+  "w": 79.84,
+  "fw": 0.51,
+  "menschen": 136797
+ },
+ {
+  "id": "HR027",
+  "name": "Karlovačka županija",
+  "land": "HR",
+  "m": 74.55,
+  "fm": 0.63,
+  "w": 81.18,
+  "fw": 0.52,
+  "menschen": 109561
+ },
+ {
+  "id": "HR028",
+  "name": "Sisačko-moslavačka županija",
+  "land": "HR",
+  "m": 73.56,
+  "fm": 0.57,
+  "w": 79.75,
+  "fw": 0.49,
+  "menschen": 134008
+ },
+ {
+  "id": "HR031",
+  "name": "Primorsko-goranska županija",
+  "land": "HR",
+  "m": 76.35,
+  "fm": 0.41,
+  "w": 81.88,
+  "fw": 0.35,
+  "menschen": 265990
+ },
+ {
+  "id": "HR032",
+  "name": "Ličko-senjska županija",
+  "land": "HR",
+  "m": 73.75,
+  "fm": 1.08,
+  "w": 79.98,
+  "fw": 0.9,
+  "menschen": 43200
+ },
+ {
+  "id": "HR033",
+  "name": "Zadarska županija",
+  "land": "HR",
+  "m": 75.93,
+  "fm": 0.57,
+  "w": 82.57,
+  "fw": 0.42,
+  "menschen": 165766
+ },
+ {
+  "id": "HR034",
+  "name": "Šibensko-kninska županija",
+  "land": "HR",
+  "m": 75.9,
+  "fm": 0.73,
+  "w": 82.07,
+  "fw": 0.59,
+  "menschen": 95898
+ },
+ {
+  "id": "HR035",
+  "name": "Splitsko-dalmatinska županija",
+  "land": "HR",
+  "m": 76.46,
+  "fm": 0.33,
+  "w": 82.42,
+  "fw": 0.28,
+  "menschen": 430526
+ },
+ {
+  "id": "HR036",
+  "name": "Istarska županija",
+  "land": "HR",
+  "m": 76.62,
+  "fm": 0.47,
+  "w": 82.52,
+  "fw": 0.4,
+  "menschen": 204709
+ },
+ {
+  "id": "HR037",
+  "name": "Dubrovačko-neretvanska županija",
+  "land": "HR",
+  "m": 77.25,
+  "fm": 0.66,
+  "w": 82.59,
+  "fw": 0.59,
+  "menschen": 116393
+ },
+ {
+  "id": "HR050",
+  "name": "Grad Zagreb",
+  "land": "HR",
+  "m": 76.56,
+  "fm": 0.24,
+  "w": 82.01,
+  "fw": 0.2,
+  "menschen": 777359
+ },
+ {
+  "id": "HR061",
+  "name": "Međimurska županija",
+  "land": "HR",
+  "m": 75.17,
+  "fm": 0.66,
+  "w": 81.69,
+  "fw": 0.59,
+  "menschen": 105003
+ },
+ {
+  "id": "HR062",
+  "name": "Varaždinska županija",
+  "land": "HR",
+  "m": 73.73,
+  "fm": 0.53,
+  "w": 80.79,
+  "fw": 0.46,
+  "menschen": 158860
+ },
+ {
+  "id": "HR063",
+  "name": "Koprivničko-križevačka županija",
+  "land": "HR",
+  "m": 73.46,
+  "fm": 0.66,
+  "w": 79.6,
+  "fw": 0.57,
+  "menschen": 99203
+ },
+ {
+  "id": "HR064",
+  "name": "Krapinsko-zagorska županija",
+  "land": "HR",
+  "m": 72.89,
+  "fm": 0.61,
+  "w": 80.79,
+  "fw": 0.51,
+  "menschen": 119320
+ },
+ {
+  "id": "HR065",
+  "name": "Zagrebačka županija",
+  "land": "HR",
+  "m": 75.56,
+  "fm": 0.38,
+  "w": 82.08,
+  "fw": 0.32,
+  "menschen": 309964
+ },
+ {
+  "id": "HU110",
+  "name": "Budapest",
+  "land": "HU",
+  "m": 75.4,
+  "fm": 0.16,
+  "w": 80.85,
+  "fw": 0.14,
+  "menschen": 1685209
+ },
+ {
+  "id": "HU120",
+  "name": "Pest",
+  "land": "HU",
+  "m": 74.18,
+  "fm": 0.18,
+  "w": 79.9,
+  "fw": 0.16,
+  "menschen": 1336134
+ },
+ {
+  "id": "HU211",
+  "name": "Fejér",
+  "land": "HU",
+  "m": 73.25,
+  "fm": 0.31,
+  "w": 79.53,
+  "fw": 0.3,
+  "menschen": 418562
+ },
+ {
+  "id": "HU212",
+  "name": "Komárom-Esztergom",
+  "land": "HU",
+  "m": 71.95,
+  "fm": 0.38,
+  "w": 78.97,
+  "fw": 0.35,
+  "menschen": 299262
+ },
+ {
+  "id": "HU213",
+  "name": "Veszprém",
+  "land": "HU",
+  "m": 73.64,
+  "fm": 0.36,
+  "w": 80.14,
+  "fw": 0.32,
+  "menschen": 333345
+ },
+ {
+  "id": "HU221",
+  "name": "Győr-Moson-Sopron",
+  "land": "HU",
+  "m": 73.99,
+  "fm": 0.3,
+  "w": 80.38,
+  "fw": 0.27,
+  "menschen": 471648
+ },
+ {
+  "id": "HU222",
+  "name": "Vas",
+  "land": "HU",
+  "m": 73.7,
+  "fm": 0.4,
+  "w": 80.01,
+  "fw": 0.38,
+  "menschen": 245598
+ },
+ {
+  "id": "HU223",
+  "name": "Zala",
+  "land": "HU",
+  "m": 73.81,
+  "fm": 0.4,
+  "w": 80.03,
+  "fw": 0.36,
+  "menschen": 257371
+ },
+ {
+  "id": "HU231",
+  "name": "Baranya",
+  "land": "HU",
+  "m": 73.24,
+  "fm": 0.35,
+  "w": 79.69,
+  "fw": 0.32,
+  "menschen": 351158
+ },
+ {
+  "id": "HU232",
+  "name": "Somogy",
+  "land": "HU",
+  "m": 72.53,
+  "fm": 0.39,
+  "w": 79.15,
+  "fw": 0.35,
+  "menschen": 290245
+ },
+ {
+  "id": "HU233",
+  "name": "Tolna",
+  "land": "HU",
+  "m": 72.85,
+  "fm": 0.46,
+  "w": 79.18,
+  "fw": 0.43,
+  "menschen": 204567
+ },
+ {
+  "id": "HU311",
+  "name": "Borsod-Abaúj-Zemplén",
+  "land": "HU",
+  "m": 70.65,
+  "fm": 0.28,
+  "w": 77.7,
+  "fw": 0.27,
+  "menschen": 610927
+ },
+ {
+  "id": "HU312",
+  "name": "Heves",
+  "land": "HU",
+  "m": 71.81,
+  "fm": 0.41,
+  "w": 78.57,
+  "fw": 0.37,
+  "menschen": 282490
+ },
+ {
+  "id": "HU313",
+  "name": "Nógrád",
+  "land": "HU",
+  "m": 70.87,
+  "fm": 0.51,
+  "w": 78.13,
+  "fw": 0.47,
+  "menschen": 178815
+ },
+ {
+  "id": "HU321",
+  "name": "Hajdú-Bihar",
+  "land": "HU",
+  "m": 72.66,
+  "fm": 0.29,
+  "w": 79.93,
+  "fw": 0.27,
+  "menschen": 520129
+ },
+ {
+  "id": "HU322",
+  "name": "Jász-Nagykun-Szolnok",
+  "land": "HU",
+  "m": 71.33,
+  "fm": 0.36,
+  "w": 78.27,
+  "fw": 0.34,
+  "menschen": 349726
+ },
+ {
+  "id": "HU323",
+  "name": "Szabolcs-Szatmár-Bereg",
+  "land": "HU",
+  "m": 71.08,
+  "fm": 0.3,
+  "w": 77.98,
+  "fw": 0.28,
+  "menschen": 520551
+ },
+ {
+  "id": "HU331",
+  "name": "Bács-Kiskun",
+  "land": "HU",
+  "m": 72.55,
+  "fm": 0.31,
+  "w": 78.82,
+  "fw": 0.29,
+  "menschen": 488547
+ },
+ {
+  "id": "HU332",
+  "name": "Békés",
+  "land": "HU",
+  "m": 71.62,
+  "fm": 0.37,
+  "w": 78.46,
+  "fw": 0.34,
+  "menschen": 307112
+ },
+ {
+  "id": "HU333",
+  "name": "Csongrád-Csanád",
+  "land": "HU",
+  "m": 73.5,
+  "fm": 0.34,
+  "w": 80.06,
+  "fw": 0.3,
+  "menschen": 388106
+ },
+ {
+  "id": "IE041",
+  "name": "Border",
+  "land": "IE",
+  "m": 81,
+  "fm": 0.32,
+  "w": 84.48,
+  "fw": 0.31,
+  "menschen": 441940
+ },
+ {
+  "id": "IE042",
+  "name": "West",
+  "land": "IE",
+  "m": 81.02,
+  "fm": 0.31,
+  "w": 84.96,
+  "fw": 0.3,
+  "menschen": 516985
+ },
+ {
+  "id": "IE051",
+  "name": "Mid-West",
+  "land": "IE",
+  "m": 80.53,
+  "fm": 0.31,
+  "w": 83.56,
+  "fw": 0.29,
+  "menschen": 540371
+ },
+ {
+  "id": "IE052",
+  "name": "South-East",
+  "land": "IE",
+  "m": 80.53,
+  "fm": 0.33,
+  "w": 83.86,
+  "fw": 0.31,
+  "menschen": 485195
+ },
+ {
+  "id": "IE053",
+  "name": "South-West",
+  "land": "IE",
+  "m": 80.91,
+  "fm": 0.26,
+  "w": 84.2,
+  "fw": 0.24,
+  "menschen": 780376
+ },
+ {
+  "id": "IE061",
+  "name": "Dublin",
+  "land": "IE",
+  "m": 81.36,
+  "fm": 0.19,
+  "w": 84.62,
+  "fw": 0.18,
+  "menschen": 1556255
+ },
+ {
+  "id": "IE062",
+  "name": "Mid-East",
+  "land": "IE",
+  "m": 81.59,
+  "fm": 0.26,
+  "w": 85.1,
+  "fw": 0.26,
+  "menschen": 787287
+ },
+ {
+  "id": "IE063",
+  "name": "Midland",
+  "land": "IE",
+  "m": 81.25,
+  "fm": 0.38,
+  "w": 84.36,
+  "fw": 0.37,
+  "menschen": 331869
+ },
+ {
+  "id": "ITC11",
+  "name": "Torino",
+  "land": "IT",
+  "m": 81.37,
+  "fm": 0.13,
+  "w": 85.36,
+  "fw": 0.12,
+  "menschen": 2204276
+ },
+ {
+  "id": "ITC12",
+  "name": "Vercelli",
+  "land": "IT",
+  "m": 80.19,
+  "fm": 0.5,
+  "w": 84.36,
+  "fw": 0.47,
+  "menschen": 165910
+ },
+ {
+  "id": "ITC13",
+  "name": "Biella",
+  "land": "IT",
+  "m": 80.94,
+  "fm": 0.46,
+  "w": 85.29,
+  "fw": 0.41,
+  "menschen": 168328
+ },
+ {
+  "id": "ITC14",
+  "name": "Verbano-Cusio-Ossola",
+  "land": "IT",
+  "m": 80.65,
+  "fm": 0.53,
+  "w": 84.98,
+  "fw": 0.46,
+  "menschen": 153283
+ },
+ {
+  "id": "ITC15",
+  "name": "Novara",
+  "land": "IT",
+  "m": 81.45,
+  "fm": 0.32,
+  "w": 85.3,
+  "fw": 0.29,
+  "menschen": 364140
+ },
+ {
+  "id": "ITC16",
+  "name": "Cuneo",
+  "land": "IT",
+  "m": 81.16,
+  "fm": 0.26,
+  "w": 85.07,
+  "fw": 0.24,
+  "menschen": 581526
+ },
+ {
+  "id": "ITC17",
+  "name": "Asti",
+  "land": "IT",
+  "m": 80.33,
+  "fm": 0.45,
+  "w": 85.29,
+  "fw": 0.37,
+  "menschen": 207203
+ },
+ {
+  "id": "ITC18",
+  "name": "Alessandria",
+  "land": "IT",
+  "m": 80,
+  "fm": 0.31,
+  "w": 84.46,
+  "fw": 0.29,
+  "menschen": 407202
+ },
+ {
+  "id": "ITC20",
+  "name": "Valle d’Aosta/Vallée d’Aoste",
+  "land": "IT",
+  "m": 81.32,
+  "fm": 0.56,
+  "w": 85.18,
+  "fw": 0.55,
+  "menschen": 122532
+ },
+ {
+  "id": "ITC31",
+  "name": "Imperia",
+  "land": "IT",
+  "m": 80.38,
+  "fm": 0.44,
+  "w": 84.78,
+  "fw": 0.38,
+  "menschen": 209348
+ },
+ {
+  "id": "ITC32",
+  "name": "Savona",
+  "land": "IT",
+  "m": 81.45,
+  "fm": 0.37,
+  "w": 85.34,
+  "fw": 0.34,
+  "menschen": 267064
+ },
+ {
+  "id": "ITC33",
+  "name": "Genova",
+  "land": "IT",
+  "m": 81.29,
+  "fm": 0.22,
+  "w": 85.43,
+  "fw": 0.19,
+  "menschen": 818812
+ },
+ {
+  "id": "ITC34",
+  "name": "La Spezia",
+  "land": "IT",
+  "m": 81.16,
+  "fm": 0.41,
+  "w": 85.74,
+  "fw": 0.37,
+  "menschen": 214919
+ },
+ {
+  "id": "ITC41",
+  "name": "Varese",
+  "land": "IT",
+  "m": 81.81,
+  "fm": 0.21,
+  "w": 85.95,
+  "fw": 0.19,
+  "menschen": 882592
+ },
+ {
+  "id": "ITC42",
+  "name": "Como",
+  "land": "IT",
+  "m": 81.92,
+  "fm": 0.25,
+  "w": 85.98,
+  "fw": 0.23,
+  "menschen": 598191
+ },
+ {
+  "id": "ITC43",
+  "name": "Lecco",
+  "land": "IT",
+  "m": 82.51,
+  "fm": 0.33,
+  "w": 86.11,
+  "fw": 0.32,
+  "menschen": 333747
+ },
+ {
+  "id": "ITC44",
+  "name": "Sondrio",
+  "land": "IT",
+  "m": 80.72,
+  "fm": 0.49,
+  "w": 85.65,
+  "fw": 0.45,
+  "menschen": 179100
+ },
+ {
+  "id": "ITC46",
+  "name": "Bergamo",
+  "land": "IT",
+  "m": 81.63,
+  "fm": 0.19,
+  "w": 85.48,
+  "fw": 0.17,
+  "menschen": 1114780
+ },
+ {
+  "id": "ITC47",
+  "name": "Brescia",
+  "land": "IT",
+  "m": 82.07,
+  "fm": 0.18,
+  "w": 86.19,
+  "fw": 0.16,
+  "menschen": 1265884
+ },
+ {
+  "id": "ITC48",
+  "name": "Pavia",
+  "land": "IT",
+  "m": 80.17,
+  "fm": 0.27,
+  "w": 84.26,
+  "fw": 0.24,
+  "menschen": 541949
+ },
+ {
+  "id": "ITC49",
+  "name": "Lodi",
+  "land": "IT",
+  "m": 81.28,
+  "fm": 0.41,
+  "w": 85.2,
+  "fw": 0.37,
+  "menschen": 230250
+ },
+ {
+  "id": "ITC4A",
+  "name": "Cremona",
+  "land": "IT",
+  "m": 81.49,
+  "fm": 0.32,
+  "w": 85.37,
+  "fw": 0.29,
+  "menschen": 353923
+ },
+ {
+  "id": "ITC4B",
+  "name": "Mantova",
+  "land": "IT",
+  "m": 81.24,
+  "fm": 0.3,
+  "w": 85.07,
+  "fw": 0.28,
+  "menschen": 407744
+ },
+ {
+  "id": "ITC4C",
+  "name": "Milano",
+  "land": "IT",
+  "m": 82.24,
+  "fm": 0.11,
+  "w": 86.2,
+  "fw": 0.1,
+  "menschen": 3246455
+ },
+ {
+  "id": "ITC4D",
+  "name": "Monza e della Brianza",
+  "land": "IT",
+  "m": 82.75,
+  "fm": 0.2,
+  "w": 86.21,
+  "fw": 0.19,
+  "menschen": 879303
+ },
+ {
+  "id": "ITF11",
+  "name": "L’Aquila",
+  "land": "IT",
+  "m": 81.02,
+  "fm": 0.36,
+  "w": 84.95,
+  "fw": 0.34,
+  "menschen": 286706
+ },
+ {
+  "id": "ITF12",
+  "name": "Teramo",
+  "land": "IT",
+  "m": 80.85,
+  "fm": 0.36,
+  "w": 85.75,
+  "fw": 0.32,
+  "menschen": 300049
+ },
+ {
+  "id": "ITF13",
+  "name": "Pescara",
+  "land": "IT",
+  "m": 80.97,
+  "fm": 0.36,
+  "w": 85.59,
+  "fw": 0.31,
+  "menschen": 311876
+ },
+ {
+  "id": "ITF14",
+  "name": "Chieti",
+  "land": "IT",
+  "m": 80.7,
+  "fm": 0.33,
+  "w": 85.26,
+  "fw": 0.29,
+  "menschen": 370487
+ },
+ {
+  "id": "ITF21",
+  "name": "Isernia",
+  "land": "IT",
+  "m": 79.75,
+  "fm": 0.75,
+  "w": 84.42,
+  "fw": 0.65,
+  "menschen": 78755
+ },
+ {
+  "id": "ITF22",
+  "name": "Campobasso",
+  "land": "IT",
+  "m": 80.12,
+  "fm": 0.45,
+  "w": 84.92,
+  "fw": 0.39,
+  "menschen": 209059
+ },
+ {
+  "id": "ITF31",
+  "name": "Caserta",
+  "land": "IT",
+  "m": 78.9,
+  "fm": 0.22,
+  "w": 83.25,
+  "fw": 0.2,
+  "menschen": 908451
+ },
+ {
+  "id": "ITF32",
+  "name": "Benevento",
+  "land": "IT",
+  "m": 79.73,
+  "fm": 0.4,
+  "w": 84.59,
+  "fw": 0.36,
+  "menschen": 259809
+ },
+ {
+  "id": "ITF33",
+  "name": "Napoli",
+  "land": "IT",
+  "m": 79.18,
+  "fm": 0.12,
+  "w": 83.05,
+  "fw": 0.11,
+  "menschen": 2963633
+ },
+ {
+  "id": "ITF34",
+  "name": "Avellino",
+  "land": "IT",
+  "m": 79.75,
+  "fm": 0.33,
+  "w": 84.54,
+  "fw": 0.29,
+  "menschen": 395072
+ },
+ {
+  "id": "ITF35",
+  "name": "Salerno",
+  "land": "IT",
+  "m": 80.17,
+  "fm": 0.2,
+  "w": 84.28,
+  "fw": 0.17,
+  "menschen": 1055372
+ },
+ {
+  "id": "ITF43",
+  "name": "Taranto",
+  "land": "IT",
+  "m": 80.72,
+  "fm": 0.28,
+  "w": 84.69,
+  "fw": 0.25,
+  "menschen": 550436
+ },
+ {
+  "id": "ITF44",
+  "name": "Brindisi",
+  "land": "IT",
+  "m": 80.44,
+  "fm": 0.33,
+  "w": 84.72,
+  "fw": 0.29,
+  "menschen": 375567
+ },
+ {
+  "id": "ITF45",
+  "name": "Lecce",
+  "land": "IT",
+  "m": 80.86,
+  "fm": 0.23,
+  "w": 85.21,
+  "fw": 0.2,
+  "menschen": 764491
+ },
+ {
+  "id": "ITF46",
+  "name": "Foggia",
+  "land": "IT",
+  "m": 80.27,
+  "fm": 0.28,
+  "w": 84.53,
+  "fw": 0.25,
+  "menschen": 590263
+ },
+ {
+  "id": "ITF47",
+  "name": "Bari",
+  "land": "IT",
+  "m": 81.71,
+  "fm": 0.18,
+  "w": 85.39,
+  "fw": 0.16,
+  "menschen": 1219545
+ },
+ {
+  "id": "ITF48",
+  "name": "Barletta-Andria-Trani",
+  "land": "IT",
+  "m": 81.65,
+  "fm": 0.32,
+  "w": 84.9,
+  "fw": 0.3,
+  "menschen": 377093
+ },
+ {
+  "id": "ITF51",
+  "name": "Potenza",
+  "land": "IT",
+  "m": 80.38,
+  "fm": 0.35,
+  "w": 84.76,
+  "fw": 0.32,
+  "menschen": 340909
+ },
+ {
+  "id": "ITF52",
+  "name": "Matera",
+  "land": "IT",
+  "m": 81.06,
+  "fm": 0.46,
+  "w": 85.34,
+  "fw": 0.41,
+  "menschen": 189095
+ },
+ {
+  "id": "ITF61",
+  "name": "Cosenza",
+  "land": "IT",
+  "m": 79.86,
+  "fm": 0.26,
+  "w": 84.09,
+  "fw": 0.24,
+  "menschen": 669535
+ },
+ {
+  "id": "ITF62",
+  "name": "Crotone",
+  "land": "IT",
+  "m": 79.41,
+  "fm": 0.51,
+  "w": 84.02,
+  "fw": 0.46,
+  "menschen": 161898
+ },
+ {
+  "id": "ITF63",
+  "name": "Catanzaro",
+  "land": "IT",
+  "m": 80.61,
+  "fm": 0.35,
+  "w": 84.56,
+  "fw": 0.33,
+  "menschen": 339741
+ },
+ {
+  "id": "ITF64",
+  "name": "Vibo Valentia",
+  "land": "IT",
+  "m": 80.47,
+  "fm": 0.52,
+  "w": 84.84,
+  "fw": 0.45,
+  "menschen": 150516
+ },
+ {
+  "id": "ITF65",
+  "name": "Reggio Calabria",
+  "land": "IT",
+  "m": 79.85,
+  "fm": 0.29,
+  "w": 84.3,
+  "fw": 0.25,
+  "menschen": 512956
+ },
+ {
+  "id": "ITG11",
+  "name": "Trapani",
+  "land": "IT",
+  "m": 79.98,
+  "fm": 0.32,
+  "w": 84.03,
+  "fw": 0.27,
+  "menschen": 411393
+ },
+ {
+  "id": "ITG12",
+  "name": "Palermo",
+  "land": "IT",
+  "m": 80.22,
+  "fm": 0.18,
+  "w": 83.8,
+  "fw": 0.17,
+  "menschen": 1198738
+ },
+ {
+  "id": "ITG13",
+  "name": "Messina",
+  "land": "IT",
+  "m": 79.58,
+  "fm": 0.27,
+  "w": 83.84,
+  "fw": 0.23,
+  "menschen": 596147
+ },
+ {
+  "id": "ITG14",
+  "name": "Agrigento",
+  "land": "IT",
+  "m": 79.64,
+  "fm": 0.33,
+  "w": 83.92,
+  "fw": 0.28,
+  "menschen": 408401
+ },
+ {
+  "id": "ITG15",
+  "name": "Caltanissetta",
+  "land": "IT",
+  "m": 79.5,
+  "fm": 0.42,
+  "w": 83.44,
+  "fw": 0.38,
+  "menschen": 245421
+ },
+ {
+  "id": "ITG16",
+  "name": "Enna",
+  "land": "IT",
+  "m": 79.7,
+  "fm": 0.56,
+  "w": 83.87,
+  "fw": 0.47,
+  "menschen": 152544
+ },
+ {
+  "id": "ITG17",
+  "name": "Catania",
+  "land": "IT",
+  "m": 79.94,
+  "fm": 0.2,
+  "w": 83.9,
+  "fw": 0.18,
+  "menschen": 1070169
+ },
+ {
+  "id": "ITG18",
+  "name": "Ragusa",
+  "land": "IT",
+  "m": 81.18,
+  "fm": 0.35,
+  "w": 84.12,
+  "fw": 0.34,
+  "menschen": 321300
+ },
+ {
+  "id": "ITG19",
+  "name": "Siracusa",
+  "land": "IT",
+  "m": 79.19,
+  "fm": 0.34,
+  "w": 83.27,
+  "fw": 0.3,
+  "menschen": 383277
+ },
+ {
+  "id": "ITG2D",
+  "name": "Sassari",
+  "land": "IT",
+  "m": 80.23,
+  "fm": 0.3,
+  "w": 84.95,
+  "fw": 0.27,
+  "menschen": 471957
+ },
+ {
+  "id": "ITG2E",
+  "name": "Nuoro",
+  "land": "IT",
+  "m": 79.5,
+  "fm": 0.48,
+  "w": 85.72,
+  "fw": 0.4,
+  "menschen": 195331
+ },
+ {
+  "id": "ITG2F",
+  "name": "Cagliari",
+  "land": "IT",
+  "m": 81.13,
+  "fm": 0.32,
+  "w": 85.53,
+  "fw": 0.29,
+  "menschen": 417532
+ },
+ {
+  "id": "ITG2G",
+  "name": "Oristano",
+  "land": "IT",
+  "m": 80.03,
+  "fm": 0.51,
+  "w": 85.29,
+  "fw": 0.49,
+  "menschen": 148005
+ },
+ {
+  "id": "ITG2H",
+  "name": "Sud Sardegna",
+  "land": "IT",
+  "m": 79.81,
+  "fm": 0.36,
+  "w": 84.89,
+  "fw": 0.33,
+  "menschen": 329556
+ },
+ {
+  "id": "ITH10",
+  "name": "Bolzano-Bozen",
+  "land": "IT",
+  "m": 82.37,
+  "fm": 0.28,
+  "w": 86.43,
+  "fw": 0.26,
+  "menschen": 539679
+ },
+ {
+  "id": "ITH20",
+  "name": "Trento",
+  "land": "IT",
+  "m": 82.64,
+  "fm": 0.27,
+  "w": 86.88,
+  "fw": 0.25,
+  "menschen": 546573
+ },
+ {
+  "id": "ITH31",
+  "name": "Verona",
+  "land": "IT",
+  "m": 81.97,
+  "fm": 0.21,
+  "w": 86.44,
+  "fw": 0.19,
+  "menschen": 928622
+ },
+ {
+  "id": "ITH32",
+  "name": "Vicenza",
+  "land": "IT",
+  "m": 82.08,
+  "fm": 0.22,
+  "w": 86.29,
+  "fw": 0.19,
+  "menschen": 854163
+ },
+ {
+  "id": "ITH33",
+  "name": "Belluno",
+  "land": "IT",
+  "m": 80.8,
+  "fm": 0.45,
+  "w": 85.33,
+  "fw": 0.41,
+  "menschen": 197708
+ },
+ {
+  "id": "ITH34",
+  "name": "Treviso",
+  "land": "IT",
+  "m": 82.54,
+  "fm": 0.21,
+  "w": 86.51,
+  "fw": 0.19,
+  "menschen": 879255
+ },
+ {
+  "id": "ITH35",
+  "name": "Venezia",
+  "land": "IT",
+  "m": 81.63,
+  "fm": 0.22,
+  "w": 85.8,
+  "fw": 0.19,
+  "menschen": 834306
+ },
+ {
+  "id": "ITH36",
+  "name": "Padova",
+  "land": "IT",
+  "m": 82.26,
+  "fm": 0.2,
+  "w": 86.19,
+  "fw": 0.18,
+  "menschen": 932284
+ },
+ {
+  "id": "ITH37",
+  "name": "Rovigo",
+  "land": "IT",
+  "m": 80.8,
+  "fm": 0.42,
+  "w": 84.72,
+  "fw": 0.37,
+  "menschen": 227134
+ },
+ {
+  "id": "ITH41",
+  "name": "Pordenone",
+  "land": "IT",
+  "m": 82.13,
+  "fm": 0.34,
+  "w": 86.32,
+  "fw": 0.33,
+  "menschen": 310742
+ },
+ {
+  "id": "ITH42",
+  "name": "Udine",
+  "land": "IT",
+  "m": 81.53,
+  "fm": 0.28,
+  "w": 85.9,
+  "fw": 0.25,
+  "menschen": 516323
+ },
+ {
+  "id": "ITH43",
+  "name": "Gorizia",
+  "land": "IT",
+  "m": 81.15,
+  "fm": 0.54,
+  "w": 85.74,
+  "fw": 0.5,
+  "menschen": 138427
+ },
+ {
+  "id": "ITH44",
+  "name": "Trieste",
+  "land": "IT",
+  "m": 80.71,
+  "fm": 0.42,
+  "w": 84.9,
+  "fw": 0.38,
+  "menschen": 227792
+ },
+ {
+  "id": "ITH51",
+  "name": "Piacenza",
+  "land": "IT",
+  "m": 81.3,
+  "fm": 0.38,
+  "w": 85.37,
+  "fw": 0.32,
+  "menschen": 286452
+ },
+ {
+  "id": "ITH52",
+  "name": "Parma",
+  "land": "IT",
+  "m": 82.09,
+  "fm": 0.28,
+  "w": 85.55,
+  "fw": 0.26,
+  "menschen": 455713
+ },
+ {
+  "id": "ITH53",
+  "name": "Reggio nell’Emilia",
+  "land": "IT",
+  "m": 82.08,
+  "fm": 0.26,
+  "w": 85.63,
+  "fw": 0.24,
+  "menschen": 530740
+ },
+ {
+  "id": "ITH54",
+  "name": "Modena",
+  "land": "IT",
+  "m": 82.11,
+  "fm": 0.23,
+  "w": 85.63,
+  "fw": 0.21,
+  "menschen": 708340
+ },
+ {
+  "id": "ITH55",
+  "name": "Bologna",
+  "land": "IT",
+  "m": 82.21,
+  "fm": 0.19,
+  "w": 85.65,
+  "fw": 0.18,
+  "menschen": 1020193
+ },
+ {
+  "id": "ITH56",
+  "name": "Ferrara",
+  "land": "IT",
+  "m": 80.73,
+  "fm": 0.35,
+  "w": 84.96,
+  "fw": 0.29,
+  "menschen": 339612
+ },
+ {
+  "id": "ITH57",
+  "name": "Ravenna",
+  "land": "IT",
+  "m": 82.41,
+  "fm": 0.31,
+  "w": 85.64,
+  "fw": 0.28,
+  "menschen": 387205
+ },
+ {
+  "id": "ITH58",
+  "name": "Forlì-Cesena",
+  "land": "IT",
+  "m": 82.25,
+  "fm": 0.31,
+  "w": 85.91,
+  "fw": 0.27,
+  "menschen": 393367
+ },
+ {
+  "id": "ITH59",
+  "name": "Rimini",
+  "land": "IT",
+  "m": 82.37,
+  "fm": 0.34,
+  "w": 86.15,
+  "fw": 0.3,
+  "menschen": 340376
+ },
+ {
+  "id": "ITI11",
+  "name": "Massa-Carrara",
+  "land": "IT",
+  "m": 80.83,
+  "fm": 0.45,
+  "w": 85.25,
+  "fw": 0.39,
+  "menschen": 186783
+ },
+ {
+  "id": "ITI12",
+  "name": "Lucca",
+  "land": "IT",
+  "m": 81.42,
+  "fm": 0.31,
+  "w": 85.47,
+  "fw": 0.28,
+  "menschen": 381390
+ },
+ {
+  "id": "ITI13",
+  "name": "Pistoia",
+  "land": "IT",
+  "m": 82.23,
+  "fm": 0.35,
+  "w": 85.88,
+  "fw": 0.32,
+  "menschen": 289925
+ },
+ {
+  "id": "ITI14",
+  "name": "Firenze",
+  "land": "IT",
+  "m": 82.74,
+  "fm": 0.19,
+  "w": 86.17,
+  "fw": 0.17,
+  "menschen": 988068
+ },
+ {
+  "id": "ITI15",
+  "name": "Prato",
+  "land": "IT",
+  "m": 82.39,
+  "fm": 0.37,
+  "w": 86.27,
+  "fw": 0.34,
+  "menschen": 259657
+ },
+ {
+  "id": "ITI16",
+  "name": "Livorno",
+  "land": "IT",
+  "m": 81.7,
+  "fm": 0.34,
+  "w": 84.95,
+  "fw": 0.3,
+  "menschen": 325749
+ },
+ {
+  "id": "ITI17",
+  "name": "Pisa",
+  "land": "IT",
+  "m": 81.85,
+  "fm": 0.3,
+  "w": 85.54,
+  "fw": 0.27,
+  "menschen": 418439
+ },
+ {
+  "id": "ITI18",
+  "name": "Arezzo",
+  "land": "IT",
+  "m": 81.82,
+  "fm": 0.33,
+  "w": 85.57,
+  "fw": 0.3,
+  "menschen": 333240
+ },
+ {
+  "id": "ITI19",
+  "name": "Siena",
+  "land": "IT",
+  "m": 82.39,
+  "fm": 0.38,
+  "w": 85.83,
+  "fw": 0.33,
+  "menschen": 259460
+ },
+ {
+  "id": "ITI1A",
+  "name": "Grosseto",
+  "land": "IT",
+  "m": 81.14,
+  "fm": 0.42,
+  "w": 85.26,
+  "fw": 0.38,
+  "menschen": 215005
+ },
+ {
+  "id": "ITI21",
+  "name": "Perugia",
+  "land": "IT",
+  "m": 81.98,
+  "fm": 0.25,
+  "w": 86.1,
+  "fw": 0.22,
+  "menschen": 636188
+ },
+ {
+  "id": "ITI22",
+  "name": "Terni",
+  "land": "IT",
+  "m": 81.4,
+  "fm": 0.43,
+  "w": 85.07,
+  "fw": 0.37,
+  "menschen": 215285
+ },
+ {
+  "id": "ITI31",
+  "name": "Pesaro e Urbino",
+  "land": "IT",
+  "m": 82.21,
+  "fm": 0.33,
+  "w": 85.9,
+  "fw": 0.29,
+  "menschen": 349558
+ },
+ {
+  "id": "ITI32",
+  "name": "Ancona",
+  "land": "IT",
+  "m": 82.16,
+  "fm": 0.29,
+  "w": 86.11,
+  "fw": 0.25,
+  "menschen": 461503
+ },
+ {
+  "id": "ITI33",
+  "name": "Macerata",
+  "land": "IT",
+  "m": 81.6,
+  "fm": 0.36,
+  "w": 85.82,
+  "fw": 0.31,
+  "menschen": 302030
+ },
+ {
+  "id": "ITI34",
+  "name": "Ascoli Piceno",
+  "land": "IT",
+  "m": 81.88,
+  "fm": 0.42,
+  "w": 85.84,
+  "fw": 0.41,
+  "menschen": 200497
+ },
+ {
+  "id": "ITI35",
+  "name": "Fermo",
+  "land": "IT",
+  "m": 81.93,
+  "fm": 0.5,
+  "w": 86.02,
+  "fw": 0.4,
+  "menschen": 166957
+ },
+ {
+  "id": "ITI41",
+  "name": "Viterbo",
+  "land": "IT",
+  "m": 80.12,
+  "fm": 0.36,
+  "w": 84.3,
+  "fw": 0.31,
+  "menschen": 307405
+ },
+ {
+  "id": "ITI42",
+  "name": "Rieti",
+  "land": "IT",
+  "m": 80.16,
+  "fm": 0.51,
+  "w": 84.43,
+  "fw": 0.49,
+  "menschen": 149766
+ },
+ {
+  "id": "ITI43",
+  "name": "Roma",
+  "land": "IT",
+  "m": 81.39,
+  "fm": 0.1,
+  "w": 85.4,
+  "fw": 0.09,
+  "menschen": 4222648
+ },
+ {
+  "id": "ITI44",
+  "name": "Latina",
+  "land": "IT",
+  "m": 80.7,
+  "fm": 0.28,
+  "w": 84.69,
+  "fw": 0.24,
+  "menschen": 566698
+ },
+ {
+  "id": "ITI45",
+  "name": "Frosinone",
+  "land": "IT",
+  "m": 80.22,
+  "fm": 0.3,
+  "w": 84.31,
+  "fw": 0.27,
+  "menschen": 462661
+ },
+ {
+  "id": "LT011",
+  "name": "Vilniaus apskritis",
+  "land": "LT",
+  "m": 72.69,
+  "fm": 0.27,
+  "w": 81.3,
+  "fw": 0.22,
+  "menschen": 876727
+ },
+ {
+  "id": "LT021",
+  "name": "Alytaus apskritis",
+  "land": "LT",
+  "m": 69.97,
+  "fm": 0.75,
+  "w": 80.53,
+  "fw": 0.63,
+  "menschen": 132919
+ },
+ {
+  "id": "LT022",
+  "name": "Kauno apskritis",
+  "land": "LT",
+  "m": 72.9,
+  "fm": 0.32,
+  "w": 81.16,
+  "fw": 0.27,
+  "menschen": 587511
+ },
+ {
+  "id": "LT023",
+  "name": "Klaipėdos apskritis",
+  "land": "LT",
+  "m": 72.87,
+  "fm": 0.41,
+  "w": 81.25,
+  "fw": 0.35,
+  "menschen": 343862
+ },
+ {
+  "id": "LT024",
+  "name": "Marijampolės apskritis",
+  "land": "LT",
+  "m": 70.6,
+  "fm": 0.7,
+  "w": 80.34,
+  "fw": 0.57,
+  "menschen": 133360
+ },
+ {
+  "id": "LT025",
+  "name": "Panevėžio apskritis",
+  "land": "LT",
+  "m": 70.88,
+  "fm": 0.57,
+  "w": 80.73,
+  "fw": 0.48,
+  "menschen": 207017
+ },
+ {
+  "id": "LT026",
+  "name": "Šiaulių apskritis",
+  "land": "LT",
+  "m": 71.22,
+  "fm": 0.47,
+  "w": 80.3,
+  "fw": 0.43,
+  "menschen": 266736
+ },
+ {
+  "id": "LT027",
+  "name": "Tauragės apskritis",
+  "land": "LT",
+  "m": 69.82,
+  "fm": 0.86,
+  "w": 80.54,
+  "fw": 0.7,
+  "menschen": 89946
+ },
+ {
+  "id": "LT028",
+  "name": "Telšių apskritis",
+  "land": "LT",
+  "m": 72.23,
+  "fm": 0.67,
+  "w": 81.02,
+  "fw": 0.58,
+  "menschen": 129884
+ },
+ {
+  "id": "LT029",
+  "name": "Utenos apskritis",
+  "land": "LT",
+  "m": 69.03,
+  "fm": 0.74,
+  "w": 79.16,
+  "fw": 0.67,
+  "menschen": 122702
+ },
+ {
+  "id": "LU000",
+  "name": "Luxembourg",
+  "land": "LU",
+  "m": 81.26,
+  "fm": 0.27,
+  "w": 85.21,
+  "fw": 0.25,
+  "menschen": 681973
+ },
+ {
+  "id": "LV005",
+  "name": "Latgale",
+  "land": "LV",
+  "m": 67.03,
+  "fm": 0.54,
+  "w": 78.52,
+  "fw": 0.46,
+  "menschen": 239362
+ },
+ {
+  "id": "LV009",
+  "name": "Zemgale",
+  "land": "LV",
+  "m": 69.65,
+  "fm": 0.53,
+  "w": 80.11,
+  "fw": 0.44,
+  "menschen": 221931
+ },
+ {
+  "id": "LV00A",
+  "name": "Rīga",
+  "land": "LV",
+  "m": 70.72,
+  "fm": 0.29,
+  "w": 80.49,
+  "fw": 0.22,
+  "menschen": 850455
+ },
+ {
+  "id": "LV00B",
+  "name": "Kurzeme",
+  "land": "LV",
+  "m": 69.6,
+  "fm": 0.48,
+  "w": 80.37,
+  "fw": 0.38,
+  "menschen": 274798
+ },
+ {
+  "id": "LV00C",
+  "name": "Vidzeme",
+  "land": "LV",
+  "m": 70.33,
+  "fm": 0.48,
+  "w": 80.05,
+  "fw": 0.4,
+  "menschen": 274019
+ },
+ {
+  "id": "MT001",
+  "name": "Malta",
+  "land": "MT",
+  "m": 81.12,
+  "fm": 0.29,
+  "w": 84.69,
+  "fw": 0.28,
+  "menschen": 532997
+ },
+ {
+  "id": "MT002",
+  "name": "Gozo and Comino/Għawdex u Kemmuna",
+  "land": "MT",
+  "m": 81.49,
+  "fm": 0.98,
+  "w": 85.92,
+  "fw": 0.94,
+  "menschen": 41253
+ },
+ {
+  "id": "NL112",
+  "name": "Delfzijl en omgeving",
+  "land": "NL",
+  "m": 79.18,
+  "fm": 1.03,
+  "w": 82.05,
+  "fw": 0.99,
+  "menschen": 44795
+ },
+ {
+  "id": "NL114",
+  "name": "Oost-Groningen",
+  "land": "NL",
+  "m": 78.85,
+  "fm": 0.58,
+  "w": 81.73,
+  "fw": 0.54,
+  "menschen": 139191
+ },
+ {
+  "id": "NL115",
+  "name": "Overig Groningen",
+  "land": "NL",
+  "m": 79.43,
+  "fm": 0.33,
+  "w": 82.53,
+  "fw": 0.32,
+  "menschen": 418847
+ },
+ {
+  "id": "NL126",
+  "name": "Zuidoost-Friesland",
+  "land": "NL",
+  "m": 80.01,
+  "fm": 0.47,
+  "w": 83.12,
+  "fw": 0.45,
+  "menschen": 191480
+ },
+ {
+  "id": "NL127",
+  "name": "Noord-Friesland",
+  "land": "NL",
+  "m": 80.07,
+  "fm": 0.36,
+  "w": 83.01,
+  "fw": 0.34,
+  "menschen": 329973
+ },
+ {
+  "id": "NL128",
+  "name": "Zuidwest-Friesland",
+  "land": "NL",
+  "m": 80.79,
+  "fm": 0.54,
+  "w": 83.59,
+  "fw": 0.5,
+  "menschen": 142769
+ },
+ {
+  "id": "NL131",
+  "name": "Noord-Drenthe",
+  "land": "NL",
+  "m": 80.37,
+  "fm": 0.45,
+  "w": 83.26,
+  "fw": 0.43,
+  "menschen": 197110
+ },
+ {
+  "id": "NL132",
+  "name": "Zuidoost-Drenthe",
+  "land": "NL",
+  "m": 78.88,
+  "fm": 0.54,
+  "w": 81.82,
+  "fw": 0.48,
+  "menschen": 171587
+ },
+ {
+  "id": "NL133",
+  "name": "Zuidwest-Drenthe",
+  "land": "NL",
+  "m": 80.15,
+  "fm": 0.56,
+  "w": 82.75,
+  "fw": 0.55,
+  "menschen": 137832
+ },
+ {
+  "id": "NL211",
+  "name": "Noord-Overijssel",
+  "land": "NL",
+  "m": 80.55,
+  "fm": 0.34,
+  "w": 83.39,
+  "fw": 0.33,
+  "menschen": 390259
+ },
+ {
+  "id": "NL212",
+  "name": "Zuidwest-Overijssel",
+  "land": "NL",
+  "m": 80.62,
+  "fm": 0.49,
+  "w": 83.04,
+  "fw": 0.48,
+  "menschen": 161927
+ },
+ {
+  "id": "NL213",
+  "name": "Twente",
+  "land": "NL",
+  "m": 79.73,
+  "fm": 0.26,
+  "w": 82.74,
+  "fw": 0.25,
+  "menschen": 643603
+ },
+ {
+  "id": "NL221",
+  "name": "Veluwe",
+  "land": "NL",
+  "m": 80.72,
+  "fm": 0.24,
+  "w": 83.61,
+  "fw": 0.23,
+  "menschen": 726891
+ },
+ {
+  "id": "NL224",
+  "name": "Zuidwest-Gelderland",
+  "land": "NL",
+  "m": 80.78,
+  "fm": 0.41,
+  "w": 83.2,
+  "fw": 0.39,
+  "menschen": 257163
+ },
+ {
+  "id": "NL225",
+  "name": "Achterhoek",
+  "land": "NL",
+  "m": 80.44,
+  "fm": 0.32,
+  "w": 83.24,
+  "fw": 0.3,
+  "menschen": 407957
+ },
+ {
+  "id": "NL226",
+  "name": "Arnhem/Nijmegen",
+  "land": "NL",
+  "m": 80.32,
+  "fm": 0.23,
+  "w": 82.69,
+  "fw": 0.23,
+  "menschen": 769347
+ },
+ {
+  "id": "NL230",
+  "name": "Flevoland",
+  "land": "NL",
+  "m": 80.56,
+  "fm": 0.32,
+  "w": 83.26,
+  "fw": 0.3,
+  "menschen": 456395
+ },
+ {
+  "id": "NL321",
+  "name": "Kop van Noord-Holland",
+  "land": "NL",
+  "m": 80.7,
+  "fm": 0.32,
+  "w": 82.9,
+  "fw": 0.32,
+  "menschen": 388726
+ },
+ {
+  "id": "NL323",
+  "name": "IJmond",
+  "land": "NL",
+  "m": 80.23,
+  "fm": 0.44,
+  "w": 83.24,
+  "fw": 0.42,
+  "menschen": 202491
+ },
+ {
+  "id": "NL325",
+  "name": "Zaanstreek",
+  "land": "NL",
+  "m": 80.16,
+  "fm": 0.49,
+  "w": 82.78,
+  "fw": 0.45,
+  "menschen": 179249
+ },
+ {
+  "id": "NL327",
+  "name": "Het Gooi en Vechtstreek",
+  "land": "NL",
+  "m": 80.97,
+  "fm": 0.38,
+  "w": 83.6,
+  "fw": 0.36,
+  "menschen": 245683
+ },
+ {
+  "id": "NL328",
+  "name": "Alkmaar en omgeving",
+  "land": "NL",
+  "m": 80.92,
+  "fm": 0.4,
+  "w": 83.5,
+  "fw": 0.38,
+  "menschen": 257706
+ },
+ {
+  "id": "NL32A",
+  "name": "Agglomeratie Haarlem",
+  "land": "NL",
+  "m": 80.22,
+  "fm": 0.4,
+  "w": 83.09,
+  "fw": 0.37,
+  "menschen": 237347
+ },
+ {
+  "id": "NL32B",
+  "name": "Groot-Amsterdam",
+  "land": "NL",
+  "m": 80.52,
+  "fm": 0.17,
+  "w": 83.61,
+  "fw": 0.17,
+  "menschen": 1480814
+ },
+ {
+  "id": "NL341",
+  "name": "Zeeuwsch-Vlaanderen",
+  "land": "NL",
+  "m": 79.78,
+  "fm": 0.68,
+  "w": 83.13,
+  "fw": 0.62,
+  "menschen": 106125
+ },
+ {
+  "id": "NL342",
+  "name": "Overig Zeeland",
+  "land": "NL",
+  "m": 80.62,
+  "fm": 0.39,
+  "w": 83.94,
+  "fw": 0.36,
+  "menschen": 286844
+ },
+ {
+  "id": "NL350",
+  "name": "Utrecht",
+  "land": "NL",
+  "m": 80.87,
+  "fm": 0.17,
+  "w": 83.61,
+  "fw": 0.16,
+  "menschen": 1409144
+ },
+ {
+  "id": "NL361",
+  "name": "Agglomeratie ’s-Gravenhage",
+  "land": "NL",
+  "m": 80.24,
+  "fm": 0.22,
+  "w": 83.19,
+  "fw": 0.2,
+  "menschen": 923493
+ },
+ {
+  "id": "NL362",
+  "name": "Delft en Westland",
+  "land": "NL",
+  "m": 81.64,
+  "fm": 0.41,
+  "w": 83.88,
+  "fw": 0.41,
+  "menschen": 246512
+ },
+ {
+  "id": "NL363",
+  "name": "Agglomeratie Leiden en Bollenstreek",
+  "land": "NL",
+  "m": 81.11,
+  "fm": 0.31,
+  "w": 83.67,
+  "fw": 0.29,
+  "menschen": 447601
+ },
+ {
+  "id": "NL364",
+  "name": "Zuidoost-Zuid-Holland",
+  "land": "NL",
+  "m": 80.62,
+  "fm": 0.33,
+  "w": 83.56,
+  "fw": 0.31,
+  "menschen": 382794
+ },
+ {
+  "id": "NL365",
+  "name": "Oost-Zuid-Holland",
+  "land": "NL",
+  "m": 81.16,
+  "fm": 0.35,
+  "w": 84.16,
+  "fw": 0.33,
+  "menschen": 351846
+ },
+ {
+  "id": "NL366",
+  "name": "Groot-Rijnmond",
+  "land": "NL",
+  "m": 79.74,
+  "fm": 0.17,
+  "w": 83.03,
+  "fw": 0.16,
+  "menschen": 1511151
+ },
+ {
+  "id": "NL411",
+  "name": "West-Noord-Brabant",
+  "land": "NL",
+  "m": 80.14,
+  "fm": 0.26,
+  "w": 82.84,
+  "fw": 0.24,
+  "menschen": 653955
+ },
+ {
+  "id": "NL414",
+  "name": "Zuidoost-Noord-Brabant",
+  "land": "NL",
+  "m": 80.96,
+  "fm": 0.23,
+  "w": 83.53,
+  "fw": 0.22,
+  "menschen": 816291
+ },
+ {
+  "id": "NL415",
+  "name": "Midden-Noord-Brabant",
+  "land": "NL",
+  "m": 80.22,
+  "fm": 0.29,
+  "w": 82.69,
+  "fw": 0.28,
+  "menschen": 511970
+ },
+ {
+  "id": "NL416",
+  "name": "Noordoost-Noord-Brabant",
+  "land": "NL",
+  "m": 80.41,
+  "fm": 0.26,
+  "w": 83.29,
+  "fw": 0.24,
+  "menschen": 681831
+ },
+ {
+  "id": "NL421",
+  "name": "Noord-Limburg",
+  "land": "NL",
+  "m": 80.77,
+  "fm": 0.4,
+  "w": 83.62,
+  "fw": 0.38,
+  "menschen": 291387
+ },
+ {
+  "id": "NL422",
+  "name": "Midden-Limburg",
+  "land": "NL",
+  "m": 80.3,
+  "fm": 0.42,
+  "w": 83.16,
+  "fw": 0.4,
+  "menschen": 243792
+ },
+ {
+  "id": "NL423",
+  "name": "Zuid-Limburg",
+  "land": "NL",
+  "m": 79.61,
+  "fm": 0.27,
+  "w": 82.69,
+  "fw": 0.25,
+  "menschen": 600149
+ },
+ {
+  "id": "NO020",
+  "name": "Innlandet",
+  "land": "NO",
+  "m": 80.55,
+  "fm": 0.34,
+  "w": 83.5,
+  "fw": 0.31,
+  "menschen": 377556
+ },
+ {
+  "id": "NO060",
+  "name": "Trøndelag/Trööndelage",
+  "land": "NO",
+  "m": 81.7,
+  "fm": 0.3,
+  "w": 84.47,
+  "fw": 0.28,
+  "menschen": 486815
+ },
+ {
+  "id": "NO071",
+  "name": "Nordland/Nordlánnda",
+  "land": "NO",
+  "m": 80.52,
+  "fm": 0.45,
+  "w": 84.21,
+  "fw": 0.4,
+  "menschen": 243582
+ },
+ {
+  "id": "NO072",
+  "name": "Troms/Romsa/Tromssa",
+  "land": "NO",
+  "m": 80.82,
+  "fm": 0.54,
+  "w": 84.46,
+  "fw": 0.47,
+  "menschen": 170479
+ },
+ {
+  "id": "NO073",
+  "name": "Finnmark/Finnmárku/Finmarkku",
+  "land": "NO",
+  "m": 79.21,
+  "fm": 0.76,
+  "w": 83.64,
+  "fw": 0.69,
+  "menschen": 75042
+ },
+ {
+  "id": "NO081",
+  "name": "Oslo",
+  "land": "NO",
+  "m": 81.92,
+  "fm": 0.27,
+  "w": 85.12,
+  "fw": 0.25,
+  "menschen": 724290
+ },
+ {
+  "id": "NO083",
+  "name": "Østfold",
+  "land": "NO",
+  "m": 80.43,
+  "fm": 0.38,
+  "w": 83.47,
+  "fw": 0.35,
+  "menschen": 314407
+ },
+ {
+  "id": "NO084",
+  "name": "Akershus",
+  "land": "NO",
+  "m": 82.22,
+  "fm": 0.25,
+  "w": 85.24,
+  "fw": 0.23,
+  "menschen": 740680
+ },
+ {
+  "id": "NO085",
+  "name": "Buskerud",
+  "land": "NO",
+  "m": 80.98,
+  "fm": 0.41,
+  "w": 83.8,
+  "fw": 0.39,
+  "menschen": 271248
+ },
+ {
+  "id": "NO092",
+  "name": "Agder",
+  "land": "NO",
+  "m": 81.42,
+  "fm": 0.38,
+  "w": 84.16,
+  "fw": 0.36,
+  "menschen": 322188
+ },
+ {
+  "id": "NO093",
+  "name": "Vestfold",
+  "land": "NO",
+  "m": 81.17,
+  "fm": 0.41,
+  "w": 84.22,
+  "fw": 0.41,
+  "menschen": 258071
+ },
+ {
+  "id": "NO094",
+  "name": "Telemark",
+  "land": "NO",
+  "m": 80.09,
+  "fm": 0.51,
+  "w": 83.91,
+  "fw": 0.46,
+  "menschen": 177863
+ },
+ {
+  "id": "NO0A1",
+  "name": "Rogaland",
+  "land": "NO",
+  "m": 81.3,
+  "fm": 0.3,
+  "w": 84.8,
+  "fw": 0.29,
+  "menschen": 504496
+ },
+ {
+  "id": "NO0A2",
+  "name": "Vestland",
+  "land": "NO",
+  "m": 81.62,
+  "fm": 0.27,
+  "w": 85.17,
+  "fw": 0.25,
+  "menschen": 655210
+ },
+ {
+  "id": "NO0A3",
+  "name": "Møre og Romsdal",
+  "land": "NO",
+  "m": 81.68,
+  "fm": 0.4,
+  "w": 85.03,
+  "fw": 0.38,
+  "menschen": 272413
+ },
+ {
+  "id": "PL213",
+  "name": "Miasto Kraków",
+  "land": "PL",
+  "m": 76.68,
+  "fm": 0.27,
+  "w": 82.97,
+  "fw": 0.22,
+  "menschen": 798719
+ },
+ {
+  "id": "PL214",
+  "name": "Krakowski",
+  "land": "PL",
+  "m": 75.37,
+  "fm": 0.27,
+  "w": 82.65,
+  "fw": 0.22,
+  "menschen": 757831
+ },
+ {
+  "id": "PL217",
+  "name": "Tarnowski",
+  "land": "PL",
+  "m": 75.41,
+  "fm": 0.36,
+  "w": 83.27,
+  "fw": 0.29,
+  "menschen": 421304
+ },
+ {
+  "id": "PL218",
+  "name": "Nowosądecki",
+  "land": "PL",
+  "m": 75.24,
+  "fm": 0.33,
+  "w": 82.77,
+  "fw": 0.28,
+  "menschen": 510746
+ },
+ {
+  "id": "PL219",
+  "name": "Nowotarski",
+  "land": "PL",
+  "m": 75.02,
+  "fm": 0.43,
+  "w": 83.19,
+  "fw": 0.36,
+  "menschen": 318460
+ },
+ {
+  "id": "PL21A",
+  "name": "Oświęcimski",
+  "land": "PL",
+  "m": 74.07,
+  "fm": 0.33,
+  "w": 81.94,
+  "fw": 0.27,
+  "menschen": 512732
+ },
+ {
+  "id": "PL224",
+  "name": "Częstochowski",
+  "land": "PL",
+  "m": 72.87,
+  "fm": 0.35,
+  "w": 81.16,
+  "fw": 0.28,
+  "menschen": 471593
+ },
+ {
+  "id": "PL225",
+  "name": "Bielski",
+  "land": "PL",
+  "m": 74.45,
+  "fm": 0.29,
+  "w": 81.64,
+  "fw": 0.24,
+  "menschen": 638022
+ },
+ {
+  "id": "PL227",
+  "name": "Rybnicki",
+  "land": "PL",
+  "m": 74.24,
+  "fm": 0.31,
+  "w": 80.91,
+  "fw": 0.26,
+  "menschen": 580514
+ },
+ {
+  "id": "PL228",
+  "name": "Bytomski",
+  "land": "PL",
+  "m": 72.91,
+  "fm": 0.37,
+  "w": 80.23,
+  "fw": 0.31,
+  "menschen": 398258
+ },
+ {
+  "id": "PL229",
+  "name": "Gliwicki",
+  "land": "PL",
+  "m": 74.33,
+  "fm": 0.37,
+  "w": 81.45,
+  "fw": 0.32,
+  "menschen": 422023
+ },
+ {
+  "id": "PL22A",
+  "name": "Katowicki",
+  "land": "PL",
+  "m": 73.13,
+  "fm": 0.29,
+  "w": 79.82,
+  "fw": 0.25,
+  "menschen": 672672
+ },
+ {
+  "id": "PL22B",
+  "name": "Sosnowiecki",
+  "land": "PL",
+  "m": 72.64,
+  "fm": 0.3,
+  "w": 80.25,
+  "fw": 0.25,
+  "menschen": 624177
+ },
+ {
+  "id": "PL22C",
+  "name": "Tyski",
+  "land": "PL",
+  "m": 74.92,
+  "fm": 0.37,
+  "w": 81.65,
+  "fw": 0.31,
+  "menschen": 383407
+ },
+ {
+  "id": "PL411",
+  "name": "Pilski",
+  "land": "PL",
+  "m": 73.36,
+  "fm": 0.38,
+  "w": 80.79,
+  "fw": 0.34,
+  "menschen": 380310
+ },
+ {
+  "id": "PL414",
+  "name": "Koniński",
+  "land": "PL",
+  "m": 73.43,
+  "fm": 0.3,
+  "w": 81.3,
+  "fw": 0.25,
+  "menschen": 617476
+ },
+ {
+  "id": "PL415",
+  "name": "Miasto Poznań",
+  "land": "PL",
+  "m": 75.82,
+  "fm": 0.32,
+  "w": 82.31,
+  "fw": 0.28,
+  "menschen": 532887
+ },
+ {
+  "id": "PL416",
+  "name": "Kaliski",
+  "land": "PL",
+  "m": 73.37,
+  "fm": 0.3,
+  "w": 81.33,
+  "fw": 0.25,
+  "menschen": 637755
+ },
+ {
+  "id": "PL417",
+  "name": "Leszczyński",
+  "land": "PL",
+  "m": 74.27,
+  "fm": 0.31,
+  "w": 81.1,
+  "fw": 0.27,
+  "menschen": 541062
+ },
+ {
+  "id": "PL418",
+  "name": "Poznański",
+  "land": "PL",
+  "m": 75.25,
+  "fm": 0.27,
+  "w": 81.67,
+  "fw": 0.23,
+  "menschen": 723864
+ },
+ {
+  "id": "PL424",
+  "name": "Miasto Szczecin",
+  "land": "PL",
+  "m": 74.03,
+  "fm": 0.38,
+  "w": 81.62,
+  "fw": 0.32,
+  "menschen": 382393
+ },
+ {
+  "id": "PL426",
+  "name": "Koszaliński",
+  "land": "PL",
+  "m": 73.23,
+  "fm": 0.42,
+  "w": 81.62,
+  "fw": 0.36,
+  "menschen": 330149
+ },
+ {
+  "id": "PL427",
+  "name": "Szczecinecko-pyrzycki",
+  "land": "PL",
+  "m": 72.46,
+  "fm": 0.39,
+  "w": 80.68,
+  "fw": 0.33,
+  "menschen": 373579
+ },
+ {
+  "id": "PL428",
+  "name": "Szczeciński",
+  "land": "PL",
+  "m": 73.47,
+  "fm": 0.34,
+  "w": 80.96,
+  "fw": 0.29,
+  "menschen": 485774
+ },
+ {
+  "id": "PL431",
+  "name": "Gorzowski",
+  "land": "PL",
+  "m": 72.81,
+  "fm": 0.39,
+  "w": 80.91,
+  "fw": 0.34,
+  "menschen": 358621
+ },
+ {
+  "id": "PL432",
+  "name": "Zielonogórski",
+  "land": "PL",
+  "m": 73.57,
+  "fm": 0.31,
+  "w": 81.15,
+  "fw": 0.27,
+  "menschen": 585173
+ },
+ {
+  "id": "PL514",
+  "name": "Miasto Wrocław",
+  "land": "PL",
+  "m": 75.45,
+  "fm": 0.3,
+  "w": 82.81,
+  "fw": 0.25,
+  "menschen": 672400
+ },
+ {
+  "id": "PL515",
+  "name": "Jeleniogórski",
+  "land": "PL",
+  "m": 72.66,
+  "fm": 0.33,
+  "w": 80.84,
+  "fw": 0.28,
+  "menschen": 503919
+ },
+ {
+  "id": "PL516",
+  "name": "Legnicko-głogowski",
+  "land": "PL",
+  "m": 73.75,
+  "fm": 0.37,
+  "w": 81.23,
+  "fw": 0.32,
+  "menschen": 415243
+ },
+ {
+  "id": "PL517",
+  "name": "Wałbrzyski",
+  "land": "PL",
+  "m": 71.9,
+  "fm": 0.31,
+  "w": 80.09,
+  "fw": 0.27,
+  "menschen": 570996
+ },
+ {
+  "id": "PL518",
+  "name": "Wrocławski",
+  "land": "PL",
+  "m": 74.21,
+  "fm": 0.29,
+  "w": 81.62,
+  "fw": 0.25,
+  "menschen": 635742
+ },
+ {
+  "id": "PL523",
+  "name": "Nyski",
+  "land": "PL",
+  "m": 72.95,
+  "fm": 0.4,
+  "w": 81.43,
+  "fw": 0.33,
+  "menschen": 329909
+ },
+ {
+  "id": "PL524",
+  "name": "Opolski",
+  "land": "PL",
+  "m": 75.03,
+  "fm": 0.31,
+  "w": 82.06,
+  "fw": 0.26,
+  "menschen": 554865
+ },
+ {
+  "id": "PL613",
+  "name": "Bydgosko-toruński",
+  "land": "PL",
+  "m": 74.97,
+  "fm": 0.27,
+  "w": 81.91,
+  "fw": 0.24,
+  "menschen": 739881
+ },
+ {
+  "id": "PL616",
+  "name": "Grudziądzki",
+  "land": "PL",
+  "m": 73.28,
+  "fm": 0.4,
+  "w": 80.58,
+  "fw": 0.34,
+  "menschen": 356076
+ },
+ {
+  "id": "PL617",
+  "name": "Inowrocławski",
+  "land": "PL",
+  "m": 73.07,
+  "fm": 0.42,
+  "w": 80.64,
+  "fw": 0.35,
+  "menschen": 330095
+ },
+ {
+  "id": "PL618",
+  "name": "Świecki",
+  "land": "PL",
+  "m": 73.68,
+  "fm": 0.56,
+  "w": 80.89,
+  "fw": 0.47,
+  "menschen": 171925
+ },
+ {
+  "id": "PL619",
+  "name": "Włocławski",
+  "land": "PL",
+  "m": 72.05,
+  "fm": 0.43,
+  "w": 80.59,
+  "fw": 0.36,
+  "menschen": 322463
+ },
+ {
+  "id": "PL621",
+  "name": "Elbląski",
+  "land": "PL",
+  "m": 73.16,
+  "fm": 0.35,
+  "w": 81.02,
+  "fw": 0.3,
+  "menschen": 472672
+ },
+ {
+  "id": "PL622",
+  "name": "Olsztyński",
+  "land": "PL",
+  "m": 73.34,
+  "fm": 0.32,
+  "w": 81.64,
+  "fw": 0.27,
+  "menschen": 559272
+ },
+ {
+  "id": "PL623",
+  "name": "Ełcki",
+  "land": "PL",
+  "m": 72.31,
+  "fm": 0.5,
+  "w": 81.21,
+  "fw": 0.41,
+  "menschen": 254071
+ },
+ {
+  "id": "PL633",
+  "name": "Trójmiejski",
+  "land": "PL",
+  "m": 76.14,
+  "fm": 0.27,
+  "w": 82.78,
+  "fw": 0.23,
+  "menschen": 743681
+ },
+ {
+  "id": "PL634",
+  "name": "Gdański",
+  "land": "PL",
+  "m": 75,
+  "fm": 0.29,
+  "w": 81.36,
+  "fw": 0.26,
+  "menschen": 635034
+ },
+ {
+  "id": "PL636",
+  "name": "Słupski",
+  "land": "PL",
+  "m": 73.25,
+  "fm": 0.45,
+  "w": 81.12,
+  "fw": 0.37,
+  "menschen": 309653
+ },
+ {
+  "id": "PL637",
+  "name": "Chojnicki",
+  "land": "PL",
+  "m": 73.4,
+  "fm": 0.52,
+  "w": 80.85,
+  "fw": 0.45,
+  "menschen": 212687
+ },
+ {
+  "id": "PL638",
+  "name": "Starogardzki",
+  "land": "PL",
+  "m": 73.12,
+  "fm": 0.37,
+  "w": 80.82,
+  "fw": 0.32,
+  "menschen": 396686
+ },
+ {
+  "id": "PL711",
+  "name": "Miasto Łódź",
+  "land": "PL",
+  "m": 72.66,
+  "fm": 0.31,
+  "w": 80.24,
+  "fw": 0.25,
+  "menschen": 641392
+ },
+ {
+  "id": "PL712",
+  "name": "Łódzki",
+  "land": "PL",
+  "m": 72.86,
+  "fm": 0.38,
+  "w": 80.75,
+  "fw": 0.32,
+  "menschen": 384855
+ },
+ {
+  "id": "PL713",
+  "name": "Piotrkowski",
+  "land": "PL",
+  "m": 72.16,
+  "fm": 0.33,
+  "w": 81.05,
+  "fw": 0.27,
+  "menschen": 538482
+ },
+ {
+  "id": "PL714",
+  "name": "Sieradzki",
+  "land": "PL",
+  "m": 72.62,
+  "fm": 0.38,
+  "w": 81.5,
+  "fw": 0.3,
+  "menschen": 414009
+ },
+ {
+  "id": "PL715",
+  "name": "Skierniewicki",
+  "land": "PL",
+  "m": 71.97,
+  "fm": 0.42,
+  "w": 80.94,
+  "fw": 0.34,
+  "menschen": 333878
+ },
+ {
+  "id": "PL721",
+  "name": "Kielecki",
+  "land": "PL",
+  "m": 73.17,
+  "fm": 0.29,
+  "w": 81.98,
+  "fw": 0.24,
+  "menschen": 684787
+ },
+ {
+  "id": "PL722",
+  "name": "Sandomiersko-jędrzejowski",
+  "land": "PL",
+  "m": 73.16,
+  "fm": 0.36,
+  "w": 81.95,
+  "fw": 0.3,
+  "menschen": 427894
+ },
+ {
+  "id": "PL811",
+  "name": "Bialski",
+  "land": "PL",
+  "m": 72.62,
+  "fm": 0.47,
+  "w": 81.84,
+  "fw": 0.4,
+  "menschen": 270225
+ },
+ {
+  "id": "PL812",
+  "name": "Chełmsko-zamojski",
+  "land": "PL",
+  "m": 73.25,
+  "fm": 0.33,
+  "w": 82.2,
+  "fw": 0.27,
+  "menschen": 543081
+ },
+ {
+  "id": "PL814",
+  "name": "Lubelski",
+  "land": "PL",
+  "m": 74.26,
+  "fm": 0.29,
+  "w": 82.47,
+  "fw": 0.24,
+  "menschen": 680432
+ },
+ {
+  "id": "PL815",
+  "name": "Puławski",
+  "land": "PL",
+  "m": 73.37,
+  "fm": 0.38,
+  "w": 82.67,
+  "fw": 0.29,
+  "menschen": 426894
+ },
+ {
+  "id": "PL821",
+  "name": "Krośnieński",
+  "land": "PL",
+  "m": 75.37,
+  "fm": 0.36,
+  "w": 82.77,
+  "fw": 0.3,
+  "menschen": 430415
+ },
+ {
+  "id": "PL822",
+  "name": "Przemyski",
+  "land": "PL",
+  "m": 74.32,
+  "fm": 0.4,
+  "w": 82.72,
+  "fw": 0.33,
+  "menschen": 346128
+ },
+ {
+  "id": "PL823",
+  "name": "Rzeszowski",
+  "land": "PL",
+  "m": 75.59,
+  "fm": 0.3,
+  "w": 83.53,
+  "fw": 0.25,
+  "menschen": 620149
+ },
+ {
+  "id": "PL824",
+  "name": "Tarnobrzeski",
+  "land": "PL",
+  "m": 74.65,
+  "fm": 0.33,
+  "w": 83.26,
+  "fw": 0.27,
+  "menschen": 550370
+ },
+ {
+  "id": "PL841",
+  "name": "Białostocki",
+  "land": "PL",
+  "m": 75.25,
+  "fm": 0.35,
+  "w": 83.53,
+  "fw": 0.28,
+  "menschen": 487214
+ },
+ {
+  "id": "PL842",
+  "name": "Łomżyński",
+  "land": "PL",
+  "m": 73.01,
+  "fm": 0.42,
+  "w": 82.72,
+  "fw": 0.34,
+  "menschen": 345601
+ },
+ {
+  "id": "PL843",
+  "name": "Suwalski",
+  "land": "PL",
+  "m": 73.2,
+  "fm": 0.51,
+  "w": 82.69,
+  "fw": 0.41,
+  "menschen": 240808
+ },
+ {
+  "id": "PL911",
+  "name": "Miasto Warszawa",
+  "land": "PL",
+  "m": 76.72,
+  "fm": 0.18,
+  "w": 83.12,
+  "fw": 0.15,
+  "menschen": 1875287
+ },
+ {
+  "id": "PL912",
+  "name": "Warszawski wschodni",
+  "land": "PL",
+  "m": 74.09,
+  "fm": 0.28,
+  "w": 81.67,
+  "fw": 0.23,
+  "menschen": 695641
+ },
+ {
+  "id": "PL913",
+  "name": "Warszawski zachodni",
+  "land": "PL",
+  "m": 75.36,
+  "fm": 0.27,
+  "w": 81.55,
+  "fw": 0.23,
+  "menschen": 728027
+ },
+ {
+  "id": "PL921",
+  "name": "Radomski",
+  "land": "PL",
+  "m": 72.93,
+  "fm": 0.33,
+  "w": 81.92,
+  "fw": 0.26,
+  "menschen": 558575
+ },
+ {
+  "id": "PL922",
+  "name": "Ciechanowski",
+  "land": "PL",
+  "m": 71.57,
+  "fm": 0.44,
+  "w": 80.68,
+  "fw": 0.35,
+  "menschen": 317859
+ },
+ {
+  "id": "PL923",
+  "name": "Płocki",
+  "land": "PL",
+  "m": 72.4,
+  "fm": 0.44,
+  "w": 80.45,
+  "fw": 0.37,
+  "menschen": 301682
+ },
+ {
+  "id": "PL924",
+  "name": "Ostrołęcki",
+  "land": "PL",
+  "m": 72.65,
+  "fm": 0.41,
+  "w": 82.09,
+  "fw": 0.34,
+  "menschen": 357441
+ },
+ {
+  "id": "PL925",
+  "name": "Siedlecki",
+  "land": "PL",
+  "m": 73.24,
+  "fm": 0.39,
+  "w": 81.54,
+  "fw": 0.33,
+  "menschen": 395631
+ },
+ {
+  "id": "PL926",
+  "name": "Żyrardowski",
+  "land": "PL",
+  "m": 72.31,
+  "fm": 0.49,
+  "w": 80.95,
+  "fw": 0.4,
+  "menschen": 253967
+ },
+ {
+  "id": "PT111",
+  "name": "Alto Minho",
+  "land": "PT",
+  "m": 79.58,
+  "fm": 0.45,
+  "w": 85.05,
+  "fw": 0.38,
+  "menschen": 243852
+ },
+ {
+  "id": "PT112",
+  "name": "Cávado",
+  "land": "PT",
+  "m": 81.22,
+  "fm": 0.33,
+  "w": 86.18,
+  "fw": 0.29,
+  "menschen": 447696
+ },
+ {
+  "id": "PT119",
+  "name": "Ave",
+  "land": "PT",
+  "m": 80.12,
+  "fm": 0.33,
+  "w": 85.5,
+  "fw": 0.29,
+  "menschen": 438609
+ },
+ {
+  "id": "PT11A",
+  "name": "Área Metropolitana do Porto",
+  "land": "PT",
+  "m": 80.07,
+  "fm": 0.16,
+  "w": 85.45,
+  "fw": 0.14,
+  "menschen": 1856220
+ },
+ {
+  "id": "PT11B",
+  "name": "Alto Tâmega e Barroso",
+  "land": "PT",
+  "m": 78.76,
+  "fm": 0.84,
+  "w": 85.44,
+  "fw": 0.68,
+  "menschen": 83184
+ },
+ {
+  "id": "PT11C",
+  "name": "Tâmega e Sousa",
+  "land": "PT",
+  "m": 78.96,
+  "fm": 0.35,
+  "w": 84.86,
+  "fw": 0.29,
+  "menschen": 414641
+ },
+ {
+  "id": "PT11D",
+  "name": "Douro",
+  "land": "PT",
+  "m": 78.93,
+  "fm": 0.54,
+  "w": 85.12,
+  "fw": 0.45,
+  "menschen": 184368
+ },
+ {
+  "id": "PT11E",
+  "name": "Terras de Trás-os-Montes",
+  "land": "PT",
+  "m": 79.62,
+  "fm": 0.68,
+  "w": 85.75,
+  "fw": 0.58,
+  "menschen": 109335
+ },
+ {
+  "id": "PT150",
+  "name": "Algarve",
+  "land": "PT",
+  "m": 79.18,
+  "fm": 0.29,
+  "w": 84.79,
+  "fw": 0.27,
+  "menschen": 577095
+ },
+ {
+  "id": "PT191",
+  "name": "Região de Aveiro",
+  "land": "PT",
+  "m": 79.84,
+  "fm": 0.35,
+  "w": 85.34,
+  "fw": 0.3,
+  "menschen": 397923
+ },
+ {
+  "id": "PT192",
+  "name": "Região de Coimbra",
+  "land": "PT",
+  "m": 79.87,
+  "fm": 0.33,
+  "w": 85.38,
+  "fw": 0.28,
+  "menschen": 466036
+ },
+ {
+  "id": "PT193",
+  "name": "Região de Leiria",
+  "land": "PT",
+  "m": 80.78,
+  "fm": 0.38,
+  "w": 85.51,
+  "fw": 0.35,
+  "menschen": 316857
+ },
+ {
+  "id": "PT194",
+  "name": "Viseu Dão Lafões",
+  "land": "PT",
+  "m": 79.73,
+  "fm": 0.43,
+  "w": 85.5,
+  "fw": 0.36,
+  "menschen": 265234
+ },
+ {
+  "id": "PT195",
+  "name": "Beira Baixa",
+  "land": "PT",
+  "m": 78.11,
+  "fm": 0.71,
+  "w": 84.82,
+  "fw": 0.65,
+  "menschen": 103797
+ },
+ {
+  "id": "PT196",
+  "name": "Beiras e Serra da Estrela",
+  "land": "PT",
+  "m": 78.82,
+  "fm": 0.49,
+  "w": 85.31,
+  "fw": 0.39,
+  "menschen": 213448
+ },
+ {
+  "id": "PT1A0",
+  "name": "Grande Lisboa",
+  "land": "PT",
+  "m": 80.14,
+  "fm": 0.15,
+  "w": 85.53,
+  "fw": 0.13,
+  "menschen": 2419228
+ },
+ {
+  "id": "PT1B0",
+  "name": "Península de Setúbal",
+  "land": "PT",
+  "m": 78.75,
+  "fm": 0.23,
+  "w": 83.94,
+  "fw": 0.21,
+  "menschen": 927725
+ },
+ {
+  "id": "PT1C1",
+  "name": "Alentejo Litoral",
+  "land": "PT",
+  "m": 79.18,
+  "fm": 0.62,
+  "w": 84.37,
+  "fw": 0.64,
+  "menschen": 119331
+ },
+ {
+  "id": "PT1C2",
+  "name": "Baixo Alentejo",
+  "land": "PT",
+  "m": 75.59,
+  "fm": 0.64,
+  "w": 82.81,
+  "fw": 0.57,
+  "menschen": 125750
+ },
+ {
+  "id": "PT1C3",
+  "name": "Alto Alentejo",
+  "land": "PT",
+  "m": 77.7,
+  "fm": 0.68,
+  "w": 84.06,
+  "fw": 0.57,
+  "menschen": 108560
+ },
+ {
+  "id": "PT1C4",
+  "name": "Alentejo Central",
+  "land": "PT",
+  "m": 78.6,
+  "fm": 0.54,
+  "w": 84.58,
+  "fw": 0.45,
+  "menschen": 161731
+ },
+ {
+  "id": "PT1D1",
+  "name": "Oeste",
+  "land": "PT",
+  "m": 79.45,
+  "fm": 0.33,
+  "w": 84.55,
+  "fw": 0.29,
+  "menschen": 409756
+ },
+ {
+  "id": "PT1D2",
+  "name": "Médio Tejo",
+  "land": "PT",
+  "m": 78.9,
+  "fm": 0.47,
+  "w": 84.81,
+  "fw": 0.41,
+  "menschen": 224951
+ },
+ {
+  "id": "PT1D3",
+  "name": "Lezíria do Tejo",
+  "land": "PT",
+  "m": 78.96,
+  "fm": 0.42,
+  "w": 83.88,
+  "fw": 0.37,
+  "menschen": 262845
+ },
+ {
+  "id": "RO111",
+  "name": "Bihor",
+  "land": "RO",
+  "m": 71.83,
+  "fm": 0.3,
+  "w": 78.79,
+  "fw": 0.26,
+  "menschen": 556894
+ },
+ {
+  "id": "RO112",
+  "name": "Bistriţa-Năsăud",
+  "land": "RO",
+  "m": 73.84,
+  "fm": 0.41,
+  "w": 80.63,
+  "fw": 0.37,
+  "menschen": 297211
+ },
+ {
+  "id": "RO113",
+  "name": "Cluj",
+  "land": "RO",
+  "m": 74.09,
+  "fm": 0.26,
+  "w": 81.22,
+  "fw": 0.23,
+  "menschen": 697374
+ },
+ {
+  "id": "RO114",
+  "name": "Maramureş",
+  "land": "RO",
+  "m": 72.29,
+  "fm": 0.34,
+  "w": 79.46,
+  "fw": 0.29,
+  "menschen": 450925
+ },
+ {
+  "id": "RO115",
+  "name": "Satu Mare",
+  "land": "RO",
+  "m": 70.06,
+  "fm": 0.4,
+  "w": 78.56,
+  "fw": 0.36,
+  "menschen": 330466
+ },
+ {
+  "id": "RO116",
+  "name": "Sălaj",
+  "land": "RO",
+  "m": 71.75,
+  "fm": 0.51,
+  "w": 79.43,
+  "fw": 0.43,
+  "menschen": 211140
+ },
+ {
+  "id": "RO121",
+  "name": "Alba",
+  "land": "RO",
+  "m": 73.66,
+  "fm": 0.39,
+  "w": 80.76,
+  "fw": 0.34,
+  "menschen": 325260
+ },
+ {
+  "id": "RO122",
+  "name": "Braşov",
+  "land": "RO",
+  "m": 73.49,
+  "fm": 0.31,
+  "w": 80.9,
+  "fw": 0.27,
+  "menschen": 560277
+ },
+ {
+  "id": "RO123",
+  "name": "Covasna",
+  "land": "RO",
+  "m": 71.78,
+  "fm": 0.52,
+  "w": 79.11,
+  "fw": 0.46,
+  "menschen": 199606
+ },
+ {
+  "id": "RO124",
+  "name": "Harghita",
+  "land": "RO",
+  "m": 72.31,
+  "fm": 0.43,
+  "w": 80.07,
+  "fw": 0.38,
+  "menschen": 291871
+ },
+ {
+  "id": "RO125",
+  "name": "Mureş",
+  "land": "RO",
+  "m": 72.11,
+  "fm": 0.32,
+  "w": 79.41,
+  "fw": 0.29,
+  "menschen": 519574
+ },
+ {
+  "id": "RO126",
+  "name": "Sibiu",
+  "land": "RO",
+  "m": 73.27,
+  "fm": 0.36,
+  "w": 80.28,
+  "fw": 0.33,
+  "menschen": 394963
+ },
+ {
+  "id": "RO211",
+  "name": "Bacău",
+  "land": "RO",
+  "m": 69.52,
+  "fm": 0.32,
+  "w": 78.7,
+  "fw": 0.29,
+  "menschen": 591999
+ },
+ {
+  "id": "RO212",
+  "name": "Botoşani",
+  "land": "RO",
+  "m": 70.35,
+  "fm": 0.38,
+  "w": 79.54,
+  "fw": 0.34,
+  "menschen": 388291
+ },
+ {
+  "id": "RO213",
+  "name": "Iaşi",
+  "land": "RO",
+  "m": 71.32,
+  "fm": 0.27,
+  "w": 80.16,
+  "fw": 0.25,
+  "menschen": 780271
+ },
+ {
+  "id": "RO214",
+  "name": "Neamţ",
+  "land": "RO",
+  "m": 70.52,
+  "fm": 0.37,
+  "w": 79.68,
+  "fw": 0.32,
+  "menschen": 445750
+ },
+ {
+  "id": "RO215",
+  "name": "Suceava",
+  "land": "RO",
+  "m": 72.39,
+  "fm": 0.3,
+  "w": 80.25,
+  "fw": 0.27,
+  "menschen": 645930
+ },
+ {
+  "id": "RO216",
+  "name": "Vaslui",
+  "land": "RO",
+  "m": 70.02,
+  "fm": 0.4,
+  "w": 79.29,
+  "fw": 0.36,
+  "menschen": 365977
+ },
+ {
+  "id": "RO221",
+  "name": "Brăila",
+  "land": "RO",
+  "m": 69.8,
+  "fm": 0.44,
+  "w": 79.24,
+  "fw": 0.39,
+  "menschen": 271655
+ },
+ {
+  "id": "RO222",
+  "name": "Buzău",
+  "land": "RO",
+  "m": 71.09,
+  "fm": 0.37,
+  "w": 79.83,
+  "fw": 0.32,
+  "menschen": 395517
+ },
+ {
+  "id": "RO223",
+  "name": "Constanţa",
+  "land": "RO",
+  "m": 71.42,
+  "fm": 0.28,
+  "w": 79.42,
+  "fw": 0.25,
+  "menschen": 656082
+ },
+ {
+  "id": "RO224",
+  "name": "Galaţi",
+  "land": "RO",
+  "m": 70.54,
+  "fm": 0.34,
+  "w": 79.83,
+  "fw": 0.29,
+  "menschen": 489056
+ },
+ {
+  "id": "RO225",
+  "name": "Tulcea",
+  "land": "RO",
+  "m": 69.32,
+  "fm": 0.54,
+  "w": 78.34,
+  "fw": 0.48,
+  "menschen": 187619
+ },
+ {
+  "id": "RO226",
+  "name": "Vrancea",
+  "land": "RO",
+  "m": 72.35,
+  "fm": 0.41,
+  "w": 80.41,
+  "fw": 0.36,
+  "menschen": 331236
+ },
+ {
+  "id": "RO311",
+  "name": "Argeş",
+  "land": "RO",
+  "m": 72.55,
+  "fm": 0.3,
+  "w": 80.57,
+  "fw": 0.26,
+  "menschen": 561990
+ },
+ {
+  "id": "RO312",
+  "name": "Călăraşi",
+  "land": "RO",
+  "m": 69.98,
+  "fm": 0.43,
+  "w": 78.55,
+  "fw": 0.39,
+  "menschen": 278602
+ },
+ {
+  "id": "RO313",
+  "name": "Dâmboviţa",
+  "land": "RO",
+  "m": 72.04,
+  "fm": 0.32,
+  "w": 80.07,
+  "fw": 0.28,
+  "menschen": 476523
+ },
+ {
+  "id": "RO314",
+  "name": "Giurgiu",
+  "land": "RO",
+  "m": 70.83,
+  "fm": 0.45,
+  "w": 78.92,
+  "fw": 0.4,
+  "menschen": 261198
+ },
+ {
+  "id": "RO315",
+  "name": "Ialomiţa",
+  "land": "RO",
+  "m": 69.96,
+  "fm": 0.47,
+  "w": 78.76,
+  "fw": 0.43,
+  "menschen": 248786
+ },
+ {
+  "id": "RO316",
+  "name": "Prahova",
+  "land": "RO",
+  "m": 71.67,
+  "fm": 0.28,
+  "w": 80.08,
+  "fw": 0.23,
+  "menschen": 685562
+ },
+ {
+  "id": "RO317",
+  "name": "Teleorman",
+  "land": "RO",
+  "m": 70.86,
+  "fm": 0.43,
+  "w": 79.77,
+  "fw": 0.37,
+  "menschen": 313033
+ },
+ {
+  "id": "RO321",
+  "name": "Bucureşti",
+  "land": "RO",
+  "m": 73.13,
+  "fm": 0.17,
+  "w": 80.18,
+  "fw": 0.14,
+  "menschen": 1709191
+ },
+ {
+  "id": "RO322",
+  "name": "Ilfov",
+  "land": "RO",
+  "m": 74.84,
+  "fm": 0.3,
+  "w": 81.53,
+  "fw": 0.27,
+  "menschen": 604264
+ },
+ {
+  "id": "RO411",
+  "name": "Dolj",
+  "land": "RO",
+  "m": 71.49,
+  "fm": 0.29,
+  "w": 79.07,
+  "fw": 0.26,
+  "menschen": 595229
+ },
+ {
+  "id": "RO412",
+  "name": "Gorj",
+  "land": "RO",
+  "m": 72.98,
+  "fm": 0.4,
+  "w": 80,
+  "fw": 0.34,
+  "menschen": 307702
+ },
+ {
+  "id": "RO413",
+  "name": "Mehedinţi",
+  "land": "RO",
+  "m": 71.94,
+  "fm": 0.47,
+  "w": 79.14,
+  "fw": 0.43,
+  "menschen": 229220
+ },
+ {
+  "id": "RO414",
+  "name": "Olt",
+  "land": "RO",
+  "m": 70.52,
+  "fm": 0.38,
+  "w": 79.35,
+  "fw": 0.33,
+  "menschen": 375641
+ },
+ {
+  "id": "RO415",
+  "name": "Vâlcea",
+  "land": "RO",
+  "m": 78.68,
+  "fm": 0.47,
+  "w": 85.81,
+  "fw": 0.47,
+  "menschen": 340236
+ },
+ {
+  "id": "RO421",
+  "name": "Arad",
+  "land": "RO",
+  "m": 71.77,
+  "fm": 0.35,
+  "w": 78.6,
+  "fw": 0.31,
+  "menschen": 410320
+ },
+ {
+  "id": "RO422",
+  "name": "Caraş-Severin",
+  "land": "RO",
+  "m": 72.31,
+  "fm": 0.47,
+  "w": 79.17,
+  "fw": 0.42,
+  "menschen": 242232
+ },
+ {
+  "id": "RO423",
+  "name": "Hunedoara",
+  "land": "RO",
+  "m": 71.5,
+  "fm": 0.38,
+  "w": 78.89,
+  "fw": 0.34,
+  "menschen": 351253
+ },
+ {
+  "id": "RO424",
+  "name": "Timiş",
+  "land": "RO",
+  "m": 73.65,
+  "fm": 0.26,
+  "w": 79.98,
+  "fw": 0.24,
+  "menschen": 667225
+ },
+ {
+  "id": "RS110",
+  "name": "Beogradska oblast",
+  "land": "RS",
+  "m": 74.33,
+  "fm": 0.17,
+  "w": 79.19,
+  "fw": 0.14,
+  "menschen": 1682015
+ },
+ {
+  "id": "RS121",
+  "name": "Zapadnobacka oblast",
+  "land": "RS",
+  "m": 71.61,
+  "fm": 0.55,
+  "w": 76.57,
+  "fw": 0.51,
+  "menschen": 150317
+ },
+ {
+  "id": "RS122",
+  "name": "Juznobanatska oblast",
+  "land": "RS",
+  "m": 71.89,
+  "fm": 0.44,
+  "w": 77.53,
+  "fw": 0.36,
+  "menschen": 256492
+ },
+ {
+  "id": "RS123",
+  "name": "Juznobacka oblast",
+  "land": "RS",
+  "m": 73.43,
+  "fm": 0.28,
+  "w": 78.36,
+  "fw": 0.24,
+  "menschen": 607370
+ },
+ {
+  "id": "RS124",
+  "name": "Severnobanatska oblast",
+  "land": "RS",
+  "m": 70.17,
+  "fm": 0.64,
+  "w": 76.01,
+  "fw": 0.61,
+  "menschen": 114991
+ },
+ {
+  "id": "RS125",
+  "name": "Severnobacka oblast",
+  "land": "RS",
+  "m": 71.59,
+  "fm": 0.54,
+  "w": 77.53,
+  "fw": 0.46,
+  "menschen": 157170
+ },
+ {
+  "id": "RS126",
+  "name": "Srednjobanatska oblast",
+  "land": "RS",
+  "m": 71.52,
+  "fm": 0.55,
+  "w": 76.83,
+  "fw": 0.5,
+  "menschen": 154418
+ },
+ {
+  "id": "RS127",
+  "name": "Sremska oblast",
+  "land": "RS",
+  "m": 72.91,
+  "fm": 0.42,
+  "w": 77.65,
+  "fw": 0.36,
+  "menschen": 279669
+ },
+ {
+  "id": "RS211",
+  "name": "Zlatiborska oblast",
+  "land": "RS",
+  "m": 74.48,
+  "fm": 0.44,
+  "w": 79.38,
+  "fw": 0.37,
+  "menschen": 249487
+ },
+ {
+  "id": "RS212",
+  "name": "Kolubarska oblast",
+  "land": "RS",
+  "m": 72.89,
+  "fm": 0.58,
+  "w": 77.99,
+  "fw": 0.53,
+  "menschen": 151616
+ },
+ {
+  "id": "RS213",
+  "name": "Macvanska oblast",
+  "land": "RS",
+  "m": 72.78,
+  "fm": 0.42,
+  "w": 77.63,
+  "fw": 0.36,
+  "menschen": 260256
+ },
+ {
+  "id": "RS214",
+  "name": "Moravicka oblast",
+  "land": "RS",
+  "m": 74.04,
+  "fm": 0.5,
+  "w": 78.7,
+  "fw": 0.45,
+  "menschen": 185913
+ },
+ {
+  "id": "RS215",
+  "name": "Pomoravska oblast",
+  "land": "RS",
+  "m": 73.11,
+  "fm": 0.54,
+  "w": 77.19,
+  "fw": 0.47,
+  "menschen": 177228
+ },
+ {
+  "id": "RS216",
+  "name": "Rasinska oblast",
+  "land": "RS",
+  "m": 73.48,
+  "fm": 0.47,
+  "w": 78.17,
+  "fw": 0.44,
+  "menschen": 202252
+ },
+ {
+  "id": "RS217",
+  "name": "Raska oblast",
+  "land": "RS",
+  "m": 75.01,
+  "fm": 0.4,
+  "w": 78.07,
+  "fw": 0.36,
+  "menschen": 296153
+ },
+ {
+  "id": "RS218",
+  "name": "Sumadijska oblast",
+  "land": "RS",
+  "m": 73.79,
+  "fm": 0.43,
+  "w": 79.02,
+  "fw": 0.36,
+  "menschen": 266573
+ },
+ {
+  "id": "RS221",
+  "name": "Borska oblast",
+  "land": "RS",
+  "m": 71.16,
+  "fm": 0.77,
+  "w": 77.84,
+  "fw": 0.58,
+  "menschen": 97353
+ },
+ {
+  "id": "RS222",
+  "name": "Branicevska oblast",
+  "land": "RS",
+  "m": 72.29,
+  "fm": 0.57,
+  "w": 77.59,
+  "fw": 0.49,
+  "menschen": 152211
+ },
+ {
+  "id": "RS223",
+  "name": "Zajecarska oblast",
+  "land": "RS",
+  "m": 71.26,
+  "fm": 0.78,
+  "w": 77.89,
+  "fw": 0.63,
+  "menschen": 93310
+ },
+ {
+  "id": "RS224",
+  "name": "Jablanicka oblast",
+  "land": "RS",
+  "m": 72.64,
+  "fm": 0.52,
+  "w": 77,
+  "fw": 0.46,
+  "menschen": 180035
+ },
+ {
+  "id": "RS225",
+  "name": "Nisavska oblast",
+  "land": "RS",
+  "m": 73.63,
+  "fm": 0.37,
+  "w": 78.16,
+  "fw": 0.33,
+  "menschen": 340169
+ },
+ {
+  "id": "RS226",
+  "name": "Pirotska oblast",
+  "land": "RS",
+  "m": 72.55,
+  "fm": 0.85,
+  "w": 78.51,
+  "fw": 0.71,
+  "menschen": 74424
+ },
+ {
+  "id": "RS227",
+  "name": "Podunavska oblast",
+  "land": "RS",
+  "m": 72.31,
+  "fm": 0.52,
+  "w": 77.38,
+  "fw": 0.45,
+  "menschen": 172263
+ },
+ {
+  "id": "RS228",
+  "name": "Pcinjska oblast",
+  "land": "RS",
+  "m": 74.18,
+  "fm": 0.47,
+  "w": 78.01,
+  "fw": 0.43,
+  "menschen": 190507
+ },
+ {
+  "id": "RS229",
+  "name": "Toplicka oblast",
+  "land": "RS",
+  "m": 71.94,
+  "fm": 0.82,
+  "w": 76.66,
+  "fw": 0.74,
+  "menschen": 75591
+ },
+ {
+  "id": "SE110",
+  "name": "Stockholms län",
+  "land": "SE",
+  "m": 82.83,
+  "fm": 0.14,
+  "w": 85.91,
+  "fw": 0.13,
+  "menschen": 2473307
+ },
+ {
+  "id": "SE121",
+  "name": "Uppsala län",
+  "land": "SE",
+  "m": 82.27,
+  "fm": 0.33,
+  "w": 85.58,
+  "fw": 0.31,
+  "menschen": 407912
+ },
+ {
+  "id": "SE122",
+  "name": "Södermanlands län",
+  "land": "SE",
+  "m": 81.25,
+  "fm": 0.37,
+  "w": 84.24,
+  "fw": 0.37,
+  "menschen": 301542
+ },
+ {
+  "id": "SE123",
+  "name": "Östergötlands län",
+  "land": "SE",
+  "m": 81.73,
+  "fm": 0.3,
+  "w": 84.99,
+  "fw": 0.29,
+  "menschen": 472446
+ },
+ {
+  "id": "SE124",
+  "name": "Örebro län",
+  "land": "SE",
+  "m": 81.18,
+  "fm": 0.38,
+  "w": 84.74,
+  "fw": 0.34,
+  "menschen": 308375
+ },
+ {
+  "id": "SE125",
+  "name": "Västmanlands län",
+  "land": "SE",
+  "m": 81.14,
+  "fm": 0.41,
+  "w": 84.65,
+  "fw": 0.37,
+  "menschen": 281158
+ },
+ {
+  "id": "SE211",
+  "name": "Jönköpings län",
+  "land": "SE",
+  "m": 82.1,
+  "fm": 0.34,
+  "w": 85.44,
+  "fw": 0.32,
+  "menschen": 370009
+ },
+ {
+  "id": "SE212",
+  "name": "Kronobergs län",
+  "land": "SE",
+  "m": 82.67,
+  "fm": 0.45,
+  "w": 85.31,
+  "fw": 0.43,
+  "menschen": 203351
+ },
+ {
+  "id": "SE213",
+  "name": "Kalmar län",
+  "land": "SE",
+  "m": 81.55,
+  "fm": 0.41,
+  "w": 84.82,
+  "fw": 0.38,
+  "menschen": 246352
+ },
+ {
+  "id": "SE214",
+  "name": "Gotlands län",
+  "land": "SE",
+  "m": 81.67,
+  "fm": 0.87,
+  "w": 85.87,
+  "fw": 0.73,
+  "menschen": 60971
+ },
+ {
+  "id": "SE221",
+  "name": "Blekinge län",
+  "land": "SE",
+  "m": 81.38,
+  "fm": 0.51,
+  "w": 84.18,
+  "fw": 0.48,
+  "menschen": 157223
+ },
+ {
+  "id": "SE224",
+  "name": "Skåne län",
+  "land": "SE",
+  "m": 81.57,
+  "fm": 0.17,
+  "w": 84.71,
+  "fw": 0.16,
+  "menschen": 1428626
+ },
+ {
+  "id": "SE231",
+  "name": "Hallands län",
+  "land": "SE",
+  "m": 82.8,
+  "fm": 0.34,
+  "w": 85.4,
+  "fw": 0.33,
+  "menschen": 345074
+ },
+ {
+  "id": "SE232",
+  "name": "Västra Götalands län",
+  "land": "SE",
+  "m": 81.53,
+  "fm": 0.16,
+  "w": 84.91,
+  "fw": 0.15,
+  "menschen": 1772821
+ },
+ {
+  "id": "SE311",
+  "name": "Värmlands län",
+  "land": "SE",
+  "m": 81.02,
+  "fm": 0.4,
+  "w": 84.74,
+  "fw": 0.36,
+  "menschen": 283384
+ },
+ {
+  "id": "SE312",
+  "name": "Dalarnas län",
+  "land": "SE",
+  "m": 81.98,
+  "fm": 0.37,
+  "w": 84.83,
+  "fw": 0.36,
+  "menschen": 286546
+ },
+ {
+  "id": "SE313",
+  "name": "Gävleborgs län",
+  "land": "SE",
+  "m": 80.91,
+  "fm": 0.39,
+  "w": 84,
+  "fw": 0.36,
+  "menschen": 284558
+ },
+ {
+  "id": "SE321",
+  "name": "Västernorrlands län",
+  "land": "SE",
+  "m": 80.5,
+  "fm": 0.42,
+  "w": 83.85,
+  "fw": 0.38,
+  "menschen": 241458
+ },
+ {
+  "id": "SE322",
+  "name": "Jämtlands län",
+  "land": "SE",
+  "m": 81.2,
+  "fm": 0.56,
+  "w": 84.44,
+  "fw": 0.51,
+  "menschen": 132839
+ },
+ {
+  "id": "SE331",
+  "name": "Västerbottens län",
+  "land": "SE",
+  "m": 81.25,
+  "fm": 0.38,
+  "w": 84.12,
+  "fw": 0.35,
+  "menschen": 281138
+ },
+ {
+  "id": "SE332",
+  "name": "Norrbottens län",
+  "land": "SE",
+  "m": 80.24,
+  "fm": 0.43,
+  "w": 83.96,
+  "fw": 0.38,
+  "menschen": 248620
+ },
+ {
+  "id": "SI031",
+  "name": "Pomurska",
+  "land": "SI",
+  "m": 76.69,
+  "fm": 0.62,
+  "w": 82.92,
+  "fw": 0.57,
+  "menschen": 113172
+ },
+ {
+  "id": "SI032",
+  "name": "Podravska",
+  "land": "SI",
+  "m": 78.02,
+  "fm": 0.36,
+  "w": 83.66,
+  "fw": 0.33,
+  "menschen": 331815
+ },
+ {
+  "id": "SI033",
+  "name": "Koroška",
+  "land": "SI",
+  "m": 77.94,
+  "fm": 0.77,
+  "w": 83.99,
+  "fw": 0.68,
+  "menschen": 70358
+ },
+ {
+  "id": "SI034",
+  "name": "Savinjska",
+  "land": "SI",
+  "m": 78.55,
+  "fm": 0.38,
+  "w": 83.81,
+  "fw": 0.35,
+  "menschen": 262814
+ },
+ {
+  "id": "SI035",
+  "name": "Zasavska",
+  "land": "SI",
+  "m": 77.79,
+  "fm": 0.85,
+  "w": 83.4,
+  "fw": 0.77,
+  "menschen": 57083
+ },
+ {
+  "id": "SI036",
+  "name": "Posavska",
+  "land": "SI",
+  "m": 77.73,
+  "fm": 0.75,
+  "w": 83.94,
+  "fw": 0.65,
+  "menschen": 75993
+ },
+ {
+  "id": "SI037",
+  "name": "Jugovzhodna Slovenija",
+  "land": "SI",
+  "m": 78.37,
+  "fm": 0.57,
+  "w": 84.57,
+  "fw": 0.44,
+  "menschen": 148670
+ },
+ {
+  "id": "SI038",
+  "name": "Primorsko-notranjska",
+  "land": "SI",
+  "m": 79.02,
+  "fm": 0.85,
+  "w": 84.28,
+  "fw": 0.76,
+  "menschen": 53826
+ },
+ {
+  "id": "SI041",
+  "name": "Osrednjeslovenska",
+  "land": "SI",
+  "m": 80.45,
+  "fm": 0.28,
+  "w": 85.33,
+  "fw": 0.26,
+  "menschen": 569475
+ },
+ {
+  "id": "SI042",
+  "name": "Gorenjska",
+  "land": "SI",
+  "m": 79.49,
+  "fm": 0.47,
+  "w": 85.19,
+  "fw": 0.41,
+  "menschen": 209921
+ },
+ {
+  "id": "SI043",
+  "name": "Goriška",
+  "land": "SI",
+  "m": 79.63,
+  "fm": 0.6,
+  "w": 84.92,
+  "fw": 0.52,
+  "menschen": 118096
+ },
+ {
+  "id": "SI044",
+  "name": "Obalno-kraška",
+  "land": "SI",
+  "m": 79.79,
+  "fm": 0.6,
+  "w": 85.1,
+  "fw": 0.57,
+  "menschen": 119627
+ },
+ {
+  "id": "SK010",
+  "name": "Bratislavský kraj",
+  "land": "SK",
+  "m": 77.03,
+  "fm": 0.27,
+  "w": 82.64,
+  "fw": 0.22,
+  "menschen": 736385
+ },
+ {
+  "id": "SK021",
+  "name": "Trnavský kraj",
+  "land": "SK",
+  "m": 74.38,
+  "fm": 0.29,
+  "w": 81.09,
+  "fw": 0.25,
+  "menschen": 565900
+ },
+ {
+  "id": "SK022",
+  "name": "Trenčiansky kraj",
+  "land": "SK",
+  "m": 74.78,
+  "fm": 0.29,
+  "w": 81.52,
+  "fw": 0.25,
+  "menschen": 565572
+ },
+ {
+  "id": "SK023",
+  "name": "Nitriansky kraj",
+  "land": "SK",
+  "m": 73.96,
+  "fm": 0.27,
+  "w": 80.7,
+  "fw": 0.23,
+  "menschen": 665600
+ },
+ {
+  "id": "SK031",
+  "name": "Žilinský kraj",
+  "land": "SK",
+  "m": 74.34,
+  "fm": 0.27,
+  "w": 81.65,
+  "fw": 0.23,
+  "menschen": 686063
+ },
+ {
+  "id": "SK032",
+  "name": "Banskobystrický kraj",
+  "land": "SK",
+  "m": 73.21,
+  "fm": 0.29,
+  "w": 80.11,
+  "fw": 0.25,
+  "menschen": 611124
+ },
+ {
+  "id": "SK041",
+  "name": "Prešovský kraj",
+  "land": "SK",
+  "m": 74.66,
+  "fm": 0.27,
+  "w": 81.55,
+  "fw": 0.23,
+  "menschen": 810008
+ },
+ {
+  "id": "SK042",
+  "name": "Košický kraj",
+  "land": "SK",
+  "m": 73.76,
+  "fm": 0.28,
+  "w": 80.47,
+  "fw": 0.24,
+  "menschen": 778799
+ }
+]

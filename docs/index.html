@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Wie alt Ihr Jahrgang im Schnitt wird, was sich für Eltern und Kinder ändert und wo in Deutschland die Menschen am längsten leben.">
+<title>Wie alt werde ich?</title>
+<link rel="icon" href="symbol.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>Wie alt werde ich?</h1>
+  <p>So alt wird Ihr Jahrgang im Schnitt, und so lange leben die Menschen an Ihrem Wohnort. Ohne Anmeldung, nichts verlässt Ihr Gerät.</p>
+</header>
+<p id="warnung" class="karte warnung" role="status" hidden>Diese Daten sind älter als vorgesehen. Bitte nutzen Sie das Ergebnis nur als Anhaltspunkt.</p>
+<form id="form" autocomplete="off" novalidate>
+  <div class="feld">
+    <label for="jahrgang">Geburtsjahr</label>
+    <input id="jahrgang" type="text" inputmode="numeric" maxlength="4" value="1970" aria-describedby="jahrgang-status">
+  </div>
+  <fieldset class="feld">
+    <legend>Geschlecht</legend>
+    <div class="segment">
+      <label><input type="radio" name="geschlecht" value="w" checked><span>Frau</span></label>
+      <label><input type="radio" name="geschlecht" value="m"><span>Mann</span></label>
+    </div>
+  </fieldset>
+  <div class="feld suche">
+    <label for="ort">Wohnort <span class="leise">(freiwillig)</span></label>
+    <input id="ort" type="text" role="combobox" aria-expanded="false" aria-controls="treffer" aria-autocomplete="list" aria-describedby="ort-status" enterkeyhint="search" spellcheck="false" placeholder="Postleitzahl oder Ort">
+    <ul id="treffer" role="listbox" aria-label="Vorschläge" hidden></ul>
+  </div>
+  <p id="jahrgang-status" class="meldung" role="status"></p>
+  <p id="ort-status" class="meldung" role="status"></p>
+</form>
+<nav id="tabs" class="tabs" aria-label="Ansichten">
+  <a href="#ich" data-ansicht="ich"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c.8-4 3.7-6 7.5-6s6.7 2 7.5 6"/></svg><span>Ich</span></a>
+  <a href="#familie" data-ansicht="familie"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8" cy="8" r="3.2"/><circle cx="17" cy="10.5" r="2.5"/><path d="M2.5 20c.5-3.7 2.6-5.5 5.5-5.500s5 1.8 5.5 5.500M15.5 16c3-.8 5.3.8 6 4"/></svg><span>Familie</span></a>
+  <a href="#wohnort" data-ansicht="wohnort"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-11.500A7 7 0 0 0 5 9.500C5 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Wohnort</span></a>
+</nav>
+
+<section id="ich" aria-labelledby="ich-titel">
+  <div class="spalten">
+    <div class="karte haupt" aria-live="polite">
+      <h2 id="ich-titel">Ihr Jahrgang</h2>
+      <p class="gross" id="wert">–</p>
+      <p id="erklaerung"></p>
+      <p class="urteil" id="noch"></p>
+      <p class="hinweis" id="vorsprung"></p>
+    </div>
+    <div class="karte" id="chance">
+      <h2 id="chance-titel"></h2>
+      <div id="punkte" class="punkte" aria-hidden="true"></div>
+      <label for="ziel" class="regler-text">Alter wählen: <output id="ziel-wert" for="ziel"></output></label>
+      <input id="ziel" type="range" max="100" value="90">
+    </div>
+  </div>
+  <div class="karte" id="kurve-karte">
+    <h2 id="kurve-titel"></h2>
+    <p class="hinweis">Tippen Sie in die Kurve, um ein Alter auszuwählen.</p>
+    <svg id="kurve" class="diagramm" role="img"></svg>
+    <details class="tabelle"><summary>Als Tabelle</summary><table id="kurve-tabelle"></table></details>
+  </div>
+</section>
+
+<section id="familie" aria-labelledby="familie-titel" hidden>
+  <div class="spalten">
+    <div class="karte" aria-live="polite">
+      <h2 id="familie-titel">Drei Generationen im Vergleich</h2>
+      <p id="familie-text"></p>
+      <div class="paar">
+        <div class="feld"><label for="eltern">Eltern geboren</label><input id="eltern" type="text" inputmode="numeric" maxlength="4"></div>
+        <div class="feld"><label for="kinder">Kinder geboren</label><input id="kinder" type="text" inputmode="numeric" maxlength="4"></div>
+      </div>
+      <p id="familie-status" class="meldung" role="status"></p>
+      <ul id="familie-liste" class="liste"></ul>
+    </div>
+    <div class="karte">
+      <h2>So stark steigt die Lebenserwartung</h2>
+      <p class="hinweis">Durchschnitt aller Neugeborenen eines Jahrgangs, in Jahren</p>
+      <svg id="verlauf" class="diagramm" role="img"></svg>
+      <ul class="legende"><li class="w">Frauen</li><li class="m">Männer</li></ul>
+      <p class="hinweis">Die Zahlen in der Liste sind höher: Sie gelten für Menschen, die heute leben und die Risiken früherer Jahre schon hinter sich haben. In der Kurve zählen auch alle, die früh gestorben sind.</p>
+      <details class="tabelle"><summary>Als Tabelle</summary><table id="verlauf-tabelle"></table></details>
+    </div>
+  </div>
+</section>
+
+<section id="wohnort" aria-labelledby="ort-titel" hidden>
+  <div class="spalten">
+    <div>
+      <div class="karte haupt" aria-live="polite">
+        <h2 id="ort-titel" tabindex="-1">Deutschland</h2>
+        <p class="gross" id="ort-wert">–</p>
+        <p id="ort-text"></p>
+        <p class="urteil" id="ort-urteil"></p>
+        <p class="hinweis" id="ort-genau"></p>
+        <details class="tabelle"><summary>Warum ist die Zahl niedriger als bei „Ich“?</summary><p>Für Kreise gibt es nur eine Momentaufnahme: Wie alt würden Menschen, wenn alles so bliebe wie heute? Ihr persönlicher Wert rechnet mit weiter sinkender Sterblichkeit und damit, dass Sie schon so alt geworden sind. Vergleichen Sie Orte deshalb nur untereinander.</p></details>
+      </div>
+    <div class="karte">
+      <h2 id="europa-titel"></h2>
+      <p id="europa-text"></p>
+      <svg id="europa" class="diagramm" role="img"></svg>
+      <p class="hinweis" id="europa-hinweis"></p>
+    </div>
+    </div>
+    <div>
+      <div class="karte">
+        <h2 id="karte-titel"></h2>
+        <p class="hinweis">Lebenserwartung bei Geburt, <span class="jahre"></span>. Tippen Sie auf einen Kreis.</p>
+        <svg id="landkarte" role="img" aria-label="Karte der Kreise. Alle Werte stehen auch in der Tabelle."></svg>
+        <ul id="stufen" class="stufen"></ul>
+      </div>
+    </div>
+  </div>
+  <div class="spalten">
+      <div class="karte">
+        <h2>Höchste und niedrigste Werte</h2>
+        <div class="paar listen">
+          <div><h3>Hier leben sie am längsten</h3><ul id="oben" class="liste eng"></ul></div>
+          <div><h3>Hier am kürzesten</h3><ul id="unten" class="liste eng"></ul></div>
+        </div>
+        <details class="tabelle"><summary>Alle 400 Kreise als Tabelle</summary><div class="rollt" tabindex="0" role="region" aria-label="Alle Kreise"><table id="kreis-tabelle"></table></div></details>
+      </div>
+    <div class="karte">
+      <h2 id="geld-titel"></h2>
+      <p id="geld-text"></p>
+      <svg id="geld" class="diagramm" role="img"></svg>
+      <p class="hinweis"><strong>Das ist kein Beweis, dass Geld das Leben verlängert.</strong> Bildung, Beruf, Rauchen und Umzüge spielen hinein. Jeder Punkt ist ein Kreis. Einkommen: <span id="geld-jahr"></span>, Lebenserwartung: <span class="jahre"></span>.</p>
+    </div>
+  </div>
+</section>
+<div id="tipp" class="tipp" aria-hidden="true" hidden></div>
+
+<details class="methodik">
+  <summary>Methodik, Quellen und Grenzen</summary>
+  <p><strong>Ein Durchschnitt, keine Vorhersage.</strong> Die Zahlen beschreiben große Gruppen. Gesundheit, Rauchen, Bewegung oder Krankheiten in der Familie gehen nicht ein. Viele werden deutlich älter, andere sterben früher.</p>
+  <p><strong>Ihr Jahrgang.</strong> Grundlage sind die Kohortensterbetafeln des Statistischen Bundesamts. Sie verfolgen jeden Jahrgang von der Geburt an und schätzen die Zukunft. Wir zeigen die mittlere von drei Varianten, die Spanne reicht von schwach bis stark sinkender Sterblichkeit. Als Alter zählt das Alter, das Sie in diesem Jahr erreichen. Ältere Jahrgänge als 1926 stehen nicht in den Tafeln.</p>
+  <p><strong>Frau oder Mann.</strong> Die amtlichen Tafeln unterscheiden nur diese beiden Angaben. Für „divers“ gibt es keine Zahlen.</p>
+  <p><strong>Kreise und Europa.</strong> Für Kreise veröffentlicht das Statistische Bundesamt keine Sterbetafel. Wir berechnen die Werte aus den Sterbefällen und der Bevölkerung nach Altersgruppen von Eurostat, zusammengefasst für die Jahre <span class="jahre"></span>, für alle Regionen auf dieselbe Weise. Eurostat ist für unsere Berechnung nicht verantwortlich. Für Sterbefälle unter 50 Jahren liegt in Deutschland nur die Summe je Kreis vor, dort nutzen wir den Altersverlauf der deutschen Sterbetafel. Zur Kontrolle haben wir die 16 Bundesländer genauso berechnet: Die Ergebnisse weichen höchstens 0,2 Jahre von den amtlichen Werten ab.</p>
+  <p><strong>Kleine Kreise schwanken.</strong> Wo wenige Menschen leben, verändert der Zufall das Ergebnis stärker. Die Spanne unter dem Wert zeigt das. Viele Pflegeheime können den Wert zusätzlich drücken. Großbritannien und einige weitere Länder fehlen bei Eurostat, Überseegebiete und die Kanaren lassen wir weg.</p>
+  <p><strong>Deutschland und Bundesländer.</strong> Die Vergleichswerte haben wir aus denselben Jahren und auf dieselbe Weise berechnet wie die Kreise. Die neueste amtliche Sterbetafel für die Jahre <span id="periode"></span> liegt etwas höher, weil die Lebenserwartung nach der Pandemie wieder gestiegen ist: <span id="amtlich"></span>.</p>
+  <ul id="quellen"></ul>
+</details>
+</main>
+<script type="module" src="app.js"></script>
+</body>
+</html>

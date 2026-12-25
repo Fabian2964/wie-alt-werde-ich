@@ -1,0 +1,155 @@
+[
+ {
+  "id": "01",
+  "name": "Schleswig-Holstein",
+  "m": 78.33,
+  "fm": 0.12,
+  "w": 82.67,
+  "fw": 0.11,
+  "menschen": 2959517
+ },
+ {
+  "id": "02",
+  "name": "Hamburg",
+  "m": 78.55,
+  "fm": 0.16,
+  "w": 83.1,
+  "fw": 0.14,
+  "menschen": 1862565
+ },
+ {
+  "id": "03",
+  "name": "Niedersachsen",
+  "m": 77.96,
+  "fm": 0.08,
+  "w": 82.57,
+  "fw": 0.07,
+  "menschen": 8004489
+ },
+ {
+  "id": "04",
+  "name": "Bremen",
+  "m": 76.76,
+  "fm": 0.27,
+  "w": 82.07,
+  "fw": 0.25,
+  "menschen": 704881
+ },
+ {
+  "id": "05",
+  "name": "Nordrhein-Westfalen",
+  "m": 78.11,
+  "fm": 0.05,
+  "w": 82.55,
+  "fw": 0.05,
+  "menschen": 18034454
+ },
+ {
+  "id": "06",
+  "name": "Hessen",
+  "m": 78.92,
+  "fm": 0.08,
+  "w": 83.24,
+  "fw": 0.08,
+  "menschen": 6280793
+ },
+ {
+  "id": "07",
+  "name": "Rheinland-Pfalz",
+  "m": 78.59,
+  "fm": 0.1,
+  "w": 82.98,
+  "fw": 0.09,
+  "menschen": 4129569
+ },
+ {
+  "id": "08",
+  "name": "Baden-Württemberg",
+  "m": 79.96,
+  "fm": 0.06,
+  "w": 84.12,
+  "fw": 0.06,
+  "menschen": 11245898
+ },
+ {
+  "id": "09",
+  "name": "Bayern",
+  "m": 79.39,
+  "fm": 0.06,
+  "w": 83.71,
+  "fw": 0.05,
+  "menschen": 13248928
+ },
+ {
+  "id": "10",
+  "name": "Saarland",
+  "m": 77.33,
+  "fm": 0.21,
+  "w": 81.87,
+  "fw": 0.2,
+  "menschen": 1012141
+ },
+ {
+  "id": "11",
+  "name": "Berlin",
+  "m": 78.41,
+  "fm": 0.11,
+  "w": 83.29,
+  "fw": 0.1,
+  "menschen": 3685265
+ },
+ {
+  "id": "12",
+  "name": "Brandenburg",
+  "m": 77.64,
+  "fm": 0.13,
+  "w": 83.39,
+  "fw": 0.12,
+  "menschen": 2556747
+ },
+ {
+  "id": "13",
+  "name": "Mecklenburg-Vorpommern",
+  "m": 76.47,
+  "fm": 0.18,
+  "w": 82.72,
+  "fw": 0.16,
+  "menschen": 1573597
+ },
+ {
+  "id": "14",
+  "name": "Sachsen",
+  "m": 77.95,
+  "fm": 0.11,
+  "w": 83.92,
+  "fw": 0.09,
+  "menschen": 4042422
+ },
+ {
+  "id": "15",
+  "name": "Sachsen-Anhalt",
+  "m": 75.81,
+  "fm": 0.15,
+  "w": 82.19,
+  "fw": 0.14,
+  "menschen": 2135597
+ },
+ {
+  "id": "16",
+  "name": "Thüringen",
+  "m": 77.34,
+  "fm": 0.15,
+  "w": 83.1,
+  "fw": 0.13,
+  "menschen": 2100277
+ },
+ {
+  "id": "de",
+  "name": "Deutschland",
+  "m": 78.47,
+  "fm": 0.02,
+  "w": 83.15,
+  "fw": 0.02,
+  "menschen": 83577140
+ }
+]

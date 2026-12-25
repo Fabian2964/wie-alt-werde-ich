@@ -1,0 +1,11 @@
+{
+  "id": "wie-alt-werde-ich",
+  "titel": "Wie alt werde ich?",
+  "kernfrage": "Wie alt wird mein Jahrgang im Schnitt, und wie lange leben die Menschen an meinem Wohnort?",
+  "eingabe": "Geburtsjahr und Geschlecht, freiwillig der Wohnort",
+  "zusatznutzen": "Amtliche Tafel des eigenen Jahrgangs, Vergleich mit Eltern und Kindern und Lebenserwartung im eigenen Kreis mit Schwankungsbreite, Europa und Einkommen auf einer Seite, ohne Werbung und Kontaktdaten",
+  "freigabe": {
+    "von": "Fabian",
+    "am": "2026-12-25"
+  }
+}

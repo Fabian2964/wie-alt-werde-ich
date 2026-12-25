@@ -1,0 +1,92 @@
+[
+ {
+  "id": "kohorte",
+  "name": "Statistisches Bundesamt: Kohortensterbetafeln für Deutschland, Jahrgänge 1926 bis 2026",
+  "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Sterbefaelle-Lebenserwartung/kohortensterbetafeln.html",
+  "rolle": "Hauptdaten",
+  "lizenz": {
+   "name": "Nutzung mit Quellenangabe gestattet",
+   "url": "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html",
+   "status": "frei"
+  },
+  "stand": "2026-09-16",
+  "abgerufen": "2026-12-25",
+  "rhythmus": "unregelmäßig, zuletzt September 2026",
+  "hoechstalterMonate": 24
+ },
+ {
+  "id": "laender",
+  "name": "Statistisches Bundesamt: Sterbetafeln für Deutschland und die Länder",
+  "url": "https://www.destatis.de/DE/Themen/Gesellschaft-Umwelt/Bevoelkerung/Sterbefaelle-Lebenserwartung/sterbetafel.html",
+  "rolle": "Hauptdaten",
+  "lizenz": {
+   "name": "Nutzung mit Quellenangabe gestattet",
+   "url": "https://www.destatis.de/DE/Service/Impressum/copyright-allgemein.html",
+   "status": "frei"
+  },
+  "stand": "2025",
+  "abgerufen": "2026-12-25",
+  "rhythmus": "jährlich im Juli",
+  "hoechstalterMonate": 20
+ },
+ {
+  "id": "eurostat",
+  "name": "Eurostat: Sterbefälle und Bevölkerung nach Altersgruppen für Kreise und Regionen (demo_r_magec3, demo_r_pjangrp3), eigene Berechnung",
+  "url": "https://ec.europa.eu/eurostat/databrowser/view/demo_r_magec3/default/table",
+  "rolle": "Hauptdaten",
+  "lizenz": {
+   "name": "Weiterverwendung mit Quellenangabe erlaubt",
+   "url": "https://ec.europa.eu/eurostat/help/copyright-notice",
+   "status": "frei"
+  },
+  "stand": "2024",
+  "abgerufen": "2026-12-25",
+  "rhythmus": "jährlich",
+  "hoechstalterMonate": 24
+ },
+ {
+  "id": "inkar",
+  "name": "Bundesinstitut für Bau-, Stadt- und Raumforschung (BBSR): Haushaltseinkommen, INKAR",
+  "url": "https://www.inkar.de/",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Datenlizenz Deutschland, Namensnennung 2.0",
+   "url": "https://www.govdata.de/dl-de/by-2-0",
+   "status": "frei"
+  },
+  "stand": "2022",
+  "abgerufen": "2026-12-25",
+  "rhythmus": "etwa jährlich",
+  "hoechstalterMonate": 60
+ },
+ {
+  "id": "grenzen",
+  "name": "© BKG 2026, Verwaltungsgebiete 1:5.000.000, vereinfacht",
+  "url": "https://gdz.bkg.bund.de/index.php/default/digitale-geodaten/verwaltungsgebiete.html",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Datenlizenz Deutschland, Namensnennung 2.0",
+   "url": "https://www.govdata.de/dl-de/by-2-0",
+   "status": "frei"
+  },
+  "stand": "2025-12-31",
+  "abgerufen": "2026-12-25",
+  "rhythmus": "jährlich",
+  "hoechstalterMonate": 36
+ },
+ {
+  "id": "orte",
+  "name": "Postleitzahlen: © OpenStreetMap-Mitwirkende, Gemeinden: Statistisches Bundesamt",
+  "url": "https://www.openstreetmap.org/copyright",
+  "rolle": "Ergänzung",
+  "lizenz": {
+   "name": "Open Database License (ODbL)",
+   "url": "https://opendatacommons.org/licenses/odbl/1-0/",
+   "status": "frei"
+  },
+  "stand": "2026",
+  "abgerufen": "2026-12-25",
+  "rhythmus": "von Hand",
+  "hoechstalterMonate": 36
+ }
+]

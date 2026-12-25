@@ -1,0 +1,19 @@
+[
+ {"id":"01","name":"Schleswig-Holstein","m":78.34,"w":82.76},
+ {"id":"02","name":"Hamburg","m":78.41,"w":83.1},
+ {"id":"03","name":"Niedersachsen","m":77.96,"w":82.63},
+ {"id":"04","name":"Bremen","m":76.74,"w":82.06},
+ {"id":"05","name":"Nordrhein-Westfalen","m":78.13,"w":82.58},
+ {"id":"06","name":"Hessen","m":78.88,"w":83.28},
+ {"id":"07","name":"Rheinland-Pfalz","m":78.6,"w":83.03},
+ {"id":"08","name":"Baden-Württemberg","m":79.92,"w":84.13},
+ {"id":"09","name":"Bayern","m":79.34,"w":83.74},
+ {"id":"10","name":"Saarland","m":77.38,"w":81.97},
+ {"id":"11","name":"Berlin","m":78.37,"w":83.29},
+ {"id":"12","name":"Brandenburg","m":77.66,"w":83.42},
+ {"id":"13","name":"Mecklenburg-Vorpommern","m":76.53,"w":82.78},
+ {"id":"14","name":"Sachsen","m":78.04,"w":84.02},
+ {"id":"15","name":"Sachsen-Anhalt","m":75.93,"w":82.27},
+ {"id":"16","name":"Thüringen","m":77.38,"w":83.14},
+ {"id":"de","name":"Deutschland","m":78.47,"w":83.19}
+]
